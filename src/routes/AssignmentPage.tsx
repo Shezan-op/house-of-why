@@ -155,6 +155,10 @@ export function AssignmentPage() {
             placeholder="Write your independent analysis, draft, or solution here..."
             className="w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] p-4 text-[15px] leading-[1.6] text-[var(--how-text)] disabled:opacity-60"
           />
+          <div className="flex items-center justify-between font-mono-num text-[12px] text-[var(--how-text-subtle)]">
+            <span>{answer.trim().length < 10 ? 'Minimum 10 characters required to submit' : 'Ready to submit'}</span>
+            <span>{answer.trim() ? answer.trim().split(/\s+/).length : 0} words · {answer.length} chars</span>
+          </div>
         </div>
 
         <div className="flex flex-wrap items-center gap-3">
@@ -171,9 +175,9 @@ export function AssignmentPage() {
           {canEdit ? (
             <button
               type="button"
-              disabled={saving}
+              disabled={saving || answer.trim().length < 10}
               onClick={() => handleSave(false)}
-              className="rounded-[16px] bg-[var(--how-accent)] px-6 py-2.5 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60"
+              className="min-h-[44px] rounded-[16px] bg-[var(--how-accent)] px-6 py-2.5 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60"
             >
               {saving ? 'Submitting...' : isSubmitted ? 'Submit Revision' : 'Submit Assignment'}
             </button>

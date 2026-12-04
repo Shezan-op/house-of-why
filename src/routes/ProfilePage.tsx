@@ -12,9 +12,19 @@ export function ProfilePage() {
   const [fullName, setFullName] = useState(profile?.full_name || '');
   const [newEmail, setNewEmail] = useState(user?.email || '');
   const [selectedCourse, setSelectedCourse] = useState(courses[0]?.slug || '');
+  const [confirmResetCourse, setConfirmResetCourse] = useState(false);
+  const [confirmResetAll, setConfirmResetAll] = useState(false);
   const [deleteConfirm, setDeleteConfirm] = useState('');
   const [statusMsg, setStatusMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
+
+  React.useEffect(() => {
+    if (profile?.full_name !== undefined) setFullName(profile.full_name);
+  }, [profile?.full_name]);
+
+  React.useEffect(() => {
+    if (user?.email) setNewEmail(user.email);
+  }, [user?.email]);
 
   const handleUpdateName = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -147,22 +157,66 @@ export function ProfilePage() {
               <option key={c.slug} value={c.slug}>{c.title}</option>
             ))}
           </select>
-          <button
-            type="button"
-            onClick={handleResetCourse}
-            className="rounded-[16px] border border-[var(--how-border)] px-4 py-2 text-[13px] font-bold"
-          >
-            Reset Selected Course
-          </button>
+          {!confirmResetCourse ? (
+            <button
+              type="button"
+              onClick={() => setConfirmResetCourse(true)}
+              className="min-h-[44px] rounded-[16px] border border-[var(--how-border)] px-4 py-2 text-[13px] font-bold"
+            >
+              Reset Selected Course
+            </button>
+          ) : (
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setConfirmResetCourse(false);
+                  handleResetCourse();
+                }}
+                className="min-h-[44px] rounded-[16px] bg-red-500/80 px-4 py-2 text-[13px] font-bold text-white"
+              >
+                Confirm Reset
+              </button>
+              <button
+                type="button"
+                onClick={() => setConfirmResetCourse(false)}
+                className="min-h-[44px] rounded-[16px] border border-[var(--how-border)] px-3 py-2 text-[13px]"
+              >
+                Cancel
+              </button>
+            </div>
+          )}
         </div>
         <div className="pt-2 border-t border-[var(--how-border)]">
-          <button
-            type="button"
-            onClick={handleResetAll}
-            className="rounded-[16px] border border-red-400/50 px-4 py-2 text-[13px] font-bold text-red-200 hover:bg-red-950/40"
-          >
-            Reset All Courses
-          </button>
+          {!confirmResetAll ? (
+            <button
+              type="button"
+              onClick={() => setConfirmResetAll(true)}
+              className="min-h-[44px] rounded-[16px] border border-red-400/50 px-4 py-2 text-[13px] font-bold text-red-200 hover:bg-red-950/40"
+            >
+              Reset All Courses
+            </button>
+          ) : (
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setConfirmResetAll(false);
+                  handleResetAll();
+                }}
+                className="min-h-[44px] rounded-[16px] bg-red-500/80 px-4 py-2 text-[13px] font-bold text-white"
+              >
+                Confirm Reset All
+              </button>
+              <button
+                type="button"
+                onClick={() => setConfirmResetAll(false)}
+                className="min-h-[44px] rounded-[16px] border border-[var(--how-border)] px-3 py-2 text-[13px]"
+              >
+                Cancel
+              </button>
+            </div>
+          )}
         </div>
       </div>
 
