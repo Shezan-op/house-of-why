@@ -3,6 +3,7 @@ import { Link, useParams } from '@tanstack/react-router';
 import { ArrowRight, CheckCircle2, ChevronDown, ChevronUp, Lock, PlayCircle } from 'lucide-react';
 import { getCourseBySlug } from '@content/index';
 import { LessonRenderer } from '@/components/lessons/LessonRenderer';
+import { Drawer } from '@/components/ui/Drawer';
 import { useLearningData } from '@/features/learning/useCourseData';
 
 export function LearningPage() {
@@ -67,8 +68,8 @@ export function LearningPage() {
       </div>
       <div className="space-y-4">
         {course.modules.map((mod, mIdx) => (
-          <div key={mod.slug} className="space-y-1.5">
-            <div className="font-mono-num text-[11px] uppercase tracking-wider text-[var(--how-text-subtle)]">
+          <div key={mod.slug} className="space-y-1.5 min-w-0">
+            <div className="font-mono-num text-[11px] uppercase tracking-wider text-[var(--how-text-subtle)] break-words">
               Module {mIdx + 1}: {mod.title}
             </div>
             <ul className="space-y-1">
@@ -80,29 +81,29 @@ export function LearningPage() {
                 const current = l.slug === lesson.slug;
 
                 return (
-                  <li key={l.slug}>
+                  <li key={l.slug} className="min-w-0">
                     {unlocked ? (
                       <Link
                         to="/courses/$courseSlug/lessons/$lessonSlug"
                         params={{ courseSlug: course.slug, lessonSlug: l.slug }}
                         onClick={() => setDrawerOpen(false)}
-                        className={`flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] transition-colors ${
+                        className={`flex min-h-[44px] items-start gap-2.5 rounded-[10px] px-3 py-2.5 text-[13px] leading-snug transition-colors ${
                           current
                             ? 'bg-[#203B35] text-[var(--how-accent)] font-semibold'
                             : 'text-[var(--how-text-muted)] hover:text-[var(--how-text)]'
                         }`}
                       >
                         {done ? (
-                          <CheckCircle2 className="h-4 w-4 shrink-0 text-[var(--how-accent)]" />
+                          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--how-accent)]" />
                         ) : (
-                          <PlayCircle className="h-4 w-4 shrink-0" />
+                          <PlayCircle className="mt-0.5 h-4 w-4 shrink-0" />
                         )}
-                        <span className="truncate">{l.title}</span>
+                        <span className="min-w-0 break-words">{l.title}</span>
                       </Link>
                     ) : (
-                      <div className="flex items-center gap-2 px-2.5 py-2 text-[13px] text-[var(--how-text-subtle)] opacity-60">
-                        <Lock className="h-3.5 w-3.5 shrink-0" />
-                        <span className="truncate">{l.title}</span>
+                      <div className="flex min-h-[40px] items-start gap-2.5 px-3 py-2 text-[13px] leading-snug text-[var(--how-text-subtle)] opacity-60">
+                        <Lock className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                        <span className="min-w-0 break-words">{l.title}</span>
                       </div>
                     )}
                   </li>
@@ -117,21 +118,25 @@ export function LearningPage() {
 
   return (
     <div className="grid gap-8 lg:grid-cols-[280px_1fr]">
-      {/* Mobile collapsible navigation */}
+      {/* Mobile Drawer navigation */}
       <div className="lg:hidden">
         <button
           type="button"
-          onClick={() => setDrawerOpen(!drawerOpen)}
-          className="flex w-full items-center justify-between rounded-[12px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] px-4 py-3 text-[14px] font-semibold"
+          onClick={() => setDrawerOpen(true)}
+          className="flex min-h-[44px] w-full items-center justify-between rounded-[12px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] px-4 py-3 text-[14px] font-semibold text-[var(--how-text)]"
         >
           <span>Course Navigation</span>
-          {drawerOpen ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
+          <ChevronDown className="h-4 w-4 text-[var(--how-accent)]" />
         </button>
-        {drawerOpen && (
-          <div className="mt-2 rounded-[12px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-4">
-            {sidebarContent}
-          </div>
-        )}
+        <Drawer
+          open={drawerOpen}
+          onOpenChange={setDrawerOpen}
+          title="Course Navigation"
+          side="left"
+          size="md"
+        >
+          {sidebarContent}
+        </Drawer>
       </div>
 
       {/* Desktop sidebar */}
