@@ -9,13 +9,13 @@ export const module04: Module = {
   simulation: {
     id: 'sim-dm-m4',
     title: 'Rebuilding a Feature-Heavy Launch Pitch into Ethical Persuasion',
-    personaRole: 'Tariq Mansoor — Owner of a 3-location physiotherapy & sports recovery clinic',
+    personaRole: 'Tariq Mansoor ,  Owner of a 3-location physiotherapy & sports recovery clinic',
     scenarioBrief:
       'A B2B software startup sells patient intake & auto-reminder software. Their marketing manager wrote an announcement email stuffed with 9 technical features ("256-bit encryption, drag-and-drop form builder, bidirectional SMS webhooks"), a clickbait subject line, and fake countdown urgency. You must rebuild the persuasive architecture for Tariq across three stages.',
     constraints: [
       'Translate technical features into tangible clinic relief using Feature -> Benefit -> Deeper Outcome.',
       'Choose one clear persuasion framework (PAS or BAB) and stick to its flow cleanly.',
-      'Use only honest, natural urgency and a friction-free CTA—never desperation or fake scarcity.',
+      'Use only honest, natural urgency and a friction-free CTA, never desperation or fake scarcity.',
     ],
     stages: [
       {
@@ -39,7 +39,7 @@ export const module04: Module = {
         situation:
           'Tariq opens the email because the subject hit home. Now the body must carry him smoothly from recognition to interest in under 85 words.',
         prompt:
-          'Write the full short email body using either PAS (Problem-Agitation-Solution) or BAB (Before-After-Bridge). Keep agitation calm and real—never theatrical.',
+          'Write the full short email body using either PAS (Problem-Agitation-Solution) or BAB (Before-After-Bridge). Keep agitation calm and real, never theatrical.',
         selfCheckPoints: [
           'Are all three beats of your chosen framework (PAS or BAB) easy to spot in sequence?',
           'Did you avoid dramatic doom ("losing thousands daily!") while still making the status quo feel worth fixing?',
@@ -54,7 +54,7 @@ export const module04: Module = {
         situation:
           'Your software team genuinely only onboards 5 clinics per month because a live specialist migrates their existing patient templates for free. You want to close the email with a strong CTA without sounding pushy.',
         prompt:
-          'Write the closing 2 sentences of the email—stating the honest onboarding capacity without hype, and ending with a clear, confident, low-pressure CTA.',
+          'Write the closing 2 sentences of the email, stating the honest onboarding capacity without hype, and ending with a clear, confident, low-pressure CTA.',
         selfCheckPoints: [
           'Is the reason for the limit ("live specialist migrates your forms") stated clearly so it feels real, not invented?',
           'Did you avoid desperate phrases ("Please reply ASAP", "Spots disappearing fast!")?',
@@ -87,15 +87,15 @@ export const module04: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'If you list features in a DM or email, you force the busy reader to do mental math: "Okay, you have automated syncing—so why should I care right now?" Most readers simply will not finish that calculation.',
+            'If you list features in a DM or email, you force the busy reader to do mental math: "Okay, you have automated syncing, so why should I care right now?" Most readers simply will not finish that calculation.',
             'Strong value propositions and clear offer positioning do that work for the reader in one clean sentence, making your message feel immediately worth their attention.',
           ],
         },
         {
           heading: '3. The psychology behind it',
           paragraphs: [
-            'People evaluate offers using **means-end reasoning**: a product attribute (the feature) is only a "means"; the personal or business result (the benefit) is the "end" they actually buy. Meanwhile, **mental simulation** plays a huge role—vividly concrete outcomes ("stop spending Friday afternoon chasing late invoices") help the buyer picture relief immediately, whereas abstract labels ("financial automation") create zero mental picture.',
-            'Positioning works by contrast: the brain judges value relative to existing alternatives—including the most common competitor of all, "doing nothing and staying as we are."',
+            'People evaluate offers using **means-end reasoning**: a product attribute (the feature) is only a "means"; the personal or business result (the benefit) is the "end" they actually buy. Meanwhile, **mental simulation** plays a huge role, vividly concrete outcomes ("stop spending Friday afternoon chasing late invoices") help the buyer picture relief immediately, whereas abstract labels ("financial automation") create zero mental picture.',
+            'Positioning works by contrast: the brain judges value relative to existing alternatives, including the most common competitor of all, "doing nothing and staying as we are."',
           ],
         },
         {
@@ -116,7 +116,7 @@ export const module04: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Pure feature list and empty slogan',
+              label: 'Bad ,  Pure feature list and empty slogan',
               context: 'Cold email value proposition to a course creator',
               copy: 'We provide end-to-end email marketing management, weekly newsletter copywriting, Klaviyo flow architecture, and A/B testing dashboards to unlock your brand’s full potential.',
               analysis:
@@ -124,7 +124,7 @@ export const module04: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Mentions a broad benefit, lacks positioning contrast',
+              label: 'Average ,  Mentions a broad benefit, lacks positioning contrast',
               context: 'Cold email value proposition to a course creator',
               copy: 'We write welcome sequences and weekly newsletters for online educators so you can build stronger relationships with subscribers and sell more courses.',
               analysis:
@@ -132,17 +132,17 @@ export const module04: Module = {
             },
             {
               tier: 'good',
-              label: 'Good — Connects concrete deliverable to tangible relief',
+              label: 'Good ,  Connects concrete deliverable to tangible relief',
               context: 'Cold email value proposition to a course creator',
-              copy: 'We turn your existing YouTube tutorials into weekly educational emails and a 5-part welcome flow—so new subscribers actually buy your flagship course without you staring at a blank Google Doc every Sunday.',
+              copy: 'We turn your existing YouTube tutorials into weekly educational emails and a 5-part welcome flow, so new subscribers actually buy your flagship course without you staring at a blank Google Doc every Sunday.',
               analysis:
                 'Uses the "without [hated hassle]" contrast cleanly ("without staring at a blank Google Doc every Sunday") and anchors the deliverable in assets they already own.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Sharp positioning, vivid outcome, zero effort fear',
+              label: 'Excellent ,  Sharp positioning, vivid outcome, zero effort fear',
               context: 'Cold email value proposition to a course creator',
-              copy: 'Most educators spend 20 hours filming a great course, then let new email subscribers go cold after a single generic welcome receipt.\n\nWe build a story-driven 7-day welcome flow using clips and notes you already recorded—turning fresh subscribers into steady course buyers while you stay focused on teaching, not writing copy every week.',
+              copy: 'Most educators spend 20 hours filming a great course, then let new email subscribers go cold after a single generic welcome receipt.\n\nWe build a story-driven 7-day welcome flow using clips and notes you already recorded, turning fresh subscribers into steady course buyers while you stay focused on teaching, not writing copy every week.',
               analysis:
                 'Positions cleanly against the status quo ("single generic welcome receipt"), eliminates effort fear ("using clips you already recorded"), and speaks directly to the creator’s identity ("focused on teaching").',
             },
@@ -162,7 +162,7 @@ export const module04: Module = {
               context: 'Cold outreach',
               situation: 'Pitching a B2B accounting firm.',
               application:
-                'Position against the hated alternative: "Monthly close delivered by the 5th business day with plain-English cash notes—without chasing your team for missing receipts five times a week."',
+                'Position against the hated alternative: "Monthly close delivered by the 5th business day with plain-English cash notes, without chasing your team for missing receipts five times a week."',
             },
             {
               context: 'Sales situations',
@@ -178,7 +178,7 @@ export const module04: Module = {
           bullets: [
             'Writing clever taglines ("Think Smarter. Grow Faster.") instead of clear value propositions.',
             'Promising vague money multipliers ("10x your sales") instead of believable operational outcomes.',
-            'Forgetting the "without X" clause—leaving buyers assuming they will have to spend 20 hours onboarding you.',
+            'Forgetting the "without X" clause, leaving buyers assuming they will have to spend 20 hours onboarding you.',
             'Hiding all features completely in B2B/technical sales: explain the benefit FIRST, then give the concrete mechanism/feature that proves it is real.',
           ],
         },
@@ -229,7 +229,7 @@ export const module04: Module = {
             {
               stepNumber: 3,
               title: 'Positioned Outcome (Why They Buy)',
-              action: 'Name the financial, emotional, or time relief—plus what hassle disappears.',
+              action: 'Name the financial, emotional, or time relief, plus what hassle disappears.',
               why: 'Creates motivation to act.',
               example: '"Cuts empty afternoon slots and stops front-desk phone tag."',
             },
@@ -242,7 +242,7 @@ export const module04: Module = {
           caption: 'A practical structure for stating value clearly in 1–2 sentences without buzzwords.',
           textSummary:
             'Positioning formula combining Target Audience, Acute Bottleneck, Tangible Outcome, Mechanism, and Avoided Hassle.',
-          expression: 'We help [Specific Audience] fix [Costly Bottleneck] via [Concrete Mechanism] — without [Hated Trade-Off]',
+          expression: 'We help [Specific Audience] fix [Costly Bottleneck] via [Concrete Mechanism] ,  without [Hated Trade-Off]',
           attribution: 'Practitioner positioning heuristic',
           variables: [
             { symbol: 'Specific Audience', name: 'Who It Fits', role: 'term', meaning: 'Exact role or business type.', leverHint: 'Narrow enough that the reader thinks "that is me".' },
@@ -302,21 +302,21 @@ export const module04: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'The best body copy in the world is useless if nobody opens the email—or if they quit reading after sentence one. Your subject line buys the open; your opening hook buys the next three lines; and a crisp micro-story makes your point unforgettable.',
+            'The best body copy in the world is useless if nobody opens the email, or if they quit reading after sentence one. Your subject line buys the open; your opening hook buys the next three lines; and a crisp micro-story makes your point unforgettable.',
             'In this lesson, you will learn how to write honest subject lines, open messages with immediate pull, trigger curiosity cleanly, and weave tiny stories into everyday outreach and marketing emails.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Most writers reuse tired formulas ("Quick question", "Following up", "Big news inside!"). Inboxes are immune to them—or worse, mark them mentally as bulk marketing before opening.',
+            'Most writers reuse tired formulas ("Quick question", "Following up", "Big news inside!"). Inboxes are immune to them, or worse, mark them mentally as bulk marketing before opening.',
             'Knowing how to create an honest **information gap** and ground abstract ideas inside a tiny concrete moment keeps readers gliding down the page effortlessly.',
           ],
         },
         {
           heading: '3. The psychology behind it',
           paragraphs: [
-            'Curiosity operates through what psychologist George Loewenstein described as the **Information-Gap Theory**: people feel a mild itch when they notice a gap between what they currently know and what they want to know—provided the gap feels relevant and small enough to close quickly.',
+            'Curiosity operates through what psychologist George Loewenstein described as the **Information-Gap Theory**: people feel a mild itch when they notice a gap between what they currently know and what they want to know, provided the gap feels relevant and small enough to close quickly.',
             'Meanwhile, stories bypass analytical skepticism temporarily because concrete characters, moments, and tension engage mental imagery. Even a 40-word micro-story ("Last Tuesday a client asked me...") feels warmer and more memorable than a 40-word lecture.',
           ],
           callout: {
@@ -334,7 +334,7 @@ export const module04: Module = {
             'Cold Email Subject Lines (2–5 words, lowercase/sentence case, literal): Sound like a colleague or client note ("checkout mobile bug", "your Austin SDR role", "q3 welcome sequence"). Zero hype punctuation.',
             'Marketing Email Subject Lines (curiosity + relevance): Pair a familiar topic with an unexpected angle ("The 4-word line that cut refunds", "Why I paused our best ad").',
             'Four Reliable Opening Hooks: (1) Specific Observation Hook, (2) Counter-Intuitive Truth Hook, (3) Tiny Scene / Micro-Story Hook, (4) Direct Question Hook.',
-            'The 3-Beat Micro-Story: Beat 1 — Specific moment ("Last month a Shopify founder sent me..."); Beat 2 — Surprising friction or mistake; Beat 3 — One clean insight that bridges to the reader.',
+            'The 3-Beat Micro-Story: Beat 1 ,  Specific moment ("Last month a Shopify founder sent me..."); Beat 2 ,  Surprising friction or mistake; Beat 3 ,  One clean insight that bridges to the reader.',
           ],
         },
         {
@@ -343,7 +343,7 @@ export const module04: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Clickbait subject + generic throat-clearing hook',
+              label: 'Bad ,  Clickbait subject + generic throat-clearing hook',
               context: 'Educational marketing email to SaaS subscribers',
               copy: 'Subject: URGENT!! You are losing customers RIGHT NOW!!\nHappy Thursday! Today I want to talk to you about the importance of customer retention in today’s fast-paced digital landscape. Retention is super important because keeping customers is cheaper than acquiring new ones.',
               analysis:
@@ -351,7 +351,7 @@ export const module04: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Clear topic, dull textbook opener',
+              label: 'Average ,  Clear topic, dull textbook opener',
               context: 'Educational marketing email to SaaS subscribers',
               copy: 'Subject: 3 ways to improve customer retention\nHi Maya, In this week’s newsletter, we are going to look at three strategies that can help your SaaS business reduce churn during the first 30 days of onboarding.',
               analysis:
@@ -359,17 +359,17 @@ export const module04: Module = {
             },
             {
               tier: 'good',
-              label: 'Good — Curiosity angle + specific scene opener',
+              label: 'Good ,  Curiosity angle + specific scene opener',
               context: 'Educational marketing email to SaaS subscribers',
-              copy: 'Subject: The Day-4 silence problem\nHi Maya — Last week I reviewed onboarding emails for a 30-person SaaS team. Their Day 1 welcome email had a 62% open rate, yet almost nobody finished setting up their first project.\n\nThe culprit wasn’t their product. It was what happened on Day 4.',
+              copy: 'Subject: The Day-4 silence problem\nHi Maya ,  Last week I reviewed onboarding emails for a 30-person SaaS team. Their Day 1 welcome email had a 62% open rate, yet almost nobody finished setting up their first project.\n\nThe culprit wasn’t their product. It was what happened on Day 4.',
               analysis:
                 'Specific curiosity subject ("The Day-4 silence problem"), opens right inside a concrete scene, and uses a tiny gap ("what happened on Day 4") to pull the reader smoothly into the lesson.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Irresistible specific curiosity + tight 45-word micro-story',
+              label: 'Excellent ,  Irresistible specific curiosity + tight 45-word micro-story',
               context: 'Educational marketing email to SaaS subscribers',
-              copy: 'Subject: Why their best welcome email stalled signups\nHi Maya — Two weeks ago a founder showed me his proudest email: a gorgeous 600-word Day-1 welcome guide listing every feature in his app.\n\nUsers loved opening it. Almost none of them logged back in.\n\nHere’s why too much helpfulness on Day 1 quietly kills activation—and the 4-line email we replaced it with.',
+              copy: 'Subject: Why their best welcome email stalled signups\nHi Maya ,  Two weeks ago a founder showed me his proudest email: a gorgeous 600-word Day-1 welcome guide listing every feature in his app.\n\nUsers loved opening it. Almost none of them logged back in.\n\nHere’s why too much helpfulness on Day 1 quietly kills activation, and the 4-line email we replaced it with.',
               analysis:
                 'Pairs a counter-intuitive curiosity subject ("best welcome email stalled signups") with a vivid mini-story that reverses expectations in 45 words. No hype, no exclamation marks, massive forward pull.',
             },
@@ -383,7 +383,7 @@ export const module04: Module = {
               context: 'Cold outreach',
               situation: 'Reaching out to a podcast host or agency partner.',
               application:
-                'Subject: "episode 142 pricing note". Hook: "Listened to your chat with Sam while driving yesterday—your point about retainers vs sprints matched a pattern we just saw across three studios."',
+                'Subject: "episode 142 pricing note". Hook: "Listened to your chat with Sam while driving yesterday, your point about retainers vs sprints matched a pattern we just saw across three studios."',
             },
             {
               context: 'Marketing emails',
@@ -403,9 +403,9 @@ export const module04: Module = {
           heading: '7. Common mistakes',
           paragraphs: ['Hooks and stories lose power when writers do these things:'],
           bullets: [
-            'Deceptive "Re:" or "Fwd:" subject lines on cold first touches—destroys trust on arrival.',
+            'Deceptive "Re:" or "Fwd:" subject lines on cold first touches, destroys trust on arrival.',
             'Writing a 250-word warm-up story before connecting it to the reader’s problem. In emails, keep micro-stories to 3–6 crisp sentences.',
-            'Inventing fake "a friend just texted me" stories—always ground stories in real, honest observations or hypothetical scenarios clearly framed as examples.',
+            'Inventing fake "a friend just texted me" stories, always ground stories in real, honest observations or hypothetical scenarios clearly framed as examples.',
             'Using curiosity subjects with zero payoff inside the email (leaving the reader annoyed).',
           ],
         },
@@ -415,7 +415,7 @@ export const module04: Module = {
           checklist: [
             'Channel Check: Is this a cold email (literal, lowercase, 2–5 words) or a marketing email (curiosity + clear topic)?',
             'Payoff Check: Does the email actually answer the curiosity raised by the subject line?',
-            'First-Line Drop: Read your first sentence alone—does it pull the reader into line two immediately?',
+            'First-Line Drop: Read your first sentence alone, does it pull the reader into line two immediately?',
             'Micro-Story Trim: If telling a story, state only Scene -> Tension -> Insight in under 60 words.',
           ],
         },
@@ -461,7 +461,7 @@ export const module04: Module = {
           formatLabel: 'Newsletter Opening',
           subjectOrHeader: 'Subject: The 1-line fix on our pricing FAQ',
           segments: [
-            { id: 's1', text: 'Last month I watched a prospect hover over our checkout button for four minutes without clicking.', annotationLabel: 'Beat 1: Concrete Scene', explanation: 'Drops the reader straight into an observable human moment—zero throat-clearing.' },
+            { id: 's1', text: 'Last month I watched a prospect hover over our checkout button for four minutes without clicking.', annotationLabel: 'Beat 1: Concrete Scene', explanation: 'Drops the reader straight into an observable human moment, zero throat-clearing.' },
             { id: 's2', text: 'They didn’t hate the price. They simply didn’t know if they could pause during a quiet summer.', annotationLabel: 'Beat 2: Surprising Friction', explanation: 'Reframes the obvious guess ("price") into a subtle real objection.', highlight: true },
             { id: 's3', text: 'Adding one plain sentence under the button solved it. Here’s how to check your own page for silent doubts:', annotationLabel: 'Beat 3: Bridge to Value', explanation: 'Delivers the insight fast and turns attention straight to the reader’s work.' },
           ],
@@ -488,7 +488,7 @@ export const module04: Module = {
         id: 'assign-dm-4-2',
         title: 'Write 6 Calibrated Subject Lines & 2 Micro-Story Openings',
         instructions:
-          'Imagine you run an email newsletter and a consulting service helping independent Shopify stores improve post-purchase repeat orders. Create: (1) 3 cold email subject lines (literal, 2–5 words each), (2) 3 marketing newsletter subject lines (earned curiosity, zero clickbait), and (3) two different 45–65 word micro-story opening hooks for an educational newsletter—one grounded in a founder observation, one in a customer checkout moment.',
+          'Imagine you run an email newsletter and a consulting service helping independent Shopify stores improve post-purchase repeat orders. Create: (1) 3 cold email subject lines (literal, 2–5 words each), (2) 3 marketing newsletter subject lines (earned curiosity, zero clickbait), and (3) two different 45–65 word micro-story opening hooks for an educational newsletter, one grounded in a founder observation, one in a customer checkout moment.',
         deliverables: [
           '3 literal cold email subject lines + 3 curiosity-driven newsletter subject lines.',
           '2 distinct 45–65 word micro-story opening hooks.',
@@ -507,10 +507,10 @@ export const module04: Module = {
     {
       slug: 'copywriting-frameworks-ethical-urgency-and-ctas',
       lessonNumber: '4.3',
-      title: 'AIDA, PAS, BAB, 4Ps & FAB in Messages — Ethical Urgency & CTAs',
+      title: 'AIDA, PAS, BAB, 4Ps & FAB in Messages ,  Ethical Urgency & CTAs',
       estimatedMinutes: 45,
       objectives: [
-        'Apply AIDA, PAS, BAB, 4Ps, and FAB cleanly inside compact DMs and emails—and know when NOT to use each.',
+        'Apply AIDA, PAS, BAB, 4Ps, and FAB cleanly inside compact DMs and emails, and know when NOT to use each.',
         'Create honest urgency and scarcity without desperation, pushiness, or fabricated countdowns.',
         'Write high-response, low-friction Calls to Action (CTAs) matched to the reader’s commitment level.',
       ],
@@ -518,14 +518,14 @@ export const module04: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Copywriting frameworks—like AIDA, PAS, BAB, 4Ps, and FAB—are not magic spells. Think of them as architectural blueprints that organise human attention in a logical emotional order.',
+            'Copywriting frameworks, like AIDA, PAS, BAB, 4Ps, and FAB, are not magic spells. Think of them as architectural blueprints that organise human attention in a logical emotional order.',
             'In this lesson, you will learn how five classic persuasive frameworks behave inside short messages, exactly when each one shines (and backfires), how to create ethical urgency without sounding pushy, and how to write CTAs people actually click or answer.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Beginners either ignore structure completely—rambling from point to point—or force every email into the exact same formula (usually over-dramatic PAS agitation on a cold stranger who gets annoyed).',
+            'Beginners either ignore structure completely, rambling from point to point, or force every email into the exact same formula (usually over-dramatic PAS agitation on a cold stranger who gets annoyed).',
             'When you know which framework fits which situation, and pair it with a respectful, low-friction CTA, your messages persuade smoothly without ever sounding desperate.',
           ],
         },
@@ -533,13 +533,13 @@ export const module04: Module = {
           heading: '3. The psychology behind it',
           paragraphs: [
             'Why do structured sequences work better than jumbled facts? Because persuasion follows an emotional sequence: **Notice -> Care -> Picture Change -> Trust -> Act**. Skipping straight to "Act" before someone cares triggers resistance; creating desire without giving a tiny concrete next step wastes the momentum.',
-            'Note on evidence: Frameworks like AIDA, PAS, BAB, 4Ps, and FAB are established commercial copywriting heuristics developed by advertising practitioners—not rigid laws of brain science. They work because they pace attention and emotion cleanly.',
+            'Note on evidence: Frameworks like AIDA, PAS, BAB, 4Ps, and FAB are established commercial copywriting heuristics developed by advertising practitioners, not rigid laws of brain science. They work because they pace attention and emotion cleanly.',
           ],
         },
         {
           heading: '4. How it works',
           paragraphs: [
-            'Here are the five frameworks in compact message form, plus when to use—and avoid—each:',
+            'Here are the five frameworks in compact message form, plus when to use, and avoid, each:',
           ],
           bullets: [
             'PAS (Problem -> Agitation -> Solution): Spotlight an active headache, show its quiet daily cost, present your fix. Best for: Problem-Aware cold emails, cart recovery, B2B pain points. Avoid when: talking to busy executives who hate drama (keep agitation calm and factual) or purely aspirational luxury/lifestyle offers.',
@@ -555,7 +555,7 @@ export const module04: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Desperate fake urgency + pushy multi-CTA',
+              label: 'Bad ,  Desperate fake urgency + pushy multi-CTA',
               context: 'Closing paragraph of a 5-day workshop email',
               copy: 'ONLY 2 SPOTS LEFT!! If you don’t act before midnight TONIGHT you will miss out forever and stay stuck! Click here to buy now OR reply to book a call OR check our pricing page before it’s too late!!',
               analysis:
@@ -563,7 +563,7 @@ export const module04: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Polite, weak CTA and zero timing reason',
+              label: 'Average ,  Polite, weak CTA and zero timing reason',
               context: 'Closing paragraph of a 5-day workshop email',
               copy: 'If this workshop sounds interesting to you, feel free to check out our website whenever you have some free time and let me know if you have any questions. Thanks!',
               analysis:
@@ -571,7 +571,7 @@ export const module04: Module = {
             },
             {
               tier: 'good',
-              label: 'Good — Honest deadline + single specific CTA',
+              label: 'Good ,  Honest deadline + single specific CTA',
               context: 'Closing paragraph of a 5-day workshop email',
               copy: 'We cap each workshop cohort at 15 writers so everyone gets live line-by-line feedback, and registration closes Friday at 5 PM before Monday’s kickoff.\n\nIf you want one of the remaining seats, grab your spot and pre-work checklist here: [Join the May Cohort].',
               analysis:
@@ -579,9 +579,9 @@ export const module04: Module = {
             },
             {
               tier: 'excellent',
-              label: 'Excellent — BAB clarity + honest urgency + zero-pressure confidence',
+              label: 'Excellent ,  BAB clarity + honest urgency + zero-pressure confidence',
               context: 'Closing paragraph of a 5-day workshop email',
-              copy: 'Right now, blank-page mornings probably eat an hour before you even start writing. Five days from Monday, you’ll have a tested editing checklist and three real outreach templates built in your own voice.\n\nBecause I review every participant’s drafts personally, I keep cohorts to 15 people and close doors Friday at 5 PM so Monday’s group starts together.\n\nReserve your seat here -> [Claim a May Workshop Seat]\n\n(Not the right month? Totally fine—next cohort opens in July.)',
+              copy: 'Right now, blank-page mornings probably eat an hour before you even start writing. Five days from Monday, you’ll have a tested editing checklist and three real outreach templates built in your own voice.\n\nBecause I review every participant’s drafts personally, I keep cohorts to 15 people and close doors Friday at 5 PM so Monday’s group starts together.\n\nReserve your seat here -> [Claim a May Workshop Seat]\n\n(Not the right month? Totally fine, next cohort opens in July.)',
               analysis:
                 'Compact BAB contrast in two crisp sentences, authentic capacity reason, specific action-oriented CTA label, and calm confidence ("Not the right month? Totally fine") that eliminates pushiness.',
             },
@@ -617,7 +617,7 @@ export const module04: Module = {
           bullets: [
             'Over-agitating in PAS until you sound cruel or melodramatic ("Is your failing business keeping you awake crying at 3 AM?").',
             'Using "Click here" or "Submit" as CTA labels instead of stating what happens next ("See the 3-step checklist", "Pick a Tuesday slot").',
-            'Putting two or three different CTAs in one short message (Reply + Book a call + Read our blog)—split choices freeze action.',
+            'Putting two or three different CTAs in one short message (Reply + Book a call + Read our blog), split choices freeze action.',
             'Faking scarcity ("Doors closing forever!") and reopening the exact same offer 48 hours later.',
           ],
         },
@@ -647,7 +647,7 @@ export const module04: Module = {
           id: 'vb-4-3-decision-tree',
           type: 'decision-tree',
           title: 'Which Persuasion Framework Fits This Message?',
-          caption: 'Pick the right architecture based on audience awareness and message length—never force one formula everywhere.',
+          caption: 'Pick the right architecture based on audience awareness and message length, never force one formula everywhere.',
           textSummary:
             'Decision tree matching Cold Problem -> Light PAS, Warm Transformation -> BAB, Promotional Newsletter -> AIDA, Product Update -> FAB, and High-Trust Launch -> 4Ps.',
           rootQuestion: 'What is the primary goal and context of your message?',
@@ -705,7 +705,7 @@ export const module04: Module = {
           after: {
             label: 'After (Confident & Honest)',
             content:
-              'I only take two teardown sprints a month so I can write every sequence myself—and June has one slot open starting the 10th. Want me to send the 1-page scope? Totally fine if Q3 fits better.',
+              'I only take two teardown sprints a month so I can write every sequence myself, and June has one slot open starting the 10th. Want me to send the 1-page scope? Totally fine if Q3 fits better.',
             notes: [
               'Transparent operational reason for limit ("write every sequence myself").',
               'Calm, low-friction CTA ("send the 1-page scope").',

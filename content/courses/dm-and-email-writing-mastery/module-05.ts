@@ -11,9 +11,9 @@ export const module05: Module = {
     title: 'The Uninterested Prospect: Continuing a Cold DM Naturally',
     personaRole: 'Kieran, Founder of a boutique 8-person web design studio on LinkedIn',
     scenarioBrief:
-      'You want to explore becoming Kieran’s go-to freelance email copywriter for his client retainers. He replies to your first DM with minimal energy: "Thanks, we mostly handle copy in-house right now." Most writers either give up instantly or pitch aggressively—your job is to continue naturally without being pushy.',
+      'You want to explore becoming Kieran’s go-to freelance email copywriter for his client retainers. He replies to your first DM with minimal energy: "Thanks, we mostly handle copy in-house right now." Most writers either give up instantly or pitch aggressively, your job is to continue naturally without being pushy.',
     constraints: [
-      'Keep every DM under 55 words—write like a real LinkedIn chat, not an email.',
+      'Keep every DM under 55 words, write like a real LinkedIn chat, not an email.',
       'Acknowledge his reply gracefully; never argue with "we handle it in-house".',
       'Ask one thoughtful, low-pressure question or leave a helpful door open.',
     ],
@@ -22,7 +22,7 @@ export const module05: Module = {
         id: 'sim-c1-m5-s1',
         stageTitle: 'Stage 1: Respond to "We Handle It In-House"',
         situation:
-          'Kieran wrote: "Thanks, we mostly handle copy in-house right now." He isn’t hostile—just busy and guarded against persistent salespeople.',
+          'Kieran wrote: "Thanks, we mostly handle copy in-house right now." He isn’t hostile, just busy and guarded against persistent salespeople.',
         prompt:
           'Write a natural 2–3 sentence DM reply that validates his setup, avoids pitching, and opens an easy curiosity door.',
         selfCheckPoints: [
@@ -31,7 +31,7 @@ export const module05: Module = {
           'Is your question easy to answer or easy to ignore respectfully?',
         ],
         debriefNote:
-          'When someone says "we handle it in-house", pushing back breaks rapport immediately. Saying "Makes total sense—having copy close to design keeps projects tight. Out of curiosity, do client welcome/post-launch email flows ever bottleneck your designers when launches stack up?" respects their model while exploring real overflow triggers.',
+          'When someone says "we handle it in-house", pushing back breaks rapport immediately. Saying "Makes total sense, having copy close to design keeps projects tight. Out of curiosity, do client welcome/post-launch email flows ever bottleneck your designers when launches stack up?" respects their model while exploring real overflow triggers.',
       },
       {
         id: 'sim-c1-m5-s2',
@@ -46,7 +46,7 @@ export const module05: Module = {
           'Is there zero demand for a call right now?',
         ],
         debriefNote:
-          'Silence after "not right now" simply means timing wasn’t active. A short note commenting on a real studio launch ("Saw the RoastCo site go live—clean mobile nav. If overflow email flows hit next month, happy to send two sample flows anytime.") keeps you top-of-mind with class.',
+          'Silence after "not right now" simply means timing wasn’t active. A short note commenting on a real studio launch ("Saw the RoastCo site go live, clean mobile nav. If overflow email flows hit next month, happy to send two sample flows anytime.") keeps you top-of-mind with class.',
       },
       {
         id: 'sim-c1-m5-s3',
@@ -72,7 +72,7 @@ export const module05: Module = {
       title: 'Purpose of a DM, Research Before Messaging & Natural Opening Lines',
       estimatedMinutes: 25,
       objectives: [
-        'Explain why the goal of a first DM is starting a real conversation—not closing a deal inside message #1.',
+        'Explain why the goal of a first DM is starting a real conversation, not closing a deal inside message #1.',
         'Distinguish cold DMs from warm DMs (commenters, mutuals, profile viewers) and match tone accordingly.',
         'Write natural 1–3 line opening DMs that avoid the "pitch slap" and read like real chat.',
       ],
@@ -88,14 +88,14 @@ export const module05: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Almost everyone hates receiving a 180-word sales pitch disguised as a friendly DM right after accepting a connection request. People delete or mute those senders instantly because they violated an unspoken social rule: chat spaces are for humans talking *with* each other, not broadcasting *at* each other.',
-            'When you treat a DM as a low-pressure human conversation starter, reply rates soar—and even people who do not need you today remember you fondly.',
+            'When you treat a DM as a low-pressure human conversation starter, reply rates soar, and even people who do not need you today remember you fondly.',
           ],
         },
         {
           heading: '3. The psychology behind it',
           paragraphs: [
-            'Social platforms carry strong **interpersonal norms**. When someone opens LinkedIn, Instagram, or X messages, their brain expects short, reciprocal turns—like bumping into someone at an industry meetup. Sending a four-paragraph sales brochure breaks conversational turn-taking norms and triggers immediate defensive rejection.',
-            'Conversely, **low-commitment conversational openings**—referencing shared context or a real detail from their recent post—feel socially normal and cost almost zero effort to answer.',
+            'Social platforms carry strong **interpersonal norms**. When someone opens LinkedIn, Instagram, or X messages, their brain expects short, reciprocal turns, like bumping into someone at an industry meetup. Sending a four-paragraph sales brochure breaks conversational turn-taking norms and triggers immediate defensive rejection.',
+            'Conversely, **low-commitment conversational openings**, referencing shared context or a real detail from their recent post, feel socially normal and cost almost zero effort to answer.',
           ],
         },
         {
@@ -106,7 +106,7 @@ export const module05: Module = {
           bullets: [
             '1. Goal of DM #1 = One Reply, Not a Sale: Never pitch services, link calendars, or drop case-study PDFs in message #1 unless someone explicitly asked.',
             '2. Warm DMs (they liked, commented, viewed, or followed): Reference the exact trigger immediately ("Saw your comment on Priya’s pricing post...") and ask a light follow-up question.',
-            '3. Cold DMs (no prior contact): Anchor in one specific recent observation from their feed, profile, or site—then ask a genuine peer-level question.',
+            '3. Cold DMs (no prior contact): Anchor in one specific recent observation from their feed, profile, or site, then ask a genuine peer-level question.',
             '4. Match Chat Length: Keep DM #1 between 15 and 45 words. Use 1–2 short lines.',
           ],
         },
@@ -120,7 +120,7 @@ export const module05: Module = {
               tier: 'bad',
               label: 'The Classic "Pitch Slap"',
               context: 'Cold LinkedIn DM after connecting',
-              copy: 'Thanks for connecting, Rahul! At GrowthForge Digital, we help B2B SaaS brands scale pipeline through AI-powered outbound and conversion copywriting. We’ve generated millions for clients! Would love to hop on a quick 15-min intro call this week—here’s my calendar: [link].',
+              copy: 'Thanks for connecting, Rahul! At GrowthForge Digital, we help B2B SaaS brands scale pipeline through AI-powered outbound and conversion copywriting. We’ve generated millions for clients! Would love to hop on a quick 15-min intro call this week, here’s my calendar: [link].',
               analysis:
                 'Violates every DM rule: fake gratitude ("Thanks for connecting!"), immediate canned pitch, unverifiable hype, and a calendar link shoved in message #1.',
             },
@@ -128,15 +128,15 @@ export const module05: Module = {
               tier: 'average',
               label: 'Polite Fake-Casual Question',
               context: 'Cold LinkedIn DM',
-              copy: 'Hi Rahul, congrats on the new role posting! Quick question—how is your outbound lead generation going right now?',
+              copy: 'Hi Rahul, congrats on the new role posting! Quick question, how is your outbound lead generation going right now?',
               analysis:
-                'Short, which helps, yet "Quick question—how is your X going right now?" is a worn-out setter script every founder spots instantly.',
+                'Short, which helps, yet "Quick question, how is your X going right now?" is a worn-out setter script every founder spots instantly.',
             },
             {
               tier: 'good',
               label: 'Natural Observation + Real Question',
               context: 'Cold LinkedIn DM',
-              copy: 'Hey Rahul — saw you’re hiring your first PMM. Curious: are they taking over onboarding emails first, or mostly homepage positioning?',
+              copy: 'Hey Rahul ,  saw you’re hiring your first PMM. Curious: are they taking over onboarding emails first, or mostly homepage positioning?',
               analysis:
                 '22 words, zero pitch, reads like a real person curious about their setup. Easy to answer in five seconds.',
             },
@@ -144,7 +144,7 @@ export const module05: Module = {
               tier: 'excellent',
               label: 'Warm Peer Resonance + Effortless Reply',
               context: 'Warm LinkedIn DM (after Rahul replied to your comment)',
-              copy: 'Rahul — loved your point in the comments about first-time PMMs getting pulled into sales decks on week one. When you bring yours on, is launch messaging or onboarding activation the bigger fire right now?',
+              copy: 'Rahul ,  loved your point in the comments about first-time PMMs getting pulled into sales decks on week one. When you bring yours on, is launch messaging or onboarding activation the bigger fire right now?',
               analysis:
                 'Seamless continuation from a public comment, shows genuine domain understanding without lecturing, and invites a candid 1-sentence answer.',
             },
@@ -160,19 +160,19 @@ export const module05: Module = {
               context: 'Warm DM (Newsletter / Post Engagement)',
               situation: 'Someone liked two of your posts about e-commerce retention.',
               application:
-                '"Hey Maya — noticed you’ve been checking out the retention breakdowns. Are you running Klaviyo flows in-house for your store right now?"',
+                '"Hey Maya ,  noticed you’ve been checking out the retention breakdowns. Are you running Klaviyo flows in-house for your store right now?"',
             },
             {
               context: 'Cold outreach',
               situation: 'Messaging a SaaS podcast host.',
               application:
-                '"Hey Ben — your episode with Sara on churn interviews was sharp, especially the exit-survey bit. Quick question: are you booking founder/operator guests for Q3 yet?"',
+                '"Hey Ben ,  your episode with Sara on churn interviews was sharp, especially the exit-survey bit. Quick question: are you booking founder/operator guests for Q3 yet?"',
             },
             {
               context: 'Business communication',
               situation: 'DMing a peer designer about collaborating on overflow projects.',
               application:
-                '"Hey Nina — really admired the clean checkout work you shared for PeakRoast. Do you ever need an extra copywriter when client timelines overlap, or are you covered in-house?"',
+                '"Hey Nina ,  really admired the clean checkout work you shared for PeakRoast. Do you ever need an extra copywriter when client timelines overlap, or are you covered in-house?"',
             },
           ],
         },
@@ -182,10 +182,10 @@ export const module05: Module = {
             'Avoid these common DM opening mistakes:',
           ],
           bullets: [
-            'Sending "Hey [First Name], how’s your week going?" with zero context—forcing the recipient to ask "What do you want?"',
+            'Sending "Hey [First Name], how’s your week going?" with zero context, forcing the recipient to ask "What do you want?"',
             'Writing a mini-essay in DM #1 so the preview turns into a terrifying wall of mobile bubbles.',
             'Using hollow flattery ("I’m inspired by your incredible journey!") instead of referencing one specific detail.',
-            'Faking curiosity when you have zero real interest in their answer—people spot bait questions immediately.',
+            'Faking curiosity when you have zero real interest in their answer, people spot bait questions immediately.',
           ],
         },
         {
@@ -195,7 +195,7 @@ export const module05: Module = {
           ],
           checklist: [
             'Word Count Under 45 Words: Fits comfortably in a single mobile chat screen without scrolling.',
-            'Real Anchor Named: References one true, recent detail (post, role, product flow, comment)—no vague compliments.',
+            'Real Anchor Named: References one true, recent detail (post, role, product flow, comment), no vague compliments.',
             'Zero Premature Pitch: Saves case studies, calendar links, and service descriptions until after a real reply.',
             '5-Second Answerability: Can they reply naturally with one line between meetings?',
           ],
@@ -302,7 +302,7 @@ export const module05: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Not every DM inbox has the same culture. A message that feels natural on **Instagram** can look slightly casual on **LinkedIn**, and a stiff LinkedIn note feels completely out of place in an Instagram creator’s DM requests.',
-            'In this lesson, we learn how to adapt your DMs across platforms and goals—from **networking** and **business partnerships** to **client acquisition** and **lead generation**—without ever drifting into spam.',
+            'In this lesson, we learn how to adapt your DMs across platforms and goals, from **networking** and **business partnerships** to **client acquisition** and **lead generation**, without ever drifting into spam.',
           ],
         },
         {
@@ -330,7 +330,7 @@ export const module05: Module = {
           bullets: [
             'LinkedIn Outreach (Professionals, B2B Founders, Agency Leads): Crisp, peer-to-peer business tone; anchor in company posts, role changes, hiring signals, or shared industry problems; avoid emojis overload.',
             'Instagram Outreach (E-commerce Founders, Creators, Local Brands, Coaches): Slightly warmer, visual/story-aware; react naturally to a Story, product drop, or Reel; avoid corporate stiffness ("Dear Founder").',
-            'Networking DMs: Lead with *why* you respect a specific piece of their work + a sharp question or shared insight—never ask "can I pick your brain for 30 minutes?".',
+            'Networking DMs: Lead with *why* you respect a specific piece of their work + a sharp question or shared insight, never ask "can I pick your brain for 30 minutes?".',
             'Partnership DMs (Agencies, Newsletters, Co-Marketing): Define the overlap in one line ("Your clients need X; we handle Y without competing") and suggest one concrete low-risk test.',
           ],
         },
@@ -344,7 +344,7 @@ export const module05: Module = {
               tier: 'bad',
               label: 'Spammy Mass Partnership Blast',
               context: 'Instagram DM to a boutique fitness studio owner',
-              copy: 'Hey boss!! 🔥🔥 Love your page! We scale fitness brands to $50k/mo using proven DM funnels! Let’s collab—drop your email so my team can send over a deck!! 🚀',
+              copy: 'Hey boss!! 🔥🔥 Love your page! We scale fitness brands to $50k/mo using proven DM funnels! Let’s collab, drop your email so my team can send over a deck!! 🚀',
               analysis:
                 'Pure spam caricature: hype emojis, generic flattery ("Love your page!"), income claims, and zero understanding of the owner’s actual business.',
             },
@@ -360,7 +360,7 @@ export const module05: Module = {
               tier: 'good',
               label: 'Clear Platform Match + Specific Partnership Angle',
               context: 'LinkedIn DM to a Webflow agency founder',
-              copy: 'Hi Ben — your recent Webflow build for OakLine looked super clean. When clients arrive without finished landing copy, do you handle writing in-house or bring in freelance conversion writers?\n\nI work with two dev studios on those exact sprint bottlenecks.',
+              copy: 'Hi Ben ,  your recent Webflow build for OakLine looked super clean. When clients arrive without finished landing copy, do you handle writing in-house or bring in freelance conversion writers?\n\nI work with two dev studios on those exact sprint bottlenecks.',
               analysis:
                 'Crisp LinkedIn tone, specific compliment, zero pressure, and names the exact agency bottleneck ("clients arriving without copy") cleanly.',
             },
@@ -368,7 +368,7 @@ export const module05: Module = {
               tier: 'excellent',
               label: 'Native Instagram Story Reply -> Mutual Business Opportunity',
               context: 'Instagram DM to a ceramic cookware brand founder',
-              copy: 'Saw your Story about packing 400 restock orders by hand this weekend—awesome problem to have. Quick thought: noticed your post-purchase box didn’t mention your care-guide email or referral code.\n\nI write retention flows for small homeware brands—happy to sketch 2 quick post-purchase email ideas tailored to your clay pans if you want to peek?',
+              copy: 'Saw your Story about packing 400 restock orders by hand this weekend, awesome problem to have. Quick thought: noticed your post-purchase box didn’t mention your care-guide email or referral code.\n\nI write retention flows for small homeware brands, happy to sketch 2 quick post-purchase email ideas tailored to your clay pans if you want to peek?',
               analysis:
                 'Feels 100% native to Instagram (replies directly to a real Story detail), offers sharp domain insight without sounding salesy, and proposes an effortless micro-deliverable.',
             },
@@ -384,19 +384,19 @@ export const module05: Module = {
               context: 'Networking (LinkedIn)',
               situation: 'Connecting with a senior strategist whose writing you follow.',
               application:
-                '"Your breakdown on B2B pricing tiers changed how I structure proposals—especially the anchoring section. No ask here, just wanted to say thanks and follow your work." (Zero hidden pitch builds lasting goodwill.)',
+                '"Your breakdown on B2B pricing tiers changed how I structure proposals, especially the anchoring section. No ask here, just wanted to say thanks and follow your work." (Zero hidden pitch builds lasting goodwill.)',
             },
             {
               context: 'Partnership (Instagram / Email)',
               situation: 'Proposing a guest workshop to an online community owner.',
               application:
-                '"Your members keep asking about cold email deliverability in Friday threads. Happy to run a free 25-minute Q&A next month with zero sales pitch—just practical checklists. Useful for the group?"',
+                '"Your members keep asking about cold email deliverability in Friday threads. Happy to run a free 25-minute Q&A next month with zero sales pitch, just practical checklists. Useful for the group?"',
             },
             {
               context: 'Client acquisition (LinkedIn)',
               situation: 'Spotting a startup hiring a part-time content lead.',
               application:
-                '"Saw the contract content role post. Until you fill that seat, I write 2–3 founder-led technical posts/week for DevTools teams—open to sharing two relevant samples in case you need bridge coverage?"',
+                '"Saw the contract content role post. Until you fill that seat, I write 2–3 founder-led technical posts/week for DevTools teams, open to sharing two relevant samples in case you need bridge coverage?"',
             },
           ],
         },
@@ -518,7 +518,7 @@ export const module05: Module = {
         id: 'assign-c1-5-2',
         title: 'Write Three Platform-Matched Networking, Partnership & Client DMs',
         instructions:
-          'Write three realistic DMs (30–55 words each):\n1. A **LinkedIn Partnership DM** to a web design studio owner offering overflow email or copy support without competing on design.\n2. An **Instagram Client-Acquisition DM** reacting to a boutique candle brand’s Story about launching a holiday gift box.\n3. A **Pure Networking DM** (LinkedIn or X) to a senior operator whose recent breakdown actually taught you something useful—with zero hidden pitch.',
+          'Write three realistic DMs (30–55 words each):\n1. A **LinkedIn Partnership DM** to a web design studio owner offering overflow email or copy support without competing on design.\n2. An **Instagram Client-Acquisition DM** reacting to a boutique candle brand’s Story about launching a holiday gift box.\n3. A **Pure Networking DM** (LinkedIn or X) to a senior operator whose recent breakdown actually taught you something useful, with zero hidden pitch.',
         deliverables: [
           '3 labelled DMs (each 30–55 words).',
           '2 sentences beneath each explaining platform tone, mutual exchange, and why it avoids spam signals.',
@@ -547,14 +547,14 @@ export const module05: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Many writers can send a decent opening DM—and then panic the moment the prospect replies. They either fire five rapid-fire sales qualification questions ("What’s your budget? Who’s the decision-maker?") or freeze when a prospect leaves them on "Seen".',
+            'Many writers can send a decent opening DM, and then panic the moment the prospect replies. They either fire five rapid-fire sales qualification questions ("What’s your budget? Who’s the decision-maker?") or freeze when a prospect leaves them on "Seen".',
             'In this lesson, you will learn how to guide a DM thread from first reply to genuine rapport, how to handle silence or minimal replies without desperation, and how to move a warm chat into a calendar booking smoothly.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Deals and opportunities rarely happen in DM #1; they happen in messages #2 through #5. If you turn message #2 into an interrogation, people stop replying. If you vanish after one unanswered nudge—or keep spamming "Any thoughts??"—you leave good relationships on the table.',
+            'Deals and opportunities rarely happen in DM #1; they happen in messages #2 through #5. If you turn message #2 into an interrogation, people stop replying. If you vanish after one unanswered nudge, or keep spamming "Any thoughts??", you leave good relationships on the table.',
             'Mastering conversational pacing lets you build genuine trust in short turns and recognise the exact moment a prospect is ready for a call.',
           ],
         },
@@ -562,7 +562,7 @@ export const module05: Module = {
           heading: '3. The psychology behind it',
           paragraphs: [
             'Healthy DM threads follow **conversational reciprocity and pacing**: each turn shares a small piece of insight or validation before asking one proportionate question. When you ask three heavy qualification questions in a row without giving anything back, it feels like an interrogation rather than a dialogue.',
-            'Meanwhile, **silence in DMs** is usually noise, not rejection: people read a chat on a train, intend to reply at their desk, and forget. Interpreting silence calmly—rather than emotionally—prevents passive-aggressive follow-ups ("Guess you’re too busy!") that burn bridges.',
+            'Meanwhile, **silence in DMs** is usually noise, not rejection: people read a chat on a train, intend to reply at their desk, and forget. Interpreting silence calmly, rather than emotionally, prevents passive-aggressive follow-ups ("Guess you’re too busy!") that burn bridges.',
           ],
         },
         {
@@ -571,16 +571,16 @@ export const module05: Module = {
             'Follow this four-stage conversational arc in DMs:',
           ],
           bullets: [
-            '1. Reflect Before Asking (Message #2): Acknowledge what they just said ("Got it—handing onboarding docs inside Notion makes sense at 15 people") + add 1 tiny helpful observation + ask 1 natural follow-up question.',
-            '2. Handle Silence Calmly (2–3 Light Touches Max): Wait 4–5 business days, then reply with a short context-bump or fresh angle ("Saw you launched the new tier this week—still tinkering with onboarding, or shelved for now?"). After 2–3 calm tries, close gracefully.',
-            '3. Handle Polite Rejection with Class: ("Not a priority right now" -> "Totally fair—appreciate the straight answer. Shout if Q4 gets busy.") Staying warm turns many "not nows" into future referrals.',
-            '4. Bridge to a Meeting Only After Shared Problem Clarity: Once they confirm a real gap AND timing, offer a bounded next step ("Worth spending 12 minutes comparing how two similar teams fixed this? I have Thu 2 PM or Fri 10 AM free—or happy to keep chatting here.").',
+            '1. Reflect Before Asking (Message #2): Acknowledge what they just said ("Got it, handing onboarding docs inside Notion makes sense at 15 people") + add 1 tiny helpful observation + ask 1 natural follow-up question.',
+            '2. Handle Silence Calmly (2–3 Light Touches Max): Wait 4–5 business days, then reply with a short context-bump or fresh angle ("Saw you launched the new tier this week, still tinkering with onboarding, or shelved for now?"). After 2–3 calm tries, close gracefully.',
+            '3. Handle Polite Rejection with Class: ("Not a priority right now" -> "Totally fair, appreciate the straight answer. Shout if Q4 gets busy.") Staying warm turns many "not nows" into future referrals.',
+            '4. Bridge to a Meeting Only After Shared Problem Clarity: Once they confirm a real gap AND timing, offer a bounded next step ("Worth spending 12 minutes comparing how two similar teams fixed this? I have Thu 2 PM or Fri 10 AM free, or happy to keep chatting here.").',
           ],
         },
         {
           heading: '5. Examples',
           paragraphs: [
-            'Watch how four sellers handle the exact same moment—a prospect replies to DM #1 with: "Yeah, our trial-to-paid drop-off has been bugging me lately."',
+            'Watch how four sellers handle the exact same moment, a prospect replies to DM #1 with: "Yeah, our trial-to-paid drop-off has been bugging me lately."',
           ],
           examples: [
             {
@@ -603,7 +603,7 @@ export const module05: Module = {
               tier: 'good',
               label: 'Reflect + One Meaningful Diagnostic Question',
               context: 'DM #2 reply',
-              copy: 'Tough spot—getting signups in the door only to watch them stall in week one is frustrating. Are most people dropping off before connecting data, or after seeing the first dashboard?',
+              copy: 'Tough spot, getting signups in the door only to watch them stall in week one is frustrating. Are most people dropping off before connecting data, or after seeing the first dashboard?',
               analysis:
                 'Validates the emotion, shows real domain knowledge by naming the two most common drop-off points, and asks one easy question.',
             },
@@ -611,7 +611,7 @@ export const module05: Module = {
               tier: 'excellent',
               label: 'Insight-Led Rapport -> Natural Meeting Bridge (2-Turn Flow)',
               context: 'DM #2 -> Prospect answers "Before connecting data" -> DM #3',
-              copy: 'DM #2: Makes total sense—watching good signups stall early is exhausting. Are most dropping before connecting their data source, or after?\n\n[Prospect: "Before connecting data—setup takes 20 mins."]\n\nDM #3: Ah, that 20-minute empty-state wall is brutal. Adding a dummy sample workspace usually lets people feel the payoff before doing setup work. If you want, happy to walk through two real examples in 12 mins Thursday afternoon—or I can just send screenshots here. Which is easier?',
+              copy: 'DM #2: Makes total sense, watching good signups stall early is exhausting. Are most dropping before connecting their data source, or after?\n\n[Prospect: "Before connecting data, setup takes 20 mins."]\n\nDM #3: Ah, that 20-minute empty-state wall is brutal. Adding a dummy sample workspace usually lets people feel the payoff before doing setup work. If you want, happy to walk through two real examples in 12 mins Thursday afternoon, or I can just send screenshots here. Which is easier?',
               analysis:
                 'Superb conversational craft. Reflects + diagnoses first, drops one genuinely helpful insight without holding it hostage, and offers a low-pressure choice between a 12-minute call or screenshots in chat.',
             },
@@ -627,13 +627,13 @@ export const module05: Module = {
               context: 'Cold outreach (Silence)',
               situation: 'Your thoughtful DM got marked "Seen" 5 days ago with no reply.',
               application:
-                'Send a zero-guilt nudge: "Know weeks get noisy—just wanted to check if onboarding flow fixes are even on your Q3 radar right now, or totally back-burnered?"',
+                'Send a zero-guilt nudge: "Know weeks get noisy, just wanted to check if onboarding flow fixes are even on your Q3 radar right now, or totally back-burnered?"',
             },
             {
               context: 'Sales situations (Objection/Brush-off)',
               situation: 'Prospect replies: "Too swamped to look at anything new this month."',
               application:
-                '"Totally understand—launch sprints eat every spare hour. Mind if I check back in early next month once the dust settles?"',
+                '"Totally understand, launch sprints eat every spare hour. Mind if I check back in early next month once the dust settles?"',
             },
             {
               context: 'Client conversations',
@@ -650,7 +650,7 @@ export const module05: Module = {
           ],
           bullets: [
             'Passive-aggressive silence nudges ("Thoughts??", "Just making sure you saw this!", "I know you’re busy BUT...").',
-            'Never moving toward an ask—chatting aimlessly for 14 messages as a "friend" until the pivot feels sneaky.',
+            'Never moving toward an ask, chatting aimlessly for 14 messages as a "friend" until the pivot feels sneaky.',
             'Ignoring what the prospect just said and pasting your pre-written script line anyway.',
             'Offering *only* a cold scheduling link instead of giving 1–2 concrete time options alongside it.',
           ],
@@ -719,7 +719,7 @@ export const module05: Module = {
         {
           id: 'kc-c1-5-3-2',
           question: 'Why is giving a prospect a choice ("happy to walk through it in 12 mins Thursday, or I can send screenshots here") so effective for booking calls?',
-          selfCheckHint: 'Offering a safe async escape reduces pressure and autonomy threat—which ironically makes people *more* comfortable saying yes to the call.',
+          selfCheckHint: 'Offering a safe async escape reduces pressure and autonomy threat, which ironically makes people *more* comfortable saying yes to the call.',
         },
         {
           id: 'kc-c1-5-3-3',
@@ -731,14 +731,14 @@ export const module05: Module = {
         id: 'assign-c1-5-3',
         title: 'Write a Complete 4-Turn DM Thread + Silence Recovery Sequence',
         instructions:
-          'Scenario: You help B2B service agencies turn messy client intake forms into smooth onboarding portals.\n\nPart A: Write a realistic 4-message progression showing *your* side of a DM thread (and write realistic 1-line prospect replies in brackets between your turns):\n- Turn 1: Your cold DM opener.\n- [Prospect gives a guarded/short reply]\n- Turn 2: Your Reflect + Diagnostic Question.\n- [Prospect confirms a real pain]\n- Turn 3: Your mini-insight + low-pressure meeting bridge.\n\nPart B: Separately, write 2 calm silence-recovery DMs (Day 5 and Day 14) for a different prospect who left Turn 1 on "Seen"—ending with a graceful exit.',
+          'Scenario: You help B2B service agencies turn messy client intake forms into smooth onboarding portals.\n\nPart A: Write a realistic 4-message progression showing *your* side of a DM thread (and write realistic 1-line prospect replies in brackets between your turns):\n- Turn 1: Your cold DM opener.\n- [Prospect gives a guarded/short reply]\n- Turn 2: Your Reflect + Diagnostic Question.\n- [Prospect confirms a real pain]\n- Turn 3: Your mini-insight + low-pressure meeting bridge.\n\nPart B: Separately, write 2 calm silence-recovery DMs (Day 5 and Day 14) for a different prospect who left Turn 1 on "Seen", ending with a graceful exit.',
         deliverables: [
           'Part A: Complete 4-turn DM dialogue (under 55 words per your turn).',
           'Part B: Day 5 nudge + Day 14 graceful close DMs.',
         ],
         minWords: 180,
         rubric: [
-          { criterion: 'Naturalness', weight: 30, description: 'Reads like real human chat at every turn—zero robotic transitions.' },
+          { criterion: 'Naturalness', weight: 30, description: 'Reads like real human chat at every turn, zero robotic transitions.' },
           { criterion: 'CTA effectiveness', weight: 25, description: 'Smooth, unforced transition from dialogue to meeting bridge.' },
           { criterion: 'Psychology', weight: 20, description: 'Respects autonomy, handles silence calmly, avoids interrogation.' },
           { criterion: 'Clarity', weight: 15, description: 'Concise turns under 55 words.' },

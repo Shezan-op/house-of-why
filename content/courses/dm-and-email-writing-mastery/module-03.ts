@@ -14,7 +14,7 @@ export const module03: Module = {
       'You want to pitch an employee onboarding newsletter/playbook service. Before messaging Hannah, you read her recent LinkedIn post ("Our new hires are drowning in Slack channels during week one") and noticed 40 open roles on her careers page, plus Glassdoor reviews mentioning "great culture, chaotic first 14 days".',
     constraints: [
       'Mirror Hannah’s own phrasing rather than stiff HR buzzwords.',
-      'Match her awareness stage—she knows the symptom ("drowning in Slack"), not your service yet.',
+      'Match her awareness stage, she knows the symptom ("drowning in Slack"), not your service yet.',
       'Do not mention creeping on Glassdoor awkwardly; use insights tactfully.',
     ],
     stages: [
@@ -39,22 +39,22 @@ export const module03: Module = {
         situation:
           'You decide to message Hannah on LinkedIn while hiring is active across 40 roles.',
         prompt:
-          'Write a 45–65 word LinkedIn DM connecting her public post and hiring surge to one specific onboarding insight—using her vocabulary, not yours.',
+          'Write a 45–65 word LinkedIn DM connecting her public post and hiring surge to one specific onboarding insight, using her vocabulary, not yours.',
         selfCheckPoints: [
           'Did you reference her actual post naturally without sycophantic flattery?',
           'Did you avoid creepy phrasing ("I read your Glassdoor reviews") while still addressing the chaotic first 14 days?',
           'Did you stay focused on her problem rather than launching into your resume?',
         ],
         debriefNote:
-          'Great prospect research stays mostly invisible like an iceberg—it shapes *what* problem you highlight ("helping new hires navigate week one without pinging ten Slack channels") without reciting a dossier of everything you stalked.',
+          'Great prospect research stays mostly invisible like an iceberg, it shapes *what* problem you highlight ("helping new hires navigate week one without pinging ten Slack channels") without reciting a dossier of everything you stalked.',
       },
       {
         id: 'sim-c1-m3-s3',
         stageTitle: 'Stage 3: Adapt the Message for a Different Stakeholder',
         situation:
-          'Hannah replies: "Interesting timing—our COO actually asked me to fix week-one ramp time before next month’s cohort. Can you send something I can forward to him?"',
+          'Hannah replies: "Interesting timing, our COO actually asked me to fix week-one ramp time before next month’s cohort. Can you send something I can forward to him?"',
         prompt:
-          'Write a short forwardable email blurb (under 85 words) tailored for a B2B COO—shifting from people-experience empathy to operational ramp speed and manager time.',
+          'Write a short forwardable email blurb (under 85 words) tailored for a B2B COO, shifting from people-experience empathy to operational ramp speed and manager time.',
         selfCheckPoints: [
           'Did you shift motivation from HR day-one comfort to COO priorities (faster productivity, fewer manager interruptions across 40 hires)?',
           'Is it written in third-person friendly or easily forwardable format?',
@@ -80,7 +80,7 @@ export const module03: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Most bad outreach makes the same mistake: it treats every reader as if they are already shopping for what you sell. In reality, people sit at very different mental starting points—and they experience problems at different depths.',
+            'Most bad outreach makes the same mistake: it treats every reader as if they are already shopping for what you sell. In reality, people sit at very different mental starting points, and they experience problems at different depths.',
             'Today we learn how to uncover what buyers actually care about (pain points and aspirations) and how to match your message to their exact **awareness stage** so you meet them where their mind already is.',
           ],
         },
@@ -99,7 +99,7 @@ export const module03: Module = {
           ],
           callout: {
             label: 'Origin Note',
-            body: 'The five customer awareness stages are a foundational commercial copywriting framework rather than a laboratory psychological law—yet they align cleanly with how people allocate attention based on perceived problem relevance.',
+            body: 'The five customer awareness stages are a foundational commercial copywriting framework rather than a laboratory psychological law, yet they align cleanly with how people allocate attention based on perceived problem relevance.',
             tone: 'insight',
           },
         },
@@ -109,7 +109,7 @@ export const module03: Module = {
             'Match your opening message to the recipient’s stage:',
           ],
           bullets: [
-            '1. Unaware (does not know a problem exists): Lead with a concrete observation or surprising pattern from their own world—never your product.',
+            '1. Unaware (does not know a problem exists): Lead with a concrete observation or surprising pattern from their own world, never your product.',
             '2. Problem-Aware (feels the frustration, does not know the fix): Name the exact pain clearly and show why it happens before introducing a path forward.',
             '3. Solution-Aware (knows fixes exist, exploring types): Show why your specific approach solves the flaw in common alternatives.',
             '4. Product-Aware (knows you, unsure if right for them): Focus on specific proof, risk reduction, and fit for their exact case.',
@@ -142,7 +142,7 @@ export const module03: Module = {
               tier: 'good',
               label: 'Matched to Problem-Aware',
               context: 'Cold email to a Problem-Aware founder',
-              copy: 'Hi Devon — saw your note about month-two churn creeping up.\n\nA lot of B2B tools lose silent customers simply because failed card retries stop after day three without telling the account owner. Have you checked how much of last month’s churn was passive payment failure vs actual cancellations?',
+              copy: 'Hi Devon ,  saw your note about month-two churn creeping up.\n\nA lot of B2B tools lose silent customers simply because failed card retries stop after day three without telling the account owner. Have you checked how much of last month’s churn was passive payment failure vs actual cancellations?',
               analysis:
                 'Hits the bullseye for Problem-Aware. Starts right inside the problem Devon already feels, reframes a hidden cause, and asks a smart diagnostic question before pitching any software.',
             },
@@ -150,7 +150,7 @@ export const module03: Module = {
               tier: 'excellent',
               label: 'Problem-Aware + Deep Empathy & Aspiration Bridge',
               context: 'Cold email to a Problem-Aware founder',
-              copy: 'Hi Devon — your post about watching month-two churn eat into new signups resonated.\n\nBefore touching onboarding or pricing, one quiet leak we keep seeing in self-serve SaaS is involuntary churn: expired cards silently cancelling active teams who never meant to leave.\n\nIf you haven’t split involuntary vs voluntary churn yet, I wrote a 4-line SQL/Stripe check you can run in two minutes—want me to send it over?',
+              copy: 'Hi Devon ,  your post about watching month-two churn eat into new signups resonated.\n\nBefore touching onboarding or pricing, one quiet leak we keep seeing in self-serve SaaS is involuntary churn: expired cards silently cancelling active teams who never meant to leave.\n\nIf you haven’t split involuntary vs voluntary churn yet, I wrote a 4-line SQL/Stripe check you can run in two minutes, want me to send it over?',
               analysis:
                 'Exceptional stage alignment. Validates the founder’s real pain ("eating into new signups"), isolates a concrete mechanism, and gives a zero-pitch diagnostic tool that moves him smoothly toward Solution-Aware.',
             },
@@ -172,13 +172,13 @@ export const module03: Module = {
               context: 'Sales situations',
               situation: 'Following up with a warm prospect who attended your webinar and visited your pricing page twice (Product-Aware).',
               application:
-                'Skip basic problem education—they already care. Address specific fit questions, implementation timeline, and relevant case proof.',
+                'Skip basic problem education, they already care. Address specific fit questions, implementation timeline, and relevant case proof.',
             },
             {
               context: 'Cold outreach',
               situation: 'Messaging a local clinic whose website has no mobile click-to-call button (Unaware).',
               application:
-                'Open with a factual observation ("When I tapped your phone number on iPhone Safari, it didn’t dial—patients have to copy-paste it") so they see the problem first.',
+                'Open with a factual observation ("When I tapped your phone number on iPhone Safari, it didn’t dial, patients have to copy-paste it") so they see the problem first.',
             },
           ],
         },
@@ -191,7 +191,7 @@ export const module03: Module = {
             'Sending "Most Aware" discount pitches to cold prospects who do not know your brand exists.',
             'Explaining basic industry definitions ("Email marketing has high ROI!") to experienced buyers who are already Solution- or Product-Aware.',
             'Stopping at surface pain ("needs more leads") instead of uncovering the concrete operational headache ("spending weekends writing proposals for unqualified tyre-kickers").',
-            'Ignoring aspiration—people buy relief from pain AND progress toward a calmer, stronger state.',
+            'Ignoring aspiration, people buy relief from pain AND progress toward a calmer, stronger state.',
           ],
         },
         {
@@ -203,7 +203,7 @@ export const module03: Module = {
             'Identify the recipient’s stage right now (Unaware, Problem-Aware, Solution-Aware, Product-Aware, or Most Aware).',
             'Write down their surface pain AND the deeper emotional/operational cost behind it.',
             'Choose an opening line calibrated strictly to that stage (Observation -> Problem -> Mechanism -> Proof -> Offer).',
-            'Ask only for the *next* stage shift—not a 5-stage leap in a single message.',
+            'Ask only for the *next* stage shift, not a 5-stage leap in a single message.',
           ],
         },
         {
@@ -215,7 +215,7 @@ export const module03: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'Great messaging meets the reader inside the conversation already happening in their head. Diagnose their pain depth and awareness stage first—then guide them one natural step forward.',
+            'Great messaging meets the reader inside the conversation already happening in their head. Diagnose their pain depth and awareness stage first, then guide them one natural step forward.',
           ],
         },
       ],
@@ -224,7 +224,7 @@ export const module03: Module = {
           id: 'vb-c1-3-1-funnel',
           type: 'funnel',
           title: 'Matching Your Message to Customer Awareness Stages',
-          caption: 'Each awareness stage requires a different message job—never skip stages on cold prospects.',
+          caption: 'Each awareness stage requires a different message job, never skip stages on cold prospects.',
           textSummary:
             'Five-stage awareness funnel from Unaware to Most Aware showing audience mental state, message goal, and drop-off risk.',
           stages: [
@@ -331,7 +331,7 @@ export const module03: Module = {
           heading: '3. The psychology behind it',
           paragraphs: [
             'In **B2C** decisions, the buyer and the end-user are usually the same person. Purchase hesitation centres on personal budget, product trust ("will this actually work for me?"), and buyer’s remorse.',
-            'In **B2B** decisions, the buyer often risks *professional reputation* and *team workflow disruption* on top of company money. Multiple people may influence the yes: a champion (feels the daily pain), a technical evaluator (checks risk/integration), and a budget holder (checks ROI and payback). Your email to a champion often gets forwarded—so it has to survive scrutiny from people who were never on your first call.',
+            'In **B2B** decisions, the buyer often risks *professional reputation* and *team workflow disruption* on top of company money. Multiple people may influence the yes: a champion (feels the daily pain), a technical evaluator (checks risk/integration), and a budget holder (checks ROI and payback). Your email to a champion often gets forwarded, so it has to survive scrutiny from people who were never on your first call.',
           ],
         },
         {
@@ -371,7 +371,7 @@ export const module03: Module = {
               tier: 'good',
               label: 'Role-Matched B2B Trigger',
               context: 'Cold email to an e-commerce Head of Operations',
-              copy: 'Hi Sam — noticed you run three regional warehouses alongside your Shopify Plus store. When teams expand past two warehouses, reconciling split-shipment refunds in spreadsheets usually eats Friday afternoons.\n\nHappy to share how two multi-warehouse brands automated that reconciliation—worth a quick look?',
+              copy: 'Hi Sam ,  noticed you run three regional warehouses alongside your Shopify Plus store. When teams expand past two warehouses, reconciling split-shipment refunds in spreadsheets usually eats Friday afternoons.\n\nHappy to share how two multi-warehouse brands automated that reconciliation, worth a quick look?',
               analysis:
                 'Strong ICP precision ("three regional warehouses + Shopify Plus") and speaks directly to the Ops lead’s concrete weekly pain.',
             },
@@ -379,7 +379,7 @@ export const module03: Module = {
               tier: 'excellent',
               label: 'Persona + Committee-Ready B2B Precision',
               context: 'Cold email to an e-commerce Head of Operations',
-              copy: 'Hi Sam — saw your ops team added a third warehouse in Leeds this quarter.\n\nUsually that’s the exact moment split-shipment inventory mismatches start creeping into weekly finance closes and causing back-and-forth with customer support.\n\nIf reconciling those across warehouses is already taking hours each Friday, I can send a 2-minute breakdown you can also share with finance showing how similar 3PL setups fix it without changing ERPs. Useful?',
+              copy: 'Hi Sam ,  saw your ops team added a third warehouse in Leeds this quarter.\n\nUsually that’s the exact moment split-shipment inventory mismatches start creeping into weekly finance closes and causing back-and-forth with customer support.\n\nIf reconciling those across warehouses is already taking hours each Friday, I can send a 2-minute breakdown you can also share with finance showing how similar 3PL setups fix it without changing ERPs. Useful?',
               analysis:
                 'Masterful. Uses a real growth trigger (new Leeds warehouse), names the exact cross-team friction (ops + finance + support), removes implementation fear ("without changing ERPs"), and makes the asset forwardable to the CFO.',
             },
@@ -419,8 +419,8 @@ export const module03: Module = {
           bullets: [
             'Building fictional fluff personas ("Marketing Mary, age 34, likes oat lattes") instead of operational personas ("Series A PMM measured on trial-to-paid activation, terrified of shipping off-brand copy").',
             'Writing to a B2B middle manager using founder-ego hype, or writing to a founder using granular tool-admin jargon.',
-            'Forgetting the hidden committee—writing an email that convinces your reader, but gives them zero ammunition to convince their partner or boss.',
-            'Treating B2C buyers as purely irrational or B2B buyers as purely robotic—both feel emotion and want logical justification.',
+            'Forgetting the hidden committee, writing an email that convinces your reader, but gives them zero ammunition to convince their partner or boss.',
+            'Treating B2C buyers as purely irrational or B2B buyers as purely robotic, both feel emotion and want logical justification.',
           ],
         },
         {
@@ -536,14 +536,14 @@ export const module03: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Great writers rarely invent brilliant wording out of thin air—they listen carefully and borrow the exact words their audience already uses when frustrated or excited. That practice is called **Voice-of-Customer (VoC) research**.',
+            'Great writers rarely invent brilliant wording out of thin air, they listen carefully and borrow the exact words their audience already uses when frustrated or excited. That practice is called **Voice-of-Customer (VoC) research**.',
             'In this lesson, you will learn how to research an individual prospect in under five minutes, how to mine public reviews and interviews for authentic buyer language, and how to look past polite surface answers to spot what customers truly want.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'When you describe a prospect’s problem using *vendor words* ("streamline cross-functional alignment"), they skim right past it. When you describe it using *their words* ("stop chasing three Slack threads just to approve one invoice"), they pause and think, "Wait—how did you know that’s happening here?"',
+            'When you describe a prospect’s problem using *vendor words* ("streamline cross-functional alignment"), they skim right past it. When you describe it using *their words* ("stop chasing three Slack threads just to approve one invoice"), they pause and think, "Wait, how did you know that’s happening here?"',
             'Furthermore, customers often tell surveys polite answers ("We want better analytics") when their real motive is emotional or practical ("I want to stop spending Sunday night building Monday’s slide deck"). Writing to the real motive doubles your message’s punch.',
           ],
         },
@@ -563,9 +563,9 @@ export const module03: Module = {
             'Combine a rapid prospect check with VoC mining:',
           ],
           bullets: [
-            'Step 1 — The 5-Minute Prospect Scan (1-to-1 Outreach): Check three fast places—(a) their recent posts/interviews, (b) company changelog/careers/pricing page, and (c) the product experience itself (signup, checkout, onboarding). Look for ONE real observation.',
-            'Step 2 — Mine Public VoC (1-to-Many Messaging): Read 1-star to 4-star reviews of competitors (G2, Trustpilot, Reddit, app stores, Amazon). Highlight the exact verbs and adjectives angry or delighted customers repeat.',
-            'Step 3 — Ask "Why Does That Matter on Tuesday Morning?": Whenever a customer says an abstract goal ("I want better reporting"), translate it into a concrete moment ("so I can answer my CEO’s question in 30 seconds without exporting four CSVs").',
+            'Step 1 ,  The 5-Minute Prospect Scan (1-to-1 Outreach): Check three fast places, (a) their recent posts/interviews, (b) company changelog/careers/pricing page, and (c) the product experience itself (signup, checkout, onboarding). Look for ONE real observation.',
+            'Step 2 ,  Mine Public VoC (1-to-Many Messaging): Read 1-star to 4-star reviews of competitors (G2, Trustpilot, Reddit, app stores, Amazon). Highlight the exact verbs and adjectives angry or delighted customers repeat.',
+            'Step 3 ,  Ask "Why Does That Matter on Tuesday Morning?": Whenever a customer says an abstract goal ("I want better reporting"), translate it into a concrete moment ("so I can answer my CEO’s question in 30 seconds without exporting four CSVs").',
           ],
         },
         {
@@ -594,7 +594,7 @@ export const module03: Module = {
               tier: 'good',
               label: 'Uses Specific VoC Language',
               context: 'Marketing email to agency owners',
-              copy: 'If starting Monday means asking three designers "Wait, is the client deck in Figma, Slack, or Drive?"—you don’t have a talent problem, you have a handoff problem.\n\nFlowBoard keeps every client feedback thread tied to the exact task.',
+              copy: 'If starting Monday means asking three designers "Wait, is the client deck in Figma, Slack, or Drive?", you don’t have a talent problem, you have a handoff problem.\n\nFlowBoard keeps every client feedback thread tied to the exact task.',
               analysis:
                 'Quotes an authentic daily frustration straight from real agency complaints, making the reader nod before the product is even named.',
             },
@@ -630,7 +630,7 @@ export const module03: Module = {
               context: 'Sales situations',
               situation: 'Writing a follow-up email after a discovery call.',
               application:
-                'Repeat the prospect’s *exact words* back in quotation marks ("Since you mentioned Q3 audit prep feels like herding cats across four spreadsheets...")—people trust summaries written in their own vocabulary.',
+                'Repeat the prospect’s *exact words* back in quotation marks ("Since you mentioned Q3 audit prep feels like herding cats across four spreadsheets..."), people trust summaries written in their own vocabulary.',
             },
           ],
         },
@@ -642,7 +642,7 @@ export const module03: Module = {
           bullets: [
             'Spending 45 minutes researching one cold prospect when 5 focused minutes yields the same actionable hook.',
             'Doing "creepy personalisation" ("Congrats on your 2019 college marathon!") that has zero connection to the business problem.',
-            'Sanitising customer quotes into corporate jargon—if a customer said "I feel dumb asking dev for every tiny text change", keep that human punch rather than rewriting it as "dependency bottlenecks".',
+            'Sanitising customer quotes into corporate jargon, if a customer said "I feel dumb asking dev for every tiny text change", keep that human punch rather than rewriting it as "dependency bottlenecks".',
             'Taking stated survey wishes ("make it cheaper") at face value without checking whether the real barrier is unclear value or perceived switching pain.',
           ],
         },
@@ -653,7 +653,7 @@ export const module03: Module = {
           ],
           checklist: [
             'Spot 1 Concrete Trigger: Recent post, hiring role, product change, or live user-flow friction (max 5 minutes).',
-            'Pull 3 Exact Customer Phrases: Copy real words buyers use in reviews, forums, or interviews—keep their verbs and frustrations.',
+            'Pull 3 Exact Customer Phrases: Copy real words buyers use in reviews, forums, or interviews, keep their verbs and frustrations.',
             'Translate Stated -> Real Motive: Ask "Why does this bother them personally on a normal Tuesday?"',
             'Bridge Naturally: Mention only the 1 research point that directly justifies why you are messaging now.',
           ],
@@ -667,7 +667,7 @@ export const module03: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'The best copywriters are great listeners first. Five minutes of focused prospect research plus real Voice-of-Customer language lets you stop guessing what sounds clever—and start echoing what your reader already feels.',
+            'The best copywriters are great listeners first. Five minutes of focused prospect research plus real Voice-of-Customer language lets you stop guessing what sounds clever, and start echoing what your reader already feels.',
           ],
         },
       ],
@@ -704,7 +704,7 @@ export const module03: Module = {
             {
               id: 'st-4',
               title: '4. Bridge Into Message',
-              summary: 'Use the 1 cleanest observation + buyer phrasing—leave the rest invisible.',
+              summary: 'Use the 1 cleanest observation + buyer phrasing, leave the rest invisible.',
               inputs: ['Observation', 'VoC phrase'],
               outputs: ['Natural, relevant opening lines'],
             },
@@ -732,7 +732,7 @@ export const module03: Module = {
         id: 'assign-c1-3-3',
         title: 'Mine Real VoC Language & Draft a Research-Backed Cold Email',
         instructions:
-          'Choose a real product category you know (e.g., invoicing software for freelancers, CRM tools, email marketing platforms, or project management apps). Go read 5–10 real public user reviews (1-star to 4-star) or imagine/recall realistic verbatim customer frustrations you have directly observed—label clearly if you observed real public reviews.\n\n1. List 5 raw Voice-of-Customer quotes/phrases showing exact everyday frustrations.\n2. Translate each quote from "Stated want" to "Real underlying motive".\n3. Write one 75–95 word cold email or marketing email built directly around two of those raw VoC phrases (without sounding creepy or buzzword-heavy).',
+          'Choose a real product category you know (e.g., invoicing software for freelancers, CRM tools, email marketing platforms, or project management apps). Go read 5–10 real public user reviews (1-star to 4-star) or imagine/recall realistic verbatim customer frustrations you have directly observed, label clearly if you observed real public reviews.\n\n1. List 5 raw Voice-of-Customer quotes/phrases showing exact everyday frustrations.\n2. Translate each quote from "Stated want" to "Real underlying motive".\n3. Write one 75–95 word cold email or marketing email built directly around two of those raw VoC phrases (without sounding creepy or buzzword-heavy).',
         deliverables: [
           '5 raw VoC phrases + 5 "Stated -> Real Motive" translations.',
           '1 polished 75–95 word email weaving in two of those exact phrases naturally.',

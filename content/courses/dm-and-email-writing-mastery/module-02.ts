@@ -5,15 +5,15 @@ export const module02: Module = {
   moduleNumber: 2,
   title: 'Communication Psychology & Recipient Perception',
   description:
-    'Understand how busy brains filter messages in seconds—using cognitive load management, trust signals, ethical reciprocity, social proof, framing, loss aversion, and diagnostic questions.',
+    'Understand how busy brains filter messages in seconds, using cognitive load management, trust signals, ethical reciprocity, social proof, framing, loss aversion, and diagnostic questions.',
   simulation: {
     id: 'sim-dm-m2',
     title: 'Winning Attention from a Skeptical, Time-Poor Buyer',
-    personaRole: 'David Okafor — Head of Growth at a mid-stage B2B SaaS tool',
+    personaRole: 'David Okafor ,  Head of Growth at a mid-stage B2B SaaS tool',
     scenarioBrief:
       'David receives 60+ cold pitches a week and deletes anything that feels manipulative, vague, or demanding. You want to start a genuine conversation about a leaky trial-to-paid email handoff you observed while testing his product.',
     constraints: [
-      'Lower cognitive load—never ask David to read a wall of text or think hard just to understand what you mean.',
+      'Lower cognitive load, never ask David to read a wall of text or think hard just to understand what you mean.',
       'Build trust through specific observation and restraint, not hype or fake urgency.',
       'Use ethical framing and one well-crafted diagnostic question.',
     ],
@@ -54,7 +54,7 @@ export const module02: Module = {
         situation:
           'David replies: "Fair, Day 4 to Day 14 is pretty quiet unless they book a demo." Now you want him to see the gap himself and agree to a concrete next step.',
         prompt:
-          'Write a 2–3 sentence reply ending with one thoughtful diagnostic question that helps David think about the silent majority of trial signups—plus a zero-pressure next step.',
+          'Write a 2–3 sentence reply ending with one thoughtful diagnostic question that helps David think about the silent majority of trial signups, plus a zero-pressure next step.',
         selfCheckPoints: [
           'Is your question open enough to make him think, yet specific enough to answer in 15 seconds?',
           'Did you avoid jumping straight to "Let’s hop on a 30-min demo" before he feels the problem matters?',
@@ -80,7 +80,7 @@ export const module02: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'People do not read messages the way you write them. You write from word one to the final period; your reader glances at the sender name, subject line, paragraph shape, and first sentence—all in a couple of seconds—before deciding whether to actually read.',
+            'People do not read messages the way you write them. You write from word one to the final period; your reader glances at the sender name, subject line, paragraph shape, and first sentence, all in a couple of seconds, before deciding whether to actually read.',
             'In this lesson, you will learn what happens inside a recipient’s brain during those first moments, why "cognitive load" silently kills replies, and how to structure messages so busy minds welcome them.',
           ],
         },
@@ -95,7 +95,7 @@ export const module02: Module = {
           heading: '3. The psychology behind it',
           paragraphs: [
             'Psychologists distinguish between fast, automatic pattern-matching (often called System 1 in dual-process models) and slower, deliberate analytical reading (System 2). When an inbox notification pops up, automatic pattern-matching handles the triage: "Friend or stranger? Safe or spam? Easy or exhausting?"',
-            'Cognitive Load Theory (originally developed in educational psychology by John Sweller) explains that working memory has a strict capacity limit. Visual clutter, unfamiliar jargon, dense paragraphs, and multiple asks inside one message create extraneous cognitive load—mental friction that burns up attention before your actual idea even gets evaluated.',
+            'Cognitive Load Theory (originally developed in educational psychology by John Sweller) explains that working memory has a strict capacity limit. Visual clutter, unfamiliar jargon, dense paragraphs, and multiple asks inside one message create extraneous cognitive load, mental friction that burns up attention before your actual idea even gets evaluated.',
           ],
           callout: {
             label: 'Psychological Mechanism vs. Heuristic',
@@ -109,9 +109,9 @@ export const module02: Module = {
             'Every incoming message passes through three rapid gates before a person decides to reply:',
           ],
           bullets: [
-            'Gate 1 — Pattern & Safety Check: Does the sender name, subject, and opening line look like an authentic person or a mass broadcast?',
-            'Gate 2 — Visual Effort Check: When the email opens, does whitespace make it look effortless, or does a 12-line block of text scream "homework"?',
-            'Gate 3 — Relevance & Clarity Check: Within 10 words, can the reader tell why you chose THEM and what single point you are making?',
+            'Gate 1 ,  Pattern & Safety Check: Does the sender name, subject, and opening line look like an authentic person or a mass broadcast?',
+            'Gate 2 ,  Visual Effort Check: When the email opens, does whitespace make it look effortless, or does a 12-line block of text scream "homework"?',
+            'Gate 3 ,  Relevance & Clarity Check: Within 10 words, can the reader tell why you chose THEM and what single point you are making?',
           ],
         },
         {
@@ -120,7 +120,7 @@ export const module02: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Dense wall of text, heavy jargon, triple ask',
+              label: 'Bad ,  Dense wall of text, heavy jargon, triple ask',
               context: 'Cold email to a Product Manager',
               copy: 'Subject: Revolutionizing Your Cross-Functional Product Feedback Ecosystem!\nHi Priya, I wanted to introduce our all-in-one AI-enabled customer intelligence platform that aggregates multi-channel user sentiment across Intercom, Zendesk, Slack, and app store reviews so product teams can align roadmaps, eliminate silos, and maximize retention KPIs. Could you let me know who handles product operations, whether you are evaluating tools for Q3, and if Thursday at 2 PM works for a quick demo?',
               analysis:
@@ -128,25 +128,25 @@ export const module02: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Spaced better, still demands effort to connect the dots',
+              label: 'Average ,  Spaced better, still demands effort to connect the dots',
               context: 'Cold email to a Product Manager',
               copy: 'Subject: Quick question about user feedback\nHi Priya,\n\nWe help B2B SaaS product teams organize user feedback from support tickets and reviews into one clear roadmap view.\n\nAre you currently using a dedicated tool for sorting feature requests, or tracking them manually? Happy to share how similar teams handle this.',
               analysis:
-                'Easier on the eyes because of line breaks, and asks one clear question. Yet the opening is generic—Priya has no idea why you picked her specifically.',
+                'Easier on the eyes because of line breaks, and asks one clear question. Yet the opening is generic, Priya has no idea why you picked her specifically.',
             },
             {
               tier: 'good',
-              label: 'Good — Low load, clear context, single focus',
+              label: 'Good ,  Low load, clear context, single focus',
               context: 'Cold email to a Product Manager',
-              copy: 'Subject: Feature requests in your support portal\nHi Priya — noticed your public roadmap has 40+ active comments from power users this month.\n\nWhen feedback piles up across both Zendesk and that board, PMs usually spend Monday mornings tagging duplicates by hand.\n\nHow are you keeping those two lists synced right now?',
+              copy: 'Subject: Feature requests in your support portal\nHi Priya ,  noticed your public roadmap has 40+ active comments from power users this month.\n\nWhen feedback piles up across both Zendesk and that board, PMs usually spend Monday mornings tagging duplicates by hand.\n\nHow are you keeping those two lists synced right now?',
               analysis:
                 'Plain subject line passes the spam filter. Short 1–2 line paragraphs drop visual load to near zero. Connects to her actual public roadmap immediately.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Instant recognition, minimal friction, effortless reply',
+              label: 'Excellent ,  Instant recognition, minimal friction, effortless reply',
               context: 'Cold email to a Product Manager',
-              copy: 'Subject: Your public roadmap + Zendesk tags\nHi Priya — saw your post about cleaning up Q3 feature requests.\n\nYour public board already gets great user detail, though three top requests there look nearly identical to complaints in your G2 reviews.\n\nAre you merging those channels manually right now, or do you already have a clean system for it?',
+              copy: 'Subject: Your public roadmap + Zendesk tags\nHi Priya ,  saw your post about cleaning up Q3 feature requests.\n\nYour public board already gets great user detail, though three top requests there look nearly identical to complaints in your G2 reviews.\n\nAre you merging those channels manually right now, or do you already have a clean system for it?',
               analysis:
                 'Passes Gate 1 like a colleague’s note, Gate 2 with airy spacing, and Gate 3 with specific proof (public board + G2 reviews). One binary-style question makes replying effortless.',
             },
@@ -182,7 +182,7 @@ export const module02: Module = {
           bullets: [
             'Asking two or three different questions at the end of one email ("Do you handle this, or someone else, and are you free Tuesday?").',
             'Writing 5–7 line paragraphs that turn into 15-line walls on a smartphone screen.',
-            'Using clever, mysterious subject lines ("Quick favor?") that feel like a trick once opened—destroying first-impression trust.',
+            'Using clever, mysterious subject lines ("Quick favor?") that feel like a trick once opened, destroying first-impression trust.',
             'Listing five unrelated benefits in one bullet-free paragraph.',
           ],
         },
@@ -191,7 +191,7 @@ export const module02: Module = {
           paragraphs: ['Use the **3-Gate Mobile Scan Test** before hitting send:'],
           checklist: [
             'Preview Check: Does the subject + first 8 words look like a real peer message, not a marketing blast?',
-            'Squint Test: Shrink the message to phone width—is every paragraph 1–3 lines with clear whitespace?',
+            'Squint Test: Shrink the message to phone width, is every paragraph 1–3 lines with clear whitespace?',
             'One-Idea Rule: Can a tired reader state your single main point in 5 words after one glance?',
             'Single-Ask Rule: Is there only ONE clear question or action at the end?',
           ],
@@ -296,7 +296,7 @@ export const module02: Module = {
       estimatedMinutes: 40,
       objectives: [
         'Build genuine trust signals in short messages without empty bragging or name-dropping.',
-        'Apply ethical reciprocity—giving real value first—without creating strings-attached sleaze.',
+        'Apply ethical reciprocity, giving real value first, without creating strings-attached sleaze.',
         'Use grounded social proof and earned authority carefully without inventing numbers or fake urgency.',
       ],
       sections: [
@@ -304,14 +304,14 @@ export const module02: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'When a stranger reads your DM or email, their default setting is skepticism. Why? Because most cold messages exaggerate, flatter, or ask for a favour without earning it.',
-            'In this lesson, you will learn how four classic psychological levers—Trust, Reciprocity, Social Proof, and Authority—actually work in written messages, and how to use them honestly without sounding desperate or manipulative.',
+            'In this lesson, you will learn how four classic psychological levers, Trust, Reciprocity, Social Proof, and Authority, actually work in written messages, and how to use them honestly without sounding desperate or manipulative.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Without trust, even a crystal-clear message gets ignored. Readers ask silently: "Do you actually understand my world? Are you credible? What is the catch?"',
-            'Understanding these mechanisms keeps you from using cheap tricks—like sending a fake "free audit" PDF that is really a sales brochure, or dropping vague claims like "we helped brands 10x revenue"—and shows you how real credibility is built in two sentences.',
+            'Understanding these mechanisms keeps you from using cheap tricks, like sending a fake "free audit" PDF that is really a sales brochure, or dropping vague claims like "we helped brands 10x revenue", and shows you how real credibility is built in two sentences.',
           ],
         },
         {
@@ -320,10 +320,10 @@ export const module02: Module = {
             'In persuasion psychology (popularised by Robert Cialdini’s research on influence), people rely on mental shortcuts when deciding whom to trust under uncertainty:',
           ],
           bullets: [
-            'Reciprocity: Humans feel a natural pull to respond when someone gives them something genuinely useful first—provided it feels freely given, not like bait.',
+            'Reciprocity: Humans feel a natural pull to respond when someone gives them something genuinely useful first, provided it feels freely given, not like bait.',
             'Social Proof: When unsure, people look at what peers in a similar situation already did or experienced. Relevance matters more than fame: a tiny story about a peer like them beats a logo from an unrelated giant.',
             'Authority: People defer to demonstrated expertise. In writing, authority comes from sharp diagnosis ("I noticed X happens because of Y"), not from self-praise ("I am a leading expert").',
-            'Trust Calibration: Trust grows when your claims are specific, bounded, and honest about trade-offs—even admitting who something is NOT for.',
+            'Trust Calibration: Trust grows when your claims are specific, bounded, and honest about trade-offs, even admitting who something is NOT for.',
           ],
         },
         {
@@ -332,8 +332,8 @@ export const module02: Module = {
             'Here is how each lever translates into honest, low-friction sentences:',
           ],
           bullets: [
-            'Reciprocity without strings: Offer one concrete observation, micro-fix, or tailored insight right inside the message—not gated behind "book a call to get your free audit".',
-            'Relevant Social Proof: Name the peer situation and the tangible shift ("When we rewrote the onboarding checklist for a 20-person accounting SaaS, support tickets about setup dropped noticeably")—and never invent fake percentages.',
+            'Reciprocity without strings: Offer one concrete observation, micro-fix, or tailored insight right inside the message, not gated behind "book a call to get your free audit".',
+            'Relevant Social Proof: Name the peer situation and the tangible shift ("When we rewrote the onboarding checklist for a 20-person accounting SaaS, support tickets about setup dropped noticeably"), and never invent fake percentages.',
             'Demonstrated Authority: Explain the mechanism behind a problem in one calm sentence so the reader thinks, "This person clearly knows their craft."',
             'Trust through restraint: Avoid absolute promises ("guaranteed results", "100% boost") and allow an easy exit ("No pressure if this isn’t a priority this quarter").',
           ],
@@ -344,7 +344,7 @@ export const module02: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Fake authority, vague social proof, strings-attached "gift"',
+              label: 'Bad ,  Fake authority, vague social proof, strings-attached "gift"',
               context: 'Cold email to a dental clinic owner',
               copy: 'Hi Dr. Nair, As an award-winning top-1% growth agency trusted by thousands of businesses worldwide, we would love to gift you a FREE $2,000 marketing audit! Reply YES to schedule your mandatory strategy session before spots fill up!',
               analysis:
@@ -352,7 +352,7 @@ export const module02: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Claims expertise, asks before giving',
+              label: 'Average ,  Claims expertise, asks before giving',
               context: 'Cold email to a dental clinic owner',
               copy: 'Hi Dr. Nair, We specialize in helping local dental clinics get more patient bookings through Google Ads and follow-up emails. We have worked with several clinics across the region. Can we set up a quick 15-minute call so I can show you our process?',
               analysis:
@@ -360,17 +360,17 @@ export const module02: Module = {
             },
             {
               tier: 'good',
-              label: 'Good — Demonstrated observation + peer relevance',
+              label: 'Good ,  Demonstrated observation + peer relevance',
               context: 'Cold email to a dental clinic owner',
-              copy: 'Hi Dr. Nair — I checked your clinic’s booking page on mobile today. Right now, new patients have to fill out an 11-field form before seeing available times, which usually causes mobile visitors to quit midway.\n\nWe helped two family practices shorten that flow to a 2-step time picker first, then details. Happy to send over a 3-bullet sketch of how that looks on your page?',
+              copy: 'Hi Dr. Nair ,  I checked your clinic’s booking page on mobile today. Right now, new patients have to fill out an 11-field form before seeing available times, which usually causes mobile visitors to quit midway.\n\nWe helped two family practices shorten that flow to a 2-step time picker first, then details. Happy to send over a 3-bullet sketch of how that looks on your page?',
               analysis:
                 'Builds authority by spotting an exact friction point (11-field form before times) and uses grounded, relatable social proof ("two family practices"). Gives value up front with zero call pressure.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Honest reciprocity, sharp mechanism, calm restraint',
+              label: 'Excellent ,  Honest reciprocity, sharp mechanism, calm restraint',
               context: 'Cold email to a dental clinic owner',
-              copy: 'Hi Dr. Nair — looked up SmileCare’s mobile booking page after seeing your local ads.\n\nTwo details stood out: the page asks for insurance ID before showing open slots, and clicking "Call Now" opens a desktop-style number rather than tap-to-call on Android. Fixing just those two usually stops paid clicks from leaking.\n\nNo pitch attached—feel free to pass that to your web person. If you ever test a shorter mobile booking flow like the ones we built for two clinics in Austin, I’m happy to share notes.',
+              copy: 'Hi Dr. Nair ,  looked up SmileCare’s mobile booking page after seeing your local ads.\n\nTwo details stood out: the page asks for insurance ID before showing open slots, and clicking "Call Now" opens a desktop-style number rather than tap-to-call on Android. Fixing just those two usually stops paid clicks from leaking.\n\nNo pitch attached, feel free to pass that to your web person. If you ever test a shorter mobile booking flow like the ones we built for two clinics in Austin, I’m happy to share notes.',
               analysis:
                 'Masterclass in trust. Gives two immediately usable fixes for free (real reciprocity), demonstrates diagnostic authority without bragging, cites relevant peers, and removes sales pressure ("feel free to pass that to your web person").',
             },
@@ -396,7 +396,7 @@ export const module02: Module = {
               context: 'Sales situations',
               situation: 'Following up with a lead who went quiet after seeing pricing.',
               application:
-                'Send a genuinely helpful resource tied to their stated goal—without asking for a meeting—to restart goodwill cleanly.',
+                'Send a genuinely helpful resource tied to their stated goal, without asking for a meeting, to restart goodwill cleanly.',
             },
           ],
         },
@@ -404,7 +404,7 @@ export const module02: Module = {
           heading: '7. Common mistakes',
           paragraphs: ['Avoid these trust-destroying shortcuts:'],
           bullets: [
-            'Inventing or inflating numbers ("helped 500+ clients", "guaranteed 3x ROI")—one skeptical question destroys credibility.',
+            'Inventing or inflating numbers ("helped 500+ clients", "guaranteed 3x ROI"), one skeptical question destroys credibility.',
             'Using "Trojan horse reciprocity": calling a 15-minute sales pitch a "free consultation" or "free audit".',
             'Mismatching social proof: bragging about a Fortune 500 logo when pitching a 6-person local bakery (they assume you are too expensive and irrelevant).',
             'Explaining your authority with adjectives ("expert", "guru", "world-class") instead of sharp observations.',
@@ -427,7 +427,7 @@ export const module02: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'Trust in writing is built by showing, not claiming. A small real observation, a freely shared insight, and peer-matched proof quietly demonstrate competence—while exaggerated hype does the exact opposite.',
+            'Trust in writing is built by showing, not claiming. A small real observation, a freely shared insight, and peer-matched proof quietly demonstrate competence, while exaggerated hype does the exact opposite.',
           ],
         },
       ],
@@ -527,7 +527,7 @@ export const module02: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Two messages can carry the exact same factual information and get completely different reactions—purely because of how the situation is framed, which feeling it touches first, and what kind of question sits at the end.',
+            'Two messages can carry the exact same factual information and get completely different reactions, purely because of how the situation is framed, which feeling it touches first, and what kind of question sits at the end.',
             'In this lesson, we connect four powerful communication tools: Framing Effects, Loss Aversion, the balance between Emotion and Logic, and the Psychology of Asking Questions.',
           ],
         },
@@ -535,7 +535,7 @@ export const module02: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Most mediocre outreach describes a service in neutral, forgettable terms ("We offer email copywriting services"). Neutral descriptions fail to move anyone because human beings rarely change habits unless staying the same feels uncomfortable or the new path feels unmistakably appealing.',
-            'At the same time, pushing fake fear ("Your business will fail if you ignore this!") destroys trust. Knowing how to frame real stakes calmly—and follow up with the right question—turns passive readers into active conversational partners.',
+            'At the same time, pushing fake fear ("Your business will fail if you ignore this!") destroys trust. Knowing how to frame real stakes calmly, and follow up with the right question, turns passive readers into active conversational partners.',
           ],
         },
         {
@@ -545,7 +545,7 @@ export const module02: Module = {
           ],
           bullets: [
             'Framing Effects: People react differently to identical facts depending on whether they are presented as a gain ("keep 90% of leads") or a loss ("lose 10% of leads").',
-            'Loss Aversion: Under uncertainty, people generally feel the sting of losing something they already have (or wasting effort already spent) more sharply than the pleasure of an equivalent new gain. Note: Loss framing works best when pointing out real waste already happening—not inventing scary threats.',
+            'Loss Aversion: Under uncertainty, people generally feel the sting of losing something they already have (or wasting effort already spent) more sharply than the pleasure of an equivalent new gain. Note: Loss framing works best when pointing out real waste already happening, not inventing scary threats.',
             'Emotion Starts, Logic Justifies: People rarely act on spreadsheets alone; frustration, relief, pride, or worry creates the impulse to move, while clear facts and ROI logic give them permission to say yes (and defend the choice to a boss or partner).',
             'The Psychology of Questions: A closed demand ("Can we book 30 minutes?") triggers a defensive reflex ("I’m busy -> No"). An open, curious, specific question ("How are you handling X right now?") triggers an active mental search for the answer.',
           ],
@@ -568,7 +568,7 @@ export const module02: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Fear-mongering hype + demanding closed CTA',
+              label: 'Bad ,  Fear-mongering hype + demanding closed CTA',
               context: 'Cold DM to a digital agency owner',
               copy: 'You are bleeding thousands of dollars every single week by not automating your client reporting! Competitors are crushing you while your team wastes hours! Book a call on my Calendly link today before you fall further behind!',
               analysis:
@@ -576,7 +576,7 @@ export const module02: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Purely rational gain frame, weak emotional pull',
+              label: 'Average ,  Purely rational gain frame, weak emotional pull',
               context: 'Cold DM to a digital agency owner',
               copy: 'Hey Leo, I help agencies automate their monthly client reports so their account managers save time and increase efficiency. Would you like to jump on a 15-minute call this week to learn more?',
               analysis:
@@ -584,17 +584,17 @@ export const module02: Module = {
             },
             {
               tier: 'good',
-              label: 'Good — Relatable waste frame + simple logic + soft question',
+              label: 'Good ,  Relatable waste frame + simple logic + soft question',
               context: 'Cold DM to a digital agency owner',
-              copy: 'Hey Leo — saw your agency manages 20+ retainer clients now. Usually around that stage, account managers end up spending the first three days of every month screenshotting dashboards instead of doing client strategy. We build automated client reports that pull cleanly from your existing tools. Is reporting still mostly manual on your team?',
+              copy: 'Hey Leo ,  saw your agency manages 20+ retainer clients now. Usually around that stage, account managers end up spending the first three days of every month screenshotting dashboards instead of doing client strategy. We build automated client reports that pull cleanly from your existing tools. Is reporting still mostly manual on your team?',
               analysis:
                 'Touches a real operational headache (first 3 days lost to screenshots = loss frame + emotion), gives logical grounding ("from your existing tools"), and ends with a low-effort diagnostic question.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Vivid human relief + clear framing + effortless question',
+              label: 'Excellent ,  Vivid human relief + clear framing + effortless question',
               context: 'Cold DM to a digital agency owner',
-              copy: 'Hey Leo — noticed you just hired another account manager.\n\nMost agencies at your size pay senior people to spend the first 48 hours of every month copying metrics into slide decks—when clients really only skim the top three numbers anyway.\n\nWe turn those dashboards into a clean 1-page automated summary so your team gets those two days back. Are your AMs still building month-end decks by hand?',
+              copy: 'Hey Leo ,  noticed you just hired another account manager.\n\nMost agencies at your size pay senior people to spend the first 48 hours of every month copying metrics into slide decks, when clients really only skim the top three numbers anyway.\n\nWe turn those dashboards into a clean 1-page automated summary so your team gets those two days back. Are your AMs still building month-end decks by hand?',
               analysis:
                 'Balances emotion (paying senior staff for grunt work), real loss framing (48 hours wasted every month), rational insight (clients skim top 3 numbers), and a conversational yes/no-plus-context question.',
             },
@@ -608,7 +608,7 @@ export const module02: Module = {
               context: 'Marketing emails',
               situation: 'Re-engaging trial users who never finished setup.',
               application:
-                'Frame around the effort they already invested ("Your workspace is already 70% built—don’t let your imported contacts sit unused") rather than starting from zero.',
+                'Frame around the effort they already invested ("Your workspace is already 70% built, don’t let your imported contacts sit unused") rather than starting from zero.',
             },
             {
               context: 'Business communication',
@@ -620,7 +620,7 @@ export const module02: Module = {
               context: 'Sales situations',
               situation: 'A prospect says "We’ll probably wait until next quarter."',
               application:
-                'Ask a calm diagnostic question instead of pushing: "Totally fair—just so I understand, is next quarter about budget timing, or does this problem feel small enough to wait?"',
+                'Ask a calm diagnostic question instead of pushing: "Totally fair, just so I understand, is next quarter about budget timing, or does this problem feel small enough to wait?"',
             },
           ],
         },
@@ -631,17 +631,17 @@ export const module02: Module = {
             'Fake doom-and-gloom loss framing ("Your store is dying!"): exaggerating creates instant distrust.',
             'All emotion, zero logic: inspiring or frustrating the reader without explaining how the fix actually works leaves them skeptical.',
             'All logic, zero emotion: throwing raw stats without connecting to a frustration the person feels daily.',
-            'Asking vague open questions in a cold first touch ("What are your biggest Q4 goals?")—strangers will not write you an essay.',
+            'Asking vague open questions in a cold first touch ("What are your biggest Q4 goals?"), strangers will not write you an essay.',
           ],
         },
         {
           heading: '8. Practical framework',
           paragraphs: ['Use the **Frame-Feel-Fix-Ask** pattern when writing persuasive messages:'],
           checklist: [
-            'Frame: Identify what is silently being lost or wasted right now (time, warm traffic, good leads)—truthfully, without drama.',
+            'Frame: Identify what is silently being lost or wasted right now (time, warm traffic, good leads), truthfully, without drama.',
             'Feel: Describe that friction in everyday human terms the reader recognises instantly.',
             'Fix: State the logical, practical solution in one plain sentence.',
-            'Ask: Match the question to the relationship stage—tiny interest-check for cold contacts; diagnostic question for warm contacts.',
+            'Ask: Match the question to the relationship stage, tiny interest-check for cold contacts; diagnostic question for warm contacts.',
           ],
         },
         {
@@ -673,7 +673,7 @@ export const module02: Module = {
               outputTitle: 'Neutral Feature Framing',
               outputBody: '"Our software routes inbound demo requests to sales reps automatically based on territory and availability."',
               breakdown: [
-                { label: 'Emotion', detail: 'Near zero—reads like a manual entry.' },
+                { label: 'Emotion', detail: 'Near zero, reads like a manual entry.' },
                 { label: 'Urgency', detail: 'None; reader thinks "good for you" and moves on.' },
               ],
               takeaway: 'Feature statements inform; they rarely motivate action on their own.',
@@ -698,7 +698,7 @@ export const module02: Module = {
               outputBody: '"When inbound demo forms wait 4 hours in a shared inbox, high-intent buyers you already paid to attract often cool off or book a competitor before lunch."',
               breakdown: [
                 { label: 'Emotion', detail: 'Mild frustration at paying for ads that go cold.' },
-                { label: 'Logic', detail: 'Ties speed directly to wasted acquisition effort—without fake panic.' },
+                { label: 'Logic', detail: 'Ties speed directly to wasted acquisition effort, without fake panic.' },
               ],
               takeaway: 'Pointing out quiet waste in effort already spent often motivates faster than abstract future gains.',
             },
@@ -708,7 +708,7 @@ export const module02: Module = {
           id: 'vb-2-3-decision-tree',
           type: 'decision-tree',
           title: 'Choosing the Right Closing Question by Stage',
-          caption: 'Never ask a cold stranger an essay question—and never waste a warm reply on a generic CTA.',
+          caption: 'Never ask a cold stranger an essay question, and never waste a warm reply on a generic CTA.',
           textSummary:
             'Decision tree routing cold outreach, warm reply, and stalled thread to Interest-Check Question, Diagnostic Question, or Gentle Exit Question.',
           rootQuestion: 'What is your current relationship with the recipient?',
@@ -723,7 +723,7 @@ export const module02: Module = {
               id: 'b2',
               condition: 'Warm reply (they expressed curiosity or mild pushback)',
               recommendation: 'Ask a specific diagnostic question to uncover root friction.',
-              outcome: 'e.g., "Where do most signups stall—before connecting data or after the first report?"',
+              outcome: 'e.g., "Where do most signups stall, before connecting data or after the first report?"',
             },
             {
               id: 'b3',
@@ -748,14 +748,14 @@ export const module02: Module = {
         {
           id: 'kc-2-3-3',
           question: 'What happens if a message is 100% emotional frustration with zero logical explanation?',
-          selfCheckHint: 'Think about how buyers justify decisions—both to themselves and to colleagues.',
+          selfCheckHint: 'Think about how buyers justify decisions, both to themselves and to colleagues.',
         },
       ],
       assignment: {
         id: 'assign-dm-2-3',
         title: 'Reframe One Offer Three Ways & Craft Calibrated Questions',
         instructions:
-          'Imagine you are writing to an e-commerce apparel brand whose product pages look great, but whose post-purchase emails only send a plain payment receipt—missing a chance to educate buyers on fabric care and cross-sell matching items. Write: (1) a Gain-Framed paragraph, (2) an Ethical Loss/Waste-Framed paragraph, and (3) three different closing questions (one for a cold first touch, one for a warm curious reply, one for a stalled thread).',
+          'Imagine you are writing to an e-commerce apparel brand whose product pages look great, but whose post-purchase emails only send a plain payment receipt, missing a chance to educate buyers on fabric care and cross-sell matching items. Write: (1) a Gain-Framed paragraph, (2) an Ethical Loss/Waste-Framed paragraph, and (3) three different closing questions (one for a cold first touch, one for a warm curious reply, one for a stalled thread).',
         deliverables: [
           'Gain-framed pitch snippet (40–60 words).',
           'Grounded loss/waste-framed pitch snippet (40–60 words, zero exaggeration).',
