@@ -9,6 +9,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen bg-[var(--how-bg)] text-[var(--how-text)] flex flex-col">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-[12px] focus:bg-[var(--how-accent)] focus:px-4 focus:py-2 focus:text-[13px] focus:font-bold focus:text-[#203B35]"
+      >
+        Skip to main content
+      </a>
       <header className="sticky top-0 z-30 border-b border-[var(--how-border)] bg-[var(--how-bg)]">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
           <Link to="/" className="flex items-center gap-3">
@@ -131,7 +137,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         )}
       </header>
 
-      <main className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
+      <main id="main-content" className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
         {children}
       </main>
     </div>
