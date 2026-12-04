@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { BookOpen, LayoutDashboard, LogOut, Menu, User, X } from 'lucide-react';
 import { useAuth } from '@/features/auth/AuthContext';
+import { CommandPalette } from '@/components/ui/CommandPalette';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const { user, profile, signOut } = useAuth();
@@ -140,6 +141,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <main id="main-content" className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
         {children}
       </main>
+      <CommandPalette />
     </div>
   );
 }
