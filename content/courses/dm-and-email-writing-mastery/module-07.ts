@@ -46,7 +46,7 @@ export const module07: Module = {
           'Is there one clear CTA placement rather than five competing buttons?',
         ],
         debriefNote:
-          'Great lifecycle marketing teaches something immediately usable—then frames the paid product as the faster, done-for-you shortcut for people who want to skip manual setup.',
+          'Great lifecycle marketing teaches something immediately usable, then frames the paid product as the faster, done-for-you shortcut for people who want to skip manual setup.',
       },
       {
         id: 'sim-c1-m7-s3',
@@ -61,7 +61,7 @@ export const module07: Module = {
           'Is the return-to-checkout CTA crystal clear?',
         ],
         debriefNote:
-          'Many checkout abandonments happen from simple distraction or one unanswered question—not price. Leading with helpfulness ("Hit a snag or had a question about Figma compatibility?") + clear guarantee converts cleanly while protecting margins.',
+          'Many checkout abandonments happen from simple distraction or one unanswered question, not price. Leading with helpfulness ("Hit a snag or had a question about Figma compatibility?") + clear guarantee converts cleanly while protecting margins.',
       },
     ],
   },
@@ -80,14 +80,14 @@ export const module07: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'People often mix up **sales emails** and **marketing emails**—and end up writing stiff, impersonal sales blasts or chatty marketing newsletters with zero commercial direction.',
+            'People often mix up **sales emails** and **marketing emails**, and end up writing stiff, impersonal sales blasts or chatty marketing newsletters with zero commercial direction.',
             'Today we clarify the exact difference between the two, and then learn how to build **welcome sequences** and **nurture sequences** that warm up new subscribers systematically without burning out your list.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'The first 7 days after someone joins your email list are when curiosity and memory are highest. If you stay silent for two weeks—or immediately blast generic 30%-off promos—subscribers forget why they signed up and hit Unsubscribe.',
+            'The first 7 days after someone joins your email list are when curiosity and memory are highest. If you stay silent for two weeks, or immediately blast generic 30%-off promos, subscribers forget why they signed up and hit Unsubscribe.',
             'A structured welcome and nurture flow meets new subscribers at peak interest, earns habitual opens, and bridges smoothly from free value to paid offers.',
           ],
         },
@@ -107,11 +107,11 @@ export const module07: Module = {
             'Understand the core distinction, then map a clean 4-email welcome/nurture arc:',
           ],
           bullets: [
-            'Marketing vs. Sales Emails: **Sales emails** aim at a 1-to-1 reply or decision with a specific person ("Got 10 minutes Thursday?"). **Marketing emails** communicate with segmented groups at scale—blending brand voice, education, storytelling, and clear click CTAs.',
+            'Marketing vs. Sales Emails: **Sales emails** aim at a 1-to-1 reply or decision with a specific person ("Got 10 minutes Thursday?"). **Marketing emails** communicate with segmented groups at scale, blending brand voice, education, storytelling, and clear click CTAs.',
             'Welcome Email 1 (Immediate): Deliver the promised lead magnet/code fast, set tone/cadence expectations, and invite one simple reply.',
-            'Welcome Email 2 (Day 2 — Origin / Problem Reframe): Share *why* your approach exists and challenge one common bad habit.',
-            'Welcome Email 3 (Day 4 — Proof & Practical Win): Give a quick standalone win + relatable customer story showing how your method works.',
-            'Welcome Email 4 (Day 7 — Direct Next Step): Present your core offer clearly with low-risk framing for readers ready to move faster.',
+            'Welcome Email 2 (Day 2 ,  Origin / Problem Reframe): Share *why* your approach exists and challenge one common bad habit.',
+            'Welcome Email 3 (Day 4 ,  Proof & Practical Win): Give a quick standalone win + relatable customer story showing how your method works.',
+            'Welcome Email 4 (Day 7 ,  Direct Next Step): Present your core offer clearly with low-risk framing for readers ready to move faster.',
           ],
         },
         {
@@ -134,13 +134,13 @@ export const module07: Module = {
               context: 'Welcome email after downloading a checklist',
               copy: 'Subject: Here is your Landing Page Checklist\n\nHi there, thanks for downloading our checklist! Click the link below to open it. We’ll be sending weekly tips to your inbox every Tuesday. Enjoy!',
               analysis:
-                'Clean and polite, yet completely forgettable—misses the chance to set a distinctive voice or spark an engaging reply.',
+                'Clean and polite, yet completely forgettable, misses the chance to set a distinctive voice or spark an engaging reply.',
             },
             {
               tier: 'good',
               label: 'Fast Delivery + Clear Expectations + Warm Hook',
               context: 'Welcome email after downloading a checklist',
-              copy: 'Subject: Your landing page checklist (+ quick question)\n\nHere’s the checklist you asked for: [Link].\n\nStart with step #3—most teams fix that hero clarity line in ten minutes and notice the difference immediately. Every Thursday I send one 3-minute breakdown like this.\n\nQuick question: are you revising your own site right now, or working on client pages?',
+              copy: 'Subject: Your landing page checklist (+ quick question)\n\nHere’s the checklist you asked for: [Link].\n\nStart with step #3, most teams fix that hero clarity line in ten minutes and notice the difference immediately. Every Thursday I send one 3-minute breakdown like this.\n\nQuick question: are you revising your own site right now, or working on client pages?',
               analysis:
                 'Great flow. Delivers link in line one, points to one high-leverage item inside the PDF so they actually use it, and invites a 2-word reply that helps segment and boost inbox trust.',
             },
@@ -148,7 +148,7 @@ export const module07: Module = {
               tier: 'excellent',
               label: 'Memorable Voice + Guided First Win + Smart Segmentation',
               context: 'Welcome email after downloading a checklist',
-              copy: 'Subject: Your 5-minute hero checklist (start at #3)\nPreview: Plus what to skip if you’re short on time today.\n\nHey — glad you’re here. Grab your Landing Page Checklist right here: [Link].\n\nIf your week is packed, skip straight to #3 ("Can a stranger tell who this is for in five seconds?"). Fixing just that single line beats tweaking button colours every time.\n\nEvery Thursday morning you’ll get one plain-English teardown from real SaaS and e-commerce pages—zero fluff.\n\nHit reply with one word if you’d like: are you working on a "SaaS", "Ecom", or "Agency" page right now?',
+              copy: 'Subject: Your 5-minute hero checklist (start at #3)\nPreview: Plus what to skip if you’re short on time today.\n\nHey ,  glad you’re here. Grab your Landing Page Checklist right here: [Link].\n\nIf your week is packed, skip straight to #3 ("Can a stranger tell who this is for in five seconds?"). Fixing just that single line beats tweaking button colours every time.\n\nEvery Thursday morning you’ll get one plain-English teardown from real SaaS and e-commerce pages, zero fluff.\n\nHit reply with one word if you’d like: are you working on a "SaaS", "Ecom", or "Agency" page right now?',
               analysis:
                 'Strong welcome design: subject + preview text work as a team, delivers immediately, coaches the reader into an instant win, sets expectations cleanly, and collects zero-friction segmentation data via reply.',
             },
@@ -170,13 +170,13 @@ export const module07: Module = {
               context: 'Marketing emails (SaaS)',
               situation: '14-day trial nurture sequence.',
               application:
-                'Trigger nurture emails around what the user *hasn’t* done yet—sending a 60-second setup tip only to users who haven’t created their first project by Day 3.',
+                'Trigger nurture emails around what the user *hasn’t* done yet, sending a 60-second setup tip only to users who haven’t created their first project by Day 3.',
             },
             {
               context: 'Sales situations',
               situation: 'Handing off an inbound marketing lead to a sales rep.',
               application:
-                'Shift tone cleanly from branded marketing template to plain-text 1-to-1 email ("Hi Leo, saw you grabbed our SOC-2 checklist—happy to answer any setup questions directly here").',
+                'Shift tone cleanly from branded marketing template to plain-text 1-to-1 email ("Hi Leo, saw you grabbed our SOC-2 checklist, happy to answer any setup questions directly here").',
             },
           ],
         },
@@ -188,7 +188,7 @@ export const module07: Module = {
           bullets: [
             'Burying the promised lead magnet at the bottom below a 400-word founder bio.',
             'Sending five heavy promotional emails in five straight days right after signup.',
-            'Using "noreply@domain.com" in welcome emails—inviting replies builds genuine human connection and healthy sender reputation.',
+            'Using "noreply@domain.com" in welcome emails, inviting replies builds genuine human connection and healthy sender reputation.',
             'Treating nurture sequences as endless vague fluff without ever clearly explaining how your paid product helps.',
           ],
         },
@@ -198,10 +198,10 @@ export const module07: Module = {
             'Use the **4-Beat Welcome Blueprint**:',
           ],
           checklist: [
-            'Email 1 (Day 0 — Deliver & Engage): Give promised item in line 1, highlight 1 fast win inside it, set cadence, ask 1 easy reply question.',
-            'Email 2 (Day 2 — Belief Shift): Challenge one frustrating myth in their workflow and explain *why* a simpler approach works.',
-            'Email 3 (Day 4 — Proof & Story): Tell a short real customer or behind-the-scenes story demonstrating the transformation.',
-            'Email 4 (Day 7 — Clear Offer Bridge): Invite interested readers to explore your paid solution with clear fit criteria and low risk.',
+            'Email 1 (Day 0 ,  Deliver & Engage): Give promised item in line 1, highlight 1 fast win inside it, set cadence, ask 1 easy reply question.',
+            'Email 2 (Day 2 ,  Belief Shift): Challenge one frustrating myth in their workflow and explain *why* a simpler approach works.',
+            'Email 3 (Day 4 ,  Proof & Story): Tell a short real customer or behind-the-scenes story demonstrating the transformation.',
+            'Email 4 (Day 7 ,  Clear Offer Bridge): Invite interested readers to explore your paid solution with clear fit criteria and low risk.',
           ],
         },
         {
@@ -279,7 +279,7 @@ export const module07: Module = {
         id: 'assign-c1-7-1',
         title: 'Write Emails 1 & 3 of a Welcome Sequence',
         instructions:
-          'Choose a realistic business (e.g., an online habit-building newsletter, a Shopify coffee subscription, or a B2B Notion template studio) and a specific free signup incentive.\n\nWrite:\n1. **Welcome Email #1 (Day 0)**: Subject line, preview text, and 75–105 word body delivering the resource, pointing to one fast win, setting expectations, and asking a simple reply question.\n2. **Welcome Email #3 (Day 4 — Story & Proof)**: Subject line, preview text, and 100–135 word body sharing a short, realistic transformation story with a gentle bridge to the paid offer.',
+          'Choose a realistic business (e.g., an online habit-building newsletter, a Shopify coffee subscription, or a B2B Notion template studio) and a specific free signup incentive.\n\nWrite:\n1. **Welcome Email #1 (Day 0)**: Subject line, preview text, and 75–105 word body delivering the resource, pointing to one fast win, setting expectations, and asking a simple reply question.\n2. **Welcome Email #3 (Day 4 ,  Story & Proof)**: Subject line, preview text, and 100–135 word body sharing a short, realistic transformation story with a gentle bridge to the paid offer.',
         deliverables: [
           'Email 1 (Subject, Preview Text, Body).',
           'Email 3 (Subject, Preview Text, Body).',
@@ -325,7 +325,7 @@ export const module07: Module = {
             'Three distinct triggers govern the three stages of email performance:',
           ],
           bullets: [
-            'Opened (Curiosity + Trust): Driven by the sender name, subject line, and preview text—plus memory of whether your *last* email felt worth opening.',
+            'Opened (Curiosity + Trust): Driven by the sender name, subject line, and preview text, plus memory of whether your *last* email felt worth opening.',
             'Read (Momentum + Relatability): Driven by a crisp opening line, short scannable paragraphs, concrete scenes or examples, and a clear "one big idea" arc.',
             'Acted On (Gap + Bridge): Driven by helping the reader spot a concrete gap in their current setup and presenting your link/product as the logical next step to close that gap.',
           ],
@@ -360,7 +360,7 @@ export const module07: Module = {
               context: 'Weekly newsletter email',
               copy: 'Subject: Stop sending hourly quotes\n\nHourly quotes punish you for getting faster. Instead, group work into clear fixed-outcome packages so clients know the exact price upfront.\n\nClick here to buy my Proposal Template Kit.',
               analysis:
-                'Gets read easily because the point is clear—yet the CTA feels tacked-on rather than connected to the reader’s immediate next problem ("Wait, how do I actually structure a fixed-outcome proposal?").',
+                'Gets read easily because the point is clear, yet the CTA feels tacked-on rather than connected to the reader’s immediate next problem ("Wait, how do I actually structure a fixed-outcome proposal?").',
             },
             {
               tier: 'good',
@@ -396,7 +396,7 @@ export const module07: Module = {
               context: 'Marketing emails (E-commerce)',
               situation: 'Selling high-end running socks or cookware.',
               application:
-                'Share behind-the-scenes craft testing (e.g., why three prototype seams failed a 20-mile trail run before finding the flatlock stitch)—educational proof sells quality far better than generic adjectives.',
+                'Share behind-the-scenes craft testing (e.g., why three prototype seams failed a 20-mile trail run before finding the flatlock stitch), educational proof sells quality far better than generic adjectives.',
             },
             {
               context: 'Marketing emails (Consulting)',
@@ -412,10 +412,10 @@ export const module07: Module = {
             'Avoid these newsletter traps:',
           ],
           bullets: [
-            'Writing "Newsletter #47" in the subject line—never waste the subject on an issue number.',
+            'Writing "Newsletter #47" in the subject line, never waste the subject on an issue number.',
             'Starting a story with 150 words of boring background ("I woke up, made coffee, walked my dog...") before anything relevant happens.',
-            'Teaching a great lesson and forgetting to include any bridge or CTA—leaving interested readers nowhere to go.',
-            'Forcing a fake dramatic story onto a minor tip ("This email almost ended my business!!")—honest everyday moments feel far more credible.',
+            'Teaching a great lesson and forgetting to include any bridge or CTA, leaving interested readers nowhere to go.',
+            'Forcing a fake dramatic story onto a minor tip ("This email almost ended my business!!"), honest everyday moments feel far more credible.',
           ],
         },
         {
@@ -448,7 +448,7 @@ export const module07: Module = {
           id: 'vb-c1-7-2-funnel',
           type: 'funnel',
           title: 'Opened vs. Read vs. Acted On in Marketing Emails',
-          caption: 'Each layer inside a marketing email has a distinct job—optimise all three.',
+          caption: 'Each layer inside a marketing email has a distinct job, optimise all three.',
           textSummary:
             'Three-stage email engagement funnel: Stage 1 Opened (Subject + Preview + Sender Trust), Stage 2 Read (Hook + One Big Idea + Scannable Rhythm), Stage 3 Acted On (Lesson-to-Offer Bridge + Single Clear CTA).',
           stages: [
@@ -484,20 +484,20 @@ export const module07: Module = {
         },
         {
           id: 'kc-c1-7-2-2',
-          question: 'Where should a storytelling email begin—at the morning coffee routine, or inside the moment of tension?',
+          question: 'Where should a storytelling email begin, at the morning coffee routine, or inside the moment of tension?',
           selfCheckHint: 'Start right inside the moment of tension or concrete scene ("Last Tuesday, a designer sent me a 42-line quote...").',
         },
         {
           id: 'kc-c1-7-2-3',
           question: 'What is the role of Preview Text alongside a marketing email subject line?',
-          selfCheckHint: 'It acts as a second headline—extending or sharpening the subject line’s curiosity rather than repeating "View in browser".',
+          selfCheckHint: 'It acts as a second headline, extending or sharpening the subject line’s curiosity rather than repeating "View in browser".',
         },
       ],
       assignment: {
         id: 'assign-c1-7-2',
         title: 'Write One Story-Lesson-Offer Newsletter Email',
         instructions:
-          'Pick a realistic B2B or B2C product/service (e.g., an email course, Notion system, skincare product, or consulting audit).\n\nWrite a complete 130–180 word Story-Lesson-Offer marketing email including:\n1. Subject Line (4–8 words).\n2. Preview Text (6–12 words that extend—never repeat—the subject).\n3. Body starting inside a concrete everyday moment, delivering one genuinely useful insight, and bridging smoothly into one single CTA.',
+          'Pick a realistic B2B or B2C product/service (e.g., an email course, Notion system, skincare product, or consulting audit).\n\nWrite a complete 130–180 word Story-Lesson-Offer marketing email including:\n1. Subject Line (4–8 words).\n2. Preview Text (6–12 words that extend, never repeat, the subject).\n3. Body starting inside a concrete everyday moment, delivering one genuinely useful insight, and bridging smoothly into one single CTA.',
         deliverables: [
           'Subject line + Preview text + 130–180 word email body.',
           '3 short notes identifying: (a) Open trigger, (b) Read hook, (c) Action bridge.',
@@ -527,14 +527,14 @@ export const module07: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Not all marketing emails serve the same lifecycle moment. Launching a new product, recovering an abandoned cart, welcoming back a quiet subscriber, and keeping existing buyers loyal each require a completely different message.',
-            'In this lesson, we cover the full **lifecycle campaign toolkit**—plus how **segmentation**, **email readability/design**, **CTA placement**, and **campaign A/B testing** turn good writing into consistent conversion.',
+            'In this lesson, we cover the full **lifecycle campaign toolkit**, plus how **segmentation**, **email readability/design**, **CTA placement**, and **campaign A/B testing** turn good writing into consistent conversion.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Sending the exact same promotional blast to brand-new browsers, paying customers, and people who haven’t opened in six months irritates everyone and hurts deliverability. Meanwhile, clumsy HTML layouts bury CTAs below giant banner graphics that fail to load on mobile.',
-            'Sending the *right* lifecycle email to the *right* segment—cleanly designed and tested—earns revenue without training your audience to tune you out.',
+            'Sending the *right* lifecycle email to the *right* segment, cleanly designed and tested, earns revenue without training your audience to tune you out.',
           ],
         },
         {
@@ -545,7 +545,7 @@ export const module07: Module = {
           bullets: [
             'Launch / Announcement & Seasonal Emails: Tap novelty, social momentum, and real calendar boundaries (e.g., Q4 shipping cutoffs or cohort start dates).',
             'Abandoned Cart Emails: Counter immediate hesitation (unexpected shipping, unclear fit, simple distraction) while buying intention is still warm.',
-            'Re-Engagement & Retention Emails: Respect autonomy—give quiet subscribers an honest, zero-guilt choice to stay or leave, while showing active customers new ways to get value from what they already bought.',
+            'Re-Engagement & Retention Emails: Respect autonomy, give quiet subscribers an honest, zero-guilt choice to stay or leave, while showing active customers new ways to get value from what they already bought.',
             'Segmentation & Personalisation: Receiving an email tailored to your actual behaviour ("Since you bought the espresso grinder...") feels helpful rather than invasive.',
           ],
         },
@@ -559,7 +559,7 @@ export const module07: Module = {
             '2. Abandoned Cart (2–3 Touches): Touch 1 (2–4 hrs: helpful check-in + direct cart link, NO discount yet) -> Touch 2 (24 hrs: address top friction like returns/sizing/setup + review proof) -> Touch 3 (48–72 hrs: optional limited incentive if margin allows).',
             '3. Re-Engagement ("Win-Back") & Retention: Re-engagement asks plainly ("Still want practical onboarding breakdowns? Click once to stay; otherwise we’ll tidy you off next week"). Retention teaches pro tips on using their *existing* purchase so they succeed and reorder.',
             '4. Readability, Design & CTA Placement: Single-column layout, 16px+ body text, short paragraphs, high-contrast button text ("See the 3 templates" instead of "Submit"), and one clear CTA above the fold on long promos + one at the bottom.',
-            '5. Segmentation & A/B Testing: Split lists by behaviour (Non-buyers vs Buyers, Clicked Launch Link vs Unopened, Inactive 90+ Days). Test one element at a time—Subject/Preview for opens, Angle/CTA placement for clicks and conversions.',
+            '5. Segmentation & A/B Testing: Split lists by behaviour (Non-buyers vs Buyers, Clicked Launch Link vs Unopened, Inactive 90+ Days). Test one element at a time, Subject/Preview for opens, Angle/CTA placement for clicks and conversions.',
           ],
         },
         {
@@ -582,13 +582,13 @@ export const module07: Module = {
               context: 'Re-engagement email to dormant SaaS newsletter list',
               copy: 'Subject: Do you still want to hear from us?\n\nHi there, we noticed you haven’t opened our emails in a while. Click below to stay subscribed, otherwise we will unsubscribe you.',
               analysis:
-                'Respectful, which is good—yet gives the subscriber zero reason *why* staying subscribed is worth their inbox space.',
+                'Respectful, which is good, yet gives the subscriber zero reason *why* staying subscribed is worth their inbox space.',
             },
             {
               tier: 'good',
               label: 'Respectful Choice + Quick Value Recap',
               context: 'Re-engagement email to dormant SaaS newsletter list',
-              copy: 'Subject: Still want Thursday email teardowns?\nPreview: One click keeps you in—or no hard feelings.\n\nHey — noticed my last few Thursday notes went unopened, and I hate cluttering inboxes.\n\nIf you’d still like 3-minute cold email & retention teardowns, click here to stay on the list: [Keep me subscribed].\n\nIf your focus shifted, do nothing—I’ll clean up the list Friday so your inbox stays lighter.',
+              copy: 'Subject: Still want Thursday email teardowns?\nPreview: One click keeps you in, or no hard feelings.\n\nHey ,  noticed my last few Thursday notes went unopened, and I hate cluttering inboxes.\n\nIf you’d still like 3-minute cold email & retention teardowns, click here to stay on the list: [Keep me subscribed].\n\nIf your focus shifted, do nothing, I’ll clean up the list Friday so your inbox stays lighter.',
               analysis:
                 'Clean, adult, zero guilt, reminds them what they actually get ("3-minute teardowns"), and protects sender deliverability by pruning dead weight.',
             },
@@ -596,7 +596,7 @@ export const module07: Module = {
               tier: 'excellent',
               label: 'Respectful Sunset + Best-Of Hook That Rekindles Curiosity',
               context: 'Re-engagement email to dormant SaaS newsletter list',
-              copy: 'Subject: Should I take you off the Thursday list?\nPreview: (Plus our 2 most-saved teardowns before you decide.)\n\nHey — it looks like my recent emails haven’t caught your eye lately, so I’m tidying up the list this Friday to protect inbox health.\n\nBefore I remove quiet addresses, here were the two breakdowns readers forwarded most this quarter:\n• Why 45-minute kickoff calls hurt month-two retention\n• The 3-line breakup email that recovered dead pipeline\n\nWant to keep getting one note like this each week? Click once here: [Yes, keep me in].\n\nOtherwise, no action needed—thanks for reading earlier, and wishing you a great quarter.',
+              copy: 'Subject: Should I take you off the Thursday list?\nPreview: (Plus our 2 most-saved teardowns before you decide.)\n\nHey ,  it looks like my recent emails haven’t caught your eye lately, so I’m tidying up the list this Friday to protect inbox health.\n\nBefore I remove quiet addresses, here were the two breakdowns readers forwarded most this quarter:\n• Why 45-minute kickoff calls hurt month-two retention\n• The 3-line breakup email that recovered dead pipeline\n\nWant to keep getting one note like this each week? Click once here: [Yes, keep me in].\n\nOtherwise, no action needed, thanks for reading earlier, and wishing you a great quarter.',
               analysis:
                 'Masterful. Combines zero-guilt autonomy with immediate proof of value (2 high-curiosity links), making dormant readers genuinely want to click back in while gracefully sunsetting unengaged contacts.',
             },
@@ -618,13 +618,13 @@ export const module07: Module = {
               context: 'Marketing emails (Retention)',
               situation: '7 days after someone buys a pour-over coffee kettle.',
               application:
-                'Send a 90-second water-temperature & grind checklist—zero upsell—so their first week feels delightful and repeat bean orders follow naturally.',
+                'Send a 90-second water-temperature & grind checklist, zero upsell, so their first week feels delightful and repeat bean orders follow naturally.',
             },
             {
               context: 'Marketing emails (Conversion Optimisation)',
               situation: 'An announcement email has good opens, decent clicks, yet low checkout completions.',
               application:
-                'Check message match between the email CTA promise and the landing page headline—often the email promised a clear quick guide while the link dropped users onto a dense generic pricing table.',
+                'Check message match between the email CTA promise and the landing page headline, often the email promised a clear quick guide while the link dropped users onto a dense generic pricing table.',
             },
           ],
         },
@@ -634,10 +634,10 @@ export const module07: Module = {
             'Avoid these lifecycle marketing mistakes:',
           ],
           bullets: [
-            'Blasting "abandoned cart 20% off" two hours after every exit—customers quickly learn to abandon carts intentionally for coupons.',
+            'Blasting "abandoned cart 20% off" two hours after every exit, customers quickly learn to abandon carts intentionally for coupons.',
             'Sending launch follow-ups to people who already purchased or opted out of promo emails.',
             'Designing image-only emails where key headlines and CTAs disappear when images are blocked.',
-            'Keeping 50,000 unengaged dead contacts on your main list just for vanity subscriber counts—wrecking deliverability for active fans.',
+            'Keeping 50,000 unengaged dead contacts on your main list just for vanity subscriber counts, wrecking deliverability for active fans.',
           ],
         },
         {
@@ -646,7 +646,7 @@ export const module07: Module = {
             'Audit every marketing campaign with the **Lifecycle & Conversion Checklist**:',
           ],
           checklist: [
-            'Segment Precision: Who *should* get this—and who must be excluded (existing buyers, active support tickets, 90-day inactive)?',
+            'Segment Precision: Who *should* get this, and who must be excluded (existing buyers, active support tickets, 90-day inactive)?',
             'Subject + Preview Pair: Does Preview Text add useful intrigue rather than repeating line 1 or "View in browser"?',
             'Single-Column Scannability: Plain-text or clean single-column layout with crisp, action-named CTA text?',
             'Objection & Retention Check: Does an abandoned-cart or launch email answer the real silent hesitation?',
@@ -697,7 +697,7 @@ export const module07: Module = {
             {
               id: 'cj-3',
               stageName: 'Recent Buyer',
-              customerThought: 'Hope I didn’t waste money—how do I get results fast?',
+              customerThought: 'Hope I didn’t waste money, how do I get results fast?',
               emotion: 'Hopeful, slightly anxious',
               frictionPoint: 'Radio silence or immediate cross-sell promos.',
               opportunity: 'Retention how-to tips ensuring fast early success.',

@@ -5,7 +5,7 @@ export const module05: Module = {
   moduleNumber: 5,
   title: 'Copywriting & Persuasion Frameworks Mastery',
   description:
-    'Understand—not merely memorize—classic copywriting frameworks, headline/hook structures, long-form architectures, content frameworks, and advanced persuasion systems, knowing when to use each, when NOT to, and how to stop sounding formulaic.',
+    'Understand, not merely memorize, classic copywriting frameworks, headline/hook structures, long-form architectures, content frameworks, and advanced persuasion systems, knowing when to use each, when NOT to, and how to stop sounding formulaic.',
   simulation: {
     id: 'sim-c2-m5',
     title: 'The Framework Diagnostician: Picking the Right Tool Without Sounding Robotic',
@@ -14,7 +14,7 @@ export const module05: Module = {
       'Three writers on your team forced the wrong frameworks onto three different assets: (1) a PAS ad that sounded absurdly dramatic for a $14 herbal tea tin, (2) a StoryBrand homepage script pasted onto an urgent SaaS password-reset alert, and (3) a long-form sales letter opening pushed at Most-Aware repeat buyers. You must diagnose and rebuild.',
     constraints: [
       'Refer directly to framework overlaps and selection rules.',
-      'Write natural, un-robotic copy—never label the framework steps inside customer-facing prose.',
+      'Write natural, un-robotic copy, never label the framework steps inside customer-facing prose.',
       'Do not invent framework origins or performance metrics.',
     ],
     stages: [
@@ -45,7 +45,7 @@ export const module05: Module = {
           'Are Before, After, and Bridge felt naturally rather than mechanically labeled?',
         ],
         debriefNote:
-          'When BAB is done well, readers experience calm contrast—a noisy late-night mind winding down into steam, quiet ceramic, and whole blossoms—without ever sensing a formula beneath the prose.',
+          'When BAB is done well, readers experience calm contrast, a noisy late-night mind winding down into steam, quiet ceramic, and whole blossoms, without ever sensing a formula beneath the prose.',
       },
     ],
   },
@@ -64,14 +64,14 @@ export const module05: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Most writers learn copywriting acronyms like AIDA or PAS as fill-in-the-blank boxes—and end up producing stiff, predictable paragraphs readers smell a mile away. Worse, many articles invent fake histories or apply PAS blindly to every product.',
-            'In this lesson, you will examine all 11 classic direct-response frameworks—not as rigid recipes, but as psychological sequences with clear strengths, overlaps, and danger zones. (Every framework is also documented with full examples and practice prompts in the Course Reference Library.)',
+            'Most writers learn copywriting acronyms like AIDA or PAS as fill-in-the-blank boxes, and end up producing stiff, predictable paragraphs readers smell a mile away. Worse, many articles invent fake histories or apply PAS blindly to every product.',
+            'In this lesson, you will examine all 11 classic direct-response frameworks, not as rigid recipes, but as psychological sequences with clear strengths, overlaps, and danger zones. (Every framework is also documented with full examples and practice prompts in the Course Reference Library.)',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Understanding *why* AIDA works differently from ACCA or why BAB beats PAS in aspirational categories gives you strategic range. Instead of forcing every page into one pet formula, you select—or blend—the exact arc that fits the buyer’s awareness, risk level, and emotional temperature.',
+            'Understanding *why* AIDA works differently from ACCA or why BAB beats PAS in aspirational categories gives you strategic range. Instead of forcing every page into one pet formula, you select, or blend, the exact arc that fits the buyer’s awareness, risk level, and emotional temperature.',
           ],
         },
         {
@@ -80,7 +80,7 @@ export const module05: Module = {
             'Think of classic frameworks across four functional families rather than 11 disconnected acronyms:',
           ],
           bullets: [
-            'Attention-to-Action Arcs: **AIDA** (Attention-Interest-Desire-Action, attributed to E. St. Elmo Lewis in the late 1890s) leads emotionally from curiosity to desire; **ACCA** (Awareness-Comprehension-Conviction-Action) swaps emotional desire for rational understanding and logical belief—far stronger for B2B, medical, or technical buyers.',
+            'Attention-to-Action Arcs: **AIDA** (Attention-Interest-Desire-Action, attributed to E. St. Elmo Lewis in the late 1890s) leads emotionally from curiosity to desire; **ACCA** (Awareness-Comprehension-Conviction-Action) swaps emotional desire for rational understanding and logical belief, far stronger for B2B, medical, or technical buyers.',
             'Contrast & Pain-Relief Arcs: **PAS** (Problem-Agitate-Solve) sharpens felt pain before relieving it; **BAB** (Before-After-Bridge) contrasts current friction with a hopeful future without heavy negativity.',
             'Proof-Heavy Offer Arcs: **FAB** (Features-Advantages-Benefits) translates specs at the bullet level; **4Ps** (Picture-Promise-Prove-Push) pairs imagination with proof; **PPPP** (Problem-Promise-Proof-Proposal) makes commercial terms explicit for skeptics; **4Us** (Useful-Urgent-Unique-Ultra-Specific, popularized by Mark Ford / Michael Masterson) sharpens headlines and hooks rather than full body copy.',
             'Consultative & Story-Driven Arcs: **QUEST** (Qualify-Understand-Educate-Stimulate-Transition) filters and teaches thoughtful buyers first; **PASTOR** (Problem-Amplify-Story/Solution-Transformation-Offer-Response, created by Ray Edwards) and **Star-Story-Solution** weave human narrative into mid-to-long-form offers.',
@@ -90,7 +90,7 @@ export const module05: Module = {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
             'Why do these patterns keep working across decades? Because human decision-making still follows predictable mental checkpoints: filter relevance -> evaluate pain or aspiration -> verify whether the mechanism makes sense -> check proof -> reduce risk before acting.',
-            'When frameworks fail, it is almost always because a writer followed the *labels* mechanically instead of honoring the *psychology*—for example, shouting catastrophic PAS agitation over a minor inconvenience, or rushing AIDA’s Desire step with zero proof.',
+            'When frameworks fail, it is almost always because a writer followed the *labels* mechanically instead of honoring the *psychology*, for example, shouting catastrophic PAS agitation over a minor inconvenience, or rushing AIDA’s Desire step with zero proof.',
           ],
         },
         {
@@ -108,34 +108,34 @@ export const module05: Module = {
         {
           heading: '6. Examples',
           paragraphs: [
-            'Watch how the *exact same offer*—a compact travel espresso maker—changes under poor vs. fluent framework mastery:',
+            'Watch how the *exact same offer*, a compact travel espresso maker, changes under poor vs. fluent framework mastery:',
           ],
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Mechanical, Over-Dramatic PAS',
+              label: 'Bad ,  Mechanical, Over-Dramatic PAS',
               copy: 'PROBLEM: Hotel coffee is disgusting! AGITATE: Are you tired of starting every business trip in total misery, ruining your mornings and sabotaging your big client meetings?! SOLVE: Buy TravelPress now!',
               analysis:
                 'Feels cartoonishly fake, labels steps mechanically, and exaggerates hotel coffee into career ruin.',
             },
             {
               tier: 'average',
-              label: 'Average — Stiff AIDA',
+              label: 'Average ,  Stiff AIDA',
               copy: 'Attention: Love great espresso? Interest: Most travelers struggle to find good coffee on the road. Desire: TravelPress makes rich espresso anywhere with hot water and zero pods. Action: Order yours today.',
               analysis:
                 'Polite and structured, yet predictable and lacking sensory detail or real differentiation.',
             },
             {
               tier: 'good',
-              label: 'Good — Natural BAB (No Formula Seams)',
-              copy: 'Six AM in an unfamiliar hotel shouldn’t mean choosing between burnt lobby drip and a 25-minute hunt for an open café. Imagine pulling a syrupy double shot right at your desk in two minutes—using hot water from the kettle and your own favorite beans. PocketPress packs smaller than a water bottle and brews clean crema anywhere.',
+              label: 'Good ,  Natural BAB (No Formula Seams)',
+              copy: 'Six AM in an unfamiliar hotel shouldn’t mean choosing between burnt lobby drip and a 25-minute hunt for an open café. Imagine pulling a syrupy double shot right at your desk in two minutes, using hot water from the kettle and your own favorite beans. PocketPress packs smaller than a water bottle and brews clean crema anywhere.',
               analysis:
                 'Smoothly contrasts current morning annoyance with a vivid sensory After, making the Bridge feel effortless.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Blended FAB + 4Ps Precision',
-              copy: 'Skip the sad paper cup beside the hotel ice bucket. PocketPress uses a manual 18-bar piston—no batteries, chargers, or wasteful plastic pods—so hot kettle water and 18 grams of ground coffee turn into thick, nutty espresso before your shower cools down. Machined from stainless steel and backed by a 5-year gasket guarantee. Pack it for your next trip.',
+              label: 'Excellent ,  Blended FAB + 4Ps Precision',
+              copy: 'Skip the sad paper cup beside the hotel ice bucket. PocketPress uses a manual 18-bar piston, no batteries, chargers, or wasteful plastic pods, so hot kettle water and 18 grams of ground coffee turn into thick, nutty espresso before your shower cools down. Machined from stainless steel and backed by a 5-year gasket guarantee. Pack it for your next trip.',
               analysis:
                 'Pictures the scene instantly, translates technical spec ("manual 18-bar piston") into practical freedom ("no batteries... or pods"), proves durability, and closes cleanly.',
             },
@@ -200,7 +200,7 @@ export const module05: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Frameworks are maps of human psychology, not paint-by-numbers templates. Choose PAS vs. BAB, AIDA vs. ACCA, or PASTOR vs. PPPP based on awareness and risk—and always polish away the seams.',
+            'Frameworks are maps of human psychology, not paint-by-numbers templates. Choose PAS vs. BAB, AIDA vs. ACCA, or PASTOR vs. PPPP based on awareness and risk, and always polish away the seams.',
           ],
         },
       ],
@@ -294,7 +294,7 @@ export const module05: Module = {
         id: 'assign-c2-m5-l1',
         title: 'Dual-Framework Contrast & Seam Removal',
         instructions:
-          'Pick ONE product or service (e.g., a quiet mechanical keyboard, a local bicycle tune-up service, or a meal-planning app). Write two 90–120 word pitches for it: Version 1 using **PAS** (for a frustrated pain-aware reader) and Version 2 using **BAB** or **ACCA** (explain which you chose and why). Do NOT label the framework steps inside the copy itself—make transitions completely natural. Add a 3-sentence note explaining which audience state each version serves better.',
+          'Pick ONE product or service (e.g., a quiet mechanical keyboard, a local bicycle tune-up service, or a meal-planning app). Write two 90–120 word pitches for it: Version 1 using **PAS** (for a frustrated pain-aware reader) and Version 2 using **BAB** or **ACCA** (explain which you chose and why). Do NOT label the framework steps inside the copy itself, make transitions completely natural. Add a 3-sentence note explaining which audience state each version serves better.',
         deliverables: [
           'Version 1: Natural 90–120 word PAS piece (unlabeled inside copy)',
           'Version 2: Natural 90–120 word BAB or ACCA piece (unlabeled inside copy)',
@@ -346,7 +346,7 @@ export const module05: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'AI-generated headlines usually default to bland "Unlocking the Power of X" templates or breathless clickbait ("You Won’t Believe These 7 Hacks"). Real writers match headline mechanics precisely to reader intent—and then deliver an editorial structure inside the body that fulfills the headline’s exact promise.',
+            'AI-generated headlines usually default to bland "Unlocking the Power of X" templates or breathless clickbait ("You Won’t Believe These 7 Hacks"). Real writers match headline mechanics precisely to reader intent, and then deliver an editorial structure inside the body that fulfills the headline’s exact promise.',
           ],
         },
         {
@@ -359,7 +359,7 @@ export const module05: Module = {
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Every strong headline creates a miniature contract with the reader: it signals *who* this is for and *what reward* justifies the next 30 seconds. Breaking that contract—by writing a thrilling curiosity headline over a dull, obvious body—destroys long-term trust far faster than a low click-through rate.',
+            'Every strong headline creates a miniature contract with the reader: it signals *who* this is for and *what reward* justifies the next 30 seconds. Breaking that contract, by writing a thrilling curiosity headline over a dull, obvious body, destroys long-term trust far faster than a low click-through rate.',
           ],
         },
         {
@@ -381,29 +381,29 @@ export const module05: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Vague Headline + Disjointed Summary Body',
+              label: 'Bad ,  Vague Headline + Disjointed Summary Body',
               copy: 'Headline: Mastering Release Notes in the Modern Era. Body: Release notes are important. Here are some random thoughts about communication and software.',
               analysis:
                 'Broad, lifeless headline with zero promise, followed by rambling thoughts without a clear content structure.',
             },
             {
               tier: 'average',
-              label: 'Average — Safe Number Headline + Shallow Listicle',
+              label: 'Average ,  Safe Number Headline + Shallow Listicle',
               copy: 'Headline: 5 Tips for Writing Release Notes. Body: 1. Keep them clear. 2. Mention new features. 3. Include screenshots...',
               analysis:
                 'Clear enough, yet indistinguishable from generic templates and missing concrete examples.',
             },
             {
               tier: 'good',
-              label: 'Good — Problem Headline + Mistake-Based Body',
+              label: 'Good ,  Problem Headline + Mistake-Based Body',
               copy: 'Headline: Why Customers Ignore Your Product Release Notes (And 4 Fixes). Body: Diagnoses developer-jargon openers, buried benefits, and missing "who this helps" tags with concrete before/after edits.',
               analysis:
                 'Speaks directly to an authentic frustration and uses a Mistake-Based structure where every problem gets a fix.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Contrarian/Curiosity Hook + Myth-vs-Fact & CER',
-              copy: 'Headline: Stop Writing Release Notes Like Engineering Changelogs—Use This 3-Line Buyer Filter Instead. Body: Opens with a real ticket confusion story, contrasts Myth ("Users want every bug ID") vs. Fact ("Users want to know what changed in their Tuesday workflow"), and proves it via side-by-side rewrites.',
+              label: 'Excellent ,  Contrarian/Curiosity Hook + Myth-vs-Fact & CER',
+              copy: 'Headline: Stop Writing Release Notes Like Engineering Changelogs, Use This 3-Line Buyer Filter Instead. Body: Opens with a real ticket confusion story, contrasts Myth ("Users want every bug ID") vs. Fact ("Users want to know what changed in their Tuesday workflow"), and proves it via side-by-side rewrites.',
               analysis:
                 'Earns immediate curiosity from product teams, avoids clickbait, and delivers an immediately usable 3-line structure inside a disciplined Myth-vs-Fact + CER spine.',
             },
@@ -442,7 +442,7 @@ export const module05: Module = {
           ],
           bullets: [
             'Bait-and-switch curiosity ("The 1 secret changing marketing!" -> basic bullet list about posting consistently).',
-            'Asking vague yes/no Question headlines ("Want to grow your business?")—almost everyone says yes silently and keeps scrolling.',
+            'Asking vague yes/no Question headlines ("Want to grow your business?"), almost everyone says yes silently and keeps scrolling.',
             'Picking a Listicle when a sequential Step-by-Step or Claim-Evidence-Reasoning flow is actually needed.',
           ],
         },
@@ -543,7 +543,7 @@ export const module05: Module = {
         id: 'assign-c2-m5-l2',
         title: '10-Headline Matrix & Matched Outline',
         instructions:
-          'Pick ONE practical writing topic (e.g., "writing clearer job descriptions" or "fixing confusing checkout forms"). Write 10 distinct headlines—one for each of the 10 headline archetypes (Curiosity, Benefit, Question, Contrarian, Number, Problem, Outcome, News-style, Emotional, Story-opening). Then choose your single strongest headline, name the matching Content Framework (e.g., Myth vs. Fact, Mistake-Based, Step-by-Step, CER), and build a 5-section outline that fulfills the headline’s promise completely.',
+          'Pick ONE practical writing topic (e.g., "writing clearer job descriptions" or "fixing confusing checkout forms"). Write 10 distinct headlines, one for each of the 10 headline archetypes (Curiosity, Benefit, Question, Contrarian, Number, Problem, Outcome, News-style, Emotional, Story-opening). Then choose your single strongest headline, name the matching Content Framework (e.g., Myth vs. Fact, Mistake-Based, Step-by-Step, CER), and build a 5-section outline that fulfills the headline’s promise completely.',
         deliverables: [
           '10 labeled headlines covering all 10 archetypes',
           'Selected winner + chosen body content framework + 5-point outline with brief thesis notes',
@@ -588,13 +588,13 @@ export const module05: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Short copy works when the product is familiar, inexpensive, or urgent. The moment you sell a complex workflow, high-ticket service, unfamiliar mechanism, or significant habit change, readers need depth before trusting you.',
-            'Here we examine the six long-form copywriting architectures—Sales Letters, Advertorials, Problem-Solution long-form, Story-Selling, Mechanism-Based Arguments, and Objection-Proof structures—and how to keep long pages riveting instead of exhausting.',
+            'Here we examine the six long-form copywriting architectures, Sales Letters, Advertorials, Problem-Solution long-form, Story-Selling, Mechanism-Based Arguments, and Objection-Proof structures, and how to keep long pages riveting instead of exhausting.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'A persistent myth claims "nobody reads long copy anymore." In reality, nobody reads *boring, bloated* copy—whether it is 50 words or 3,000. High-consideration buyers read deeply when every paragraph answers a real question, resolves a doubt, or reveals how the product works.',
+            'A persistent myth claims "nobody reads long copy anymore." In reality, nobody reads *boring, bloated* copy, whether it is 50 words or 3,000. High-consideration buyers read deeply when every paragraph answers a real question, resolves a doubt, or reveals how the product works.',
           ],
         },
         {
@@ -607,8 +607,8 @@ export const module05: Module = {
             '2. The Advertorial Structure: Clear Disclosure -> Editorial Story/Investigation Hook -> Why Conventional Habits Fail -> Discovery/Mechanism -> Product Bridge -> Soft CTA. Built for cold native/social traffic.',
             '3. Problem-Solution Structure: Deep diagnostic breakdown of 3–4 interconnected symptoms -> Root Cause -> Unified Solution -> Proof & Action.',
             '4. Story-Selling Structure: Relatable Protagonist -> Escalating Obstacle -> Turning-Point Insight -> How the Product Solved It -> Invitation for Reader.',
-            '5. Mechanism-Based Argument: Ideal for Stage 3–4 markets—proves *why* past attempts failed structurally before introducing *how* your unique mechanism bypasses that flaw.',
-            '6. Objection-Proof Structure: Built for skeptical analytical buyers—systematically addresses every major doubt ("Too expensive," "Takes too long," "Won’t fit my stack") with hard evidence.',
+            '5. Mechanism-Based Argument: Ideal for Stage 3–4 markets, proves *why* past attempts failed structurally before introducing *how* your unique mechanism bypasses that flaw.',
+            '6. Objection-Proof Structure: Built for skeptical analytical buyers, systematically addresses every major doubt ("Too expensive," "Takes too long," "Won’t fit my stack") with hard evidence.',
           ],
         },
         {
@@ -625,7 +625,7 @@ export const module05: Module = {
           bullets: [
             'Subhead-Only Test: Read only your H2/H3 subheads from top to bottom. If a skimmer cannot grasp the problem, mechanism, proof, and offer from subheads alone, rewrite the subheads.',
             'Proof-Every-Screen Rule: Never run three screens of claims without concrete evidence (demo, quote, calculation, visual example, or logic check).',
-            'Ethical Advertorial Rule: Always disclose sponsored/partner status clearly—editorial framing earns trust only when transparent.',
+            'Ethical Advertorial Rule: Always disclose sponsored/partner status clearly, editorial framing earns trust only when transparent.',
           ],
         },
         {
@@ -636,29 +636,29 @@ export const module05: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Long Padding With Zero Architecture',
+              label: 'Bad ,  Long Padding With Zero Architecture',
               copy: 'Welcome to our keyboard page! Typing is super important in the modern workplace. Here are 25 paragraphs about how much our founders love typing and why keyboards are neat...',
               analysis:
                 'Confuses word count with persuasion. Self-indulgent, zero problem diagnosis, and zero mechanism.',
             },
             {
               tier: 'average',
-              label: 'Average — Feature-Heavy Long Page',
+              label: 'Average ,  Feature-Heavy Long Page',
               copy: 'Meet ErgoSplit Pro. Section 1: Aluminum case. Section 2: Hot-swappable switches. Section 3: Custom firmware...',
               analysis:
                 'Informative for keyboard hobbyists, yet fails to persuade regular office workers why splitting a board solves shoulder/wrist strain.',
             },
             {
               tier: 'good',
-              label: 'Good — Mechanism-Based Diagnosis Opening',
-              copy: 'Standard keyboards force two wide shoulders to pinch inward toward a 12-inch rectangle—twisting your wrists outward all day. Splitting the keys into two movable halves lets your elbows hang naturally at shoulder width while keeping shortcuts familiar.',
+              label: 'Good ,  Mechanism-Based Diagnosis Opening',
+              copy: 'Standard keyboards force two wide shoulders to pinch inward toward a 12-inch rectangle, twisting your wrists outward all day. Splitting the keys into two movable halves lets your elbows hang naturally at shoulder width while keeping shortcuts familiar.',
               analysis:
                 'Explains *why* standard keyboards hurt (root geometry) and introduces the mechanism cleanly before listing specs.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Subhead Spine + Mechanism + Objection Pre-Emption',
-              copy: 'Subhead: Why "Ergonomic" Curved One-Piece Keyboards Still Twist Your Wrists. Body: Walks clearly through ulnar deviation in plain English, proves how a split halves geometry fixes shoulder pinch, pre-empts the learning-curve objection ("Standard staggered key layout—zero weird Dvorak re-learning required"), and transitions smoothly into a 30-day desk trial.',
+              label: 'Excellent ,  Subhead Spine + Mechanism + Objection Pre-Emption',
+              copy: 'Subhead: Why "Ergonomic" Curved One-Piece Keyboards Still Twist Your Wrists. Body: Walks clearly through ulnar deviation in plain English, proves how a split halves geometry fixes shoulder pinch, pre-empts the learning-curve objection ("Standard staggered key layout, zero weird Dvorak re-learning required"), and transitions smoothly into a 30-day desk trial.',
               analysis:
                 'Every section earns its length: subheads tell the whole logic, the mechanism feels undeniable, and the #1 buyer fear (re-learning to type) is neutralized immediately.',
             },
@@ -698,7 +698,7 @@ export const module05: Module = {
           bullets: [
             'Writing vague teaser subheads ("Why We’re Different", "Step Into the Future") that tell skimmers nothing.',
             'Repeating the same 3 benefits six times just to stretch page height.',
-            'Forgetting early and mid-page CTAs on long pages—most-ready buyers shouldn’t have to scroll 2,000 words just to find a link.',
+            'Forgetting early and mid-page CTAs on long pages, most-ready buyers shouldn’t have to scroll 2,000 words just to find a link.',
           ],
         },
         {
@@ -709,7 +709,7 @@ export const module05: Module = {
           checklist: [
             'Select the right long-form architecture for traffic awareness and price/risk.',
             'Draft the complete H2/H3 Subhead Spine first and verify skimmers get the full arc.',
-            'Assign each section one job (Pain, Mechanism, Proof, Offer, Objection, Close)—cut duplicates.',
+            'Assign each section one job (Pain, Mechanism, Proof, Offer, Objection, Close), cut duplicates.',
             'Place concrete proof beside every bold claim.',
             'Read aloud after a break and delete any paragraph that repeats an earlier point without adding new proof.',
           ],
@@ -723,7 +723,7 @@ export const module05: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Long copy works when length equals *answers, proof, and clarity*—never padding. Lead with the right architecture for buyer readiness, build an unmistakable subhead spine, and earn every extra paragraph.',
+            'Long copy works when length equals *answers, proof, and clarity*, never padding. Lead with the right architecture for buyer readiness, build an unmistakable subhead spine, and earn every extra paragraph.',
           ],
         },
       ],
@@ -787,7 +787,7 @@ export const module05: Module = {
       knowledgeCheck: [
         {
           id: 'kc-c2-m5-l3-1',
-          question: 'When does long-form copy outperform short copy—and when does it backfire?',
+          question: 'When does long-form copy outperform short copy, and when does it backfire?',
           selfCheckHint:
             'High price, unfamiliar mechanisms, or heavy objections demand long copy; cheap, familiar, low-risk items or Most-Aware promos work better short.',
         },
@@ -852,8 +852,8 @@ export const module05: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Acronyms like AIDA or PAS tell you how to arrange sentences on a page. Advanced persuasion frameworks—**The Big Idea**, **Unique Mechanism**, **Reason Why**, **Rule of One**, **Message-Market Match**, **Jobs to Be Done**, **Voice of Customer**, and **StoryBrand**—tell you *what core argument is worth putting on the page in the first place*.',
-            'This lesson ties the entire Frameworks Library together and trains you to wield frameworks as diagnostic tools—never crutches.',
+            'Acronyms like AIDA or PAS tell you how to arrange sentences on a page. Advanced persuasion frameworks, **The Big Idea**, **Unique Mechanism**, **Reason Why**, **Rule of One**, **Message-Market Match**, **Jobs to Be Done**, **Voice of Customer**, and **StoryBrand**, tell you *what core argument is worth putting on the page in the first place*.',
+            'This lesson ties the entire Frameworks Library together and trains you to wield frameworks as diagnostic tools, never crutches.',
           ],
         },
         {
@@ -869,7 +869,7 @@ export const module05: Module = {
           ],
           bullets: [
             'Focus & Spine: **Rule of One** (One reader, one core idea, one emotion/promise, one CTA) prevents committee bloat; **The Big Idea** (rooted in Ogilvy and direct-response craft) gives the piece one fresh, memorable thesis.',
-            'Belief & Differentiation: **Unique Mechanism** shows *how* your solution delivers the result; **Reason Why** gives a candid explanation for every claim, offer, or discount ("Because we’re retiring last season’s dye batch")—which dramatically increases believability.',
+            'Belief & Differentiation: **Unique Mechanism** shows *how* your solution delivers the result; **Reason Why** gives a candid explanation for every claim, offer, or discount ("Because we’re retiring last season’s dye batch"), which dramatically increases believability.',
             'Buyer Alignment: **Message-Market Match** ensures your headline echoes the exact expectation set by the ad, search query, or referral; **Jobs to Be Done (JTBD)** uncovers functional, emotional, and social progress plus Push/Pull/Anxiety/Habit; **Voice of Customer (VoC)** supplies real phrasing.',
             'Narrative Framing: **StoryBrand (SB7)** (Donald Miller) places the customer as protagonist and your company as the empathetic Guide offering a clear 3-step plan.',
           ],
@@ -877,7 +877,7 @@ export const module05: Module = {
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Why does adding a plain **Reason Why** work so reliably? Classic social psychology observations (such as Langer’s well-known copier-line compliance study, without overclaiming universal magic) and everyday human reasoning show people accept requests and offers far more readily when given a transparent, plausible reason—even a modest one.',
+            'Why does adding a plain **Reason Why** work so reliably? Classic social psychology observations (such as Langer’s well-known copier-line compliance study, without overclaiming universal magic) and everyday human reasoning show people accept requests and offers far more readily when given a transparent, plausible reason, even a modest one.',
             'Similarly, **Rule of One** respects limited human attention: presenting three competing promises forces readers to compare options instead of acting.',
           ],
         },
@@ -901,29 +901,29 @@ export const module05: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Multiple Competing Ideas + Zero Reason Why',
+              label: 'Bad ,  Multiple Competing Ideas + Zero Reason Why',
               copy: 'Spring Flash Sale! 30% off backpacks, wallets, AND luggage tags! Also read our new blog post and follow us on Instagram! Hurry!',
               analysis:
                 'Violates Rule of One (four competing asks), gives zero Reason Why for the 30% discount (looks like inflated fake pricing), and sounds spammy.',
             },
             {
               tier: 'average',
-              label: 'Average — Clean Offer, Missing Big Idea or Reason Why',
+              label: 'Average ,  Clean Offer, Missing Big Idea or Reason Why',
               copy: 'Save 30% on select leather work totes this weekend. High-quality craftsmanship built to last for years. Shop the sale before Sunday.',
               analysis:
-                'Decent Rule of One, yet forgets to explain *why* quality leather totes are suddenly 30% off—triggering slight skepticism.',
+                'Decent Rule of One, yet forgets to explain *why* quality leather totes are suddenly 30% off, triggering slight skepticism.',
             },
             {
               tier: 'good',
-              label: 'Good — Rule of One + Transparent Reason Why',
-              copy: 'Once a year we clear out 42 workshop sample totes used for studio photography and leather-grain testing. Every stitch is identical to full-price bags, with minor natural hide marks—30% off until these 42 pieces find desks.',
+              label: 'Good ,  Rule of One + Transparent Reason Why',
+              copy: 'Once a year we clear out 42 workshop sample totes used for studio photography and leather-grain testing. Every stitch is identical to full-price bags, with minor natural hide marks, 30% off until these 42 pieces find desks.',
               analysis:
                 'Rule of One focused strictly on sample totes; transparent Reason Why makes the discount trustworthy and scarcity genuinely real.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Big Idea + Reason Why + StoryBrand Clarity + Rule of One',
-              copy: 'Headline: Perfection Is Overrated When Full-Grain Leather Ages Better Anyway. Body: Every bag in our studio starts stiff until someone carries it for six months—except our 42 photography samples, which already survived studio lighting and handling tests. Rather than shelf-storing them while our autumn run arrives, we’re offering them at 30% off with our lifetime stitch warranty intact. Pick your color before Sunday.',
+              label: 'Excellent ,  Big Idea + Reason Why + StoryBrand Clarity + Rule of One',
+              copy: 'Headline: Perfection Is Overrated When Full-Grain Leather Ages Better Anyway. Body: Every bag in our studio starts stiff until someone carries it for six months, except our 42 photography samples, which already survived studio lighting and handling tests. Rather than shelf-storing them while our autumn run arrives, we’re offering them at 30% off with our lifetime stitch warranty intact. Pick your color before Sunday.',
               analysis:
                 'Anchors on a memorable Big Idea ("already broken in"), delivers a believable Reason Why, keeps the buyer’s pride in focus, and points to one clean action.',
             },
@@ -988,7 +988,7 @@ export const module05: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Frameworks should sharpen your thinking, never replace it. Ground every campaign in VoC, JTBD, Rule of One, a clear Mechanism, and an honest Reason Why—then pick the structural format that serves the reader naturally.',
+            'Frameworks should sharpen your thinking, never replace it. Ground every campaign in VoC, JTBD, Rule of One, a clear Mechanism, and an honest Reason Why, then pick the structural format that serves the reader naturally.',
           ],
         },
       ],

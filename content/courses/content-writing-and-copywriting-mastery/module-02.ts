@@ -11,7 +11,7 @@ export const module02: Module = {
     title: 'The Content Strategist: Finding Original Angles Without AI',
     personaRole: 'Lead Content Strategist for an Independent Ergonomic Furniture Brand',
     scenarioBrief:
-      'Your client sells mid-priced ergonomic office chairs to remote workers. Competitors already publish endless generic posts titled "5 Benefits of Ergonomic Chairs" and "How to Fix Back Pain at Work." You must generate fresh, grounded angles from raw customer observations and research—with zero AI prompts.',
+      'Your client sells mid-priced ergonomic office chairs to remote workers. Competitors already publish endless generic posts titled "5 Benefits of Ergonomic Chairs" and "How to Fix Back Pain at Work." You must generate fresh, grounded angles from raw customer observations and research, with zero AI prompts.',
     constraints: [
       'Ban generic tips ("sit up straight", "take breaks every hour") unless reframed around a specific hidden insight.',
       'Separate observed customer facts from unverified assumptions.',
@@ -65,7 +65,7 @@ export const module02: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Asking AI for "20 blog post ideas about X" feels fast—and produces the exact same 20 predictable topics your competitors already published last month. When you outsource idea generation, your curiosity muscle atrophies.',
+            'Asking AI for "20 blog post ideas about X" feels fast, and produces the exact same 20 predictable topics your competitors already published last month. When you outsource idea generation, your curiosity muscle atrophies.',
             'This lesson rebuilds your independent ideation engine using four distinct thinking modes and four structured, zero-AI brainstorming systems.',
           ],
         },
@@ -92,7 +92,7 @@ export const module02: Module = {
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Your first 3–5 ideas on any topic are almost always retrieved from shallow surface memory—the clichés everyone else already absorbed. Original ideas live deeper, usually appearing around idea #8 to #15 once the obvious answers are emptied onto paper.',
+            'Your first 3–5 ideas on any topic are almost always retrieved from shallow surface memory, the clichés everyone else already absorbed. Original ideas live deeper, usually appearing around idea #8 to #15 once the obvious answers are emptied onto paper.',
             'Writing by hand or typing freely under a strict timer quiets your inner critic ("This sounds stupid") long enough for non-obvious connections to surface.',
           ],
         },
@@ -116,7 +116,7 @@ export const module02: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Generic AI-Style Topic',
+              label: 'Bad ,  Generic AI-Style Topic',
               context: 'Blog ideation list',
               copy: '5 Reasons Email Marketing Is Important for Coffee Brands.',
               analysis:
@@ -124,7 +124,7 @@ export const module02: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Useful, Still Predictable',
+              label: 'Average ,  Useful, Still Predictable',
               context: 'Blog ideation list',
               copy: 'How to Build an Email Welcome Sequence for Your Coffee Subscription.',
               analysis:
@@ -132,7 +132,7 @@ export const module02: Module = {
             },
             {
               tier: 'good',
-              label: 'Good — Analytical & Situation-Specific',
+              label: 'Good ,  Analytical & Situation-Specific',
               context: 'Blog ideation list',
               copy: 'Why First-Time Coffee Subscribers Cancel Before Bag #2 (And the Day-10 Brew Check Email That Helps)',
               analysis:
@@ -140,11 +140,11 @@ export const module02: Module = {
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Lateral, Observational & High-Utility',
+              label: 'Excellent ,  Lateral, Observational & High-Utility',
               context: 'Blog ideation list',
               copy: 'What Neighbourhood Baristas Know About Regulars That Most E-Commerce Emails Forget',
               analysis:
-                'Connects physical café hospitality (remembering how someone takes their drink without hovering) to email segmentation—fresh, human, and memorable.',
+                'Connects physical café hospitality (remembering how someone takes their drink without hovering) to email segmentation, fresh, human, and memorable.',
             },
           ],
         },
@@ -207,7 +207,7 @@ export const module02: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Originality is rarely a lightning bolt—it is what emerges when you push past your first five predictable thoughts using reverse brainstorming, lateral leaps, and sharp questions without an AI safety net.',
+            'Originality is rarely a lightning bolt, it is what emerges when you push past your first five predictable thoughts using reverse brainstorming, lateral leaps, and sharp questions without an AI safety net.',
           ],
         },
       ],
@@ -331,14 +331,14 @@ export const module02: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Knowing how to brainstorm is step one. Step two is spotting which ideas deserve a reader’s time—finding information gaps where existing content stops short, turning ordinary observations into sharp insights, and constructing original arguments that hold up under scrutiny.',
+            'Knowing how to brainstorm is step one. Step two is spotting which ideas deserve a reader’s time, finding information gaps where existing content stops short, turning ordinary observations into sharp insights, and constructing original arguments that hold up under scrutiny.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Most digital content repeats the exact same five bullet points rewritten in slightly different words. Readers feel that emptiness immediately and bounce.',
-            'When you learn to spot what other writers glossed over—the messy middle step, the hidden trade-off, the real-world edge case—your writing becomes genuinely useful and impossible to replicate with a prompt.',
+            'When you learn to spot what other writers glossed over, the messy middle step, the hidden trade-off, the real-world edge case, your writing becomes genuinely useful and impossible to replicate with a prompt.',
           ],
         },
         {
@@ -352,7 +352,7 @@ export const module02: Module = {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
             'Information gaps create natural cognitive tension: when a reader realizes "Wait, every guide tells me to build trust, yet none show what to write when a client ghosts after pricing," they immediately value the writer who addresses that exact gap.',
-            'Balanced, nuanced arguments trigger epistemic trust—readers respect writers who concede trade-offs instead of pretending every tactic works unconditionally.',
+            'Balanced, nuanced arguments trigger epistemic trust, readers respect writers who concede trade-offs instead of pretending every tactic works unconditionally.',
           ],
         },
         {
@@ -362,41 +362,41 @@ export const module02: Module = {
           ],
           bullets: [
             'Gap Scan ("Where Does Everyone Stop Explaining?"): Read 3 existing pieces on your topic and highlight every sentence that waves its hands ("just stay consistent", "optimize your funnel") without showing how.',
-            'The Observation Notebook: Record concrete oddities—a confusing checkout form, a brilliant waiter response, a customer objection—then ask "What underlying rule made this work or fail?"',
-            'Thesis Tension Test: Write your core opinion in one sentence, then test whether a smart practitioner could reasonably disagree. If nobody could disagree ("Good communication matters"), your thesis is not an argument yet—it is a platitude.',
+            'The Observation Notebook: Record concrete oddities, a confusing checkout form, a brilliant waiter response, a customer objection, then ask "What underlying rule made this work or fail?"',
+            'Thesis Tension Test: Write your core opinion in one sentence, then test whether a smart practitioner could reasonably disagree. If nobody could disagree ("Good communication matters"), your thesis is not an argument yet, it is a platitude.',
           ],
         },
         {
           heading: '6. Examples',
           paragraphs: [
-            'Watch how an ordinary topic—"writing FAQ sections on pricing pages"—evolves from platitude to sharp original argument:',
+            'Watch how an ordinary topic, "writing FAQ sections on pricing pages", evolves from platitude to sharp original argument:',
           ],
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Unarguable Platitude',
+              label: 'Bad ,  Unarguable Platitude',
               copy: 'Every business should add an FAQ section to its pricing page because customers have questions and answering them builds trust.',
               analysis:
                 'Nobody disagrees with this, and it teaches nothing. Pure filler.',
             },
             {
               tier: 'average',
-              label: 'Average — Standard Advice Without Edge',
+              label: 'Average ,  Standard Advice Without Edge',
               copy: 'Include 5–7 FAQs covering billing, refunds, and cancellation so prospects feel comfortable buying.',
               analysis:
                 'Helpful checklist, yet stops short of why many FAQ blocks still fail to calm skeptical buyers.',
             },
             {
               tier: 'good',
-              label: 'Good — Gap-Focused Observation',
+              label: 'Good ,  Gap-Focused Observation',
               copy: 'Most pricing FAQs only answer easy logistical questions ("Do you take Visa?") while dodging the awkward doubts buyers actually hesitate over ("Will migration break my existing data?").',
               analysis:
                 'Spots an authentic gap in competitor pages and names the real psychological friction.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Testable Thesis + Practical Rule',
-              copy: 'If your pricing FAQ reads like a polite manual instead of a candid conversation about what goes wrong in week one, it is not removing risk—it is hiding it. Pull your last 20 pre-sale objection emails; every question a prospect asked twice belongs on the page word-for-word.',
+              label: 'Excellent ,  Testable Thesis + Practical Rule',
+              copy: 'If your pricing FAQ reads like a polite manual instead of a candid conversation about what goes wrong in week one, it is not removing risk, it is hiding it. Pull your last 20 pre-sale objection emails; every question a prospect asked twice belongs on the page word-for-word.',
               analysis:
                 'Clear, specific, slightly contrarian yet totally grounded, and pairs the argument with an exact, repeatable method.',
             },
@@ -494,7 +494,7 @@ export const module02: Module = {
             },
             {
               id: 'n5',
-              label: 'Pause & research—never bluff or invent proof',
+              label: 'Pause & research, never bluff or invent proof',
               kind: 'process',
             },
             {
@@ -518,7 +518,7 @@ export const module02: Module = {
           id: 'kc-c2-m2-l2-1',
           question: 'Why does the Thesis Tension Test reject claims like "Clear copy converts better"?',
           selfCheckHint:
-            'Ask whether any serious practitioner would argue for confusing copy—if not, it states a truism, not an instructive angle.',
+            'Ask whether any serious practitioner would argue for confusing copy, if not, it states a truism, not an instructive angle.',
         },
         {
           id: 'kc-c2-m2-l2-2',
@@ -582,7 +582,7 @@ export const module02: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Weak writers stare at a blank cursor trying to squeeze ideas out of an empty head. Professional writers rarely start from zero—they start by gathering real raw material through primary research, desk investigation, competitor audits, and Voice-of-Customer (VoC) language mining.',
+            'Weak writers stare at a blank cursor trying to squeeze ideas out of an empty head. Professional writers rarely start from zero, they start by gathering real raw material through primary research, desk investigation, competitor audits, and Voice-of-Customer (VoC) language mining.',
             'In this lesson, you will learn how to research unfamiliar or technical subjects responsibly, separate verified facts from guesses, and synthesize notes into clean Research Briefs without copying anyone else’s words.',
           ],
         },
@@ -599,15 +599,15 @@ export const module02: Module = {
             'Effective writing research moves across three layers:',
           ],
           bullets: [
-            'Primary Research: First-hand evidence you gather or inspect directly—customer interviews, support tickets, sales call transcripts, product testing, and raw user reviews.',
-            'Secondary / Desk Research: Credible published reports, peer-reviewed studies, official documentation, primary legal/regulatory text, and specialist interviews—always tracing claims back to the original study rather than quoting a blog that quoted a blog.',
+            'Primary Research: First-hand evidence you gather or inspect directly, customer interviews, support tickets, sales call transcripts, product testing, and raw user reviews.',
+            'Secondary / Desk Research: Credible published reports, peer-reviewed studies, official documentation, primary legal/regulatory text, and specialist interviews, always tracing claims back to the original study rather than quoting a blog that quoted a blog.',
             'Competitor & Gap Research: Auditing how alternatives position themselves, what promises buyers have heard to death, and what questions remain unanswered in comment sections and forums.',
           ],
         },
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Voice-of-Customer (VoC) research works through linguistic mirroring. Buyers experience immediate trust when your headline echoes the exact mental phrasing they used in a 3-star review or support chat—not stiff internal jargon your product team invented.',
+            'Voice-of-Customer (VoC) research works through linguistic mirroring. Buyers experience immediate trust when your headline echoes the exact mental phrasing they used in a 3-star review or support chat, not stiff internal jargon your product team invented.',
             'Equally vital is intellectual honesty: separating Facts (documented, verifiable reality), Assumptions (plausible inferences that still need testing), and Opinions (reasoned editorial judgment). Blurring those three destroys reader trust the moment an informed reader checks one claim.',
           ],
         },
@@ -618,7 +618,7 @@ export const module02: Module = {
           ],
           bullets: [
             'VoC 4-Bucket Tagging: Collect verbatim buyer quotes under Triggers ("What finally made them look?"), Pains ("What felt frustrating?"), Objections ("What made them hesitate?"), and Desired Outcomes ("How did they describe success?").',
-            '3-Layer Source & Claim Check: (1) Trace stats to the primary source—never cite secondary roundups blindly; (2) Check publication date, sample size, and incentives/bias; (3) Tag every line in your brief as [FACT], [ASSUMPTION], or [OPINION].',
+            '3-Layer Source & Claim Check: (1) Trace stats to the primary source, never cite secondary roundups blindly; (2) Check publication date, sample size, and incentives/bias; (3) Tag every line in your brief as [FACT], [ASSUMPTION], or [OPINION].',
             'Anti-Plagiarism Synthesis Rule: Take notes in short bullet fragments in your own words (except short attributed verbatim quotes in quotation marks), close source tabs before drafting, and cite original creators cleanly.',
           ],
         },
@@ -630,29 +630,29 @@ export const module02: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Fabricated Stat + Paraphrased Fluff',
+              label: 'Bad ,  Fabricated Stat + Paraphrased Fluff',
               copy: 'Studies show 87% of new hires quit within 60 days because of bad onboarding. Companies everywhere need seamless digital workflows to retain top talent.',
               analysis:
                 'Invents or blindly echoes an unverified percentage with zero named source, followed by empty corporate fluff.',
             },
             {
               tier: 'average',
-              label: 'Average — Accurate, Unspecific Desk Summary',
+              label: 'Average ,  Accurate, Unspecific Desk Summary',
               copy: 'Research from HR associations notes that structured onboarding improves new-hire retention and productivity. Good software keeps checklists and training docs organized in one place.',
               analysis:
                 'Safer than fabricating numbers, yet vague ("HR associations", "good software") and lacking genuine buyer texture.',
             },
             {
               tier: 'good',
-              label: 'Good — Grounded VoC + Clear Distinction',
-              copy: 'In HR community threads, new managers rarely complain about lacking PDFs—they complain that IT access, payroll forms, and day-one intros live across four disconnected spreadsheets. When a new hire waits three days for login credentials, enthusiasm cools fast.',
+              label: 'Good ,  Grounded VoC + Clear Distinction',
+              copy: 'In HR community threads, new managers rarely complain about lacking PDFs, they complain that IT access, payroll forms, and day-one intros live across four disconnected spreadsheets. When a new hire waits three days for login credentials, enthusiasm cools fast.',
               analysis:
                 'Captures authentic operational detail without inventing fake stats, separating observed friction from editorial diagnosis.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Verified Attribution + Verbatim VoC + Precision',
-              copy: 'When interviewing operations leads about remote onboarding bottlenecks, the same frustration surfaced repeatedly: "I spend my first Tuesday chasing three departments just to give one designer a Slack login." Fixing onboarding rarely starts with culture slides—it starts with unifying pre-day-one provisioning checklists before paperwork falls through the cracks.',
+              label: 'Excellent ,  Verified Attribution + Verbatim VoC + Precision',
+              copy: 'When interviewing operations leads about remote onboarding bottlenecks, the same frustration surfaced repeatedly: "I spend my first Tuesday chasing three departments just to give one designer a Slack login." Fixing onboarding rarely starts with culture slides, it starts with unifying pre-day-one provisioning checklists before paperwork falls through the cracks.',
               analysis:
                 'Uses concrete attributed evidence (and clearly labels interview insights), avoids unsupported percentage claims, and turns synthesis into an actionable editorial insight.',
             },
@@ -704,7 +704,7 @@ export const module02: Module = {
             'Define 3–5 specific questions your reader needs answered (not "learn everything about X").',
             'Gather primary evidence first (reviews, interviews, transcripts, official docs) before reading competitor blogs.',
             'Tag every note as [FACT + Source], [ASSUMPTION], or [OPINION].',
-            'Run VoC language extraction—keep exact vivid buyer phrases in quotes.',
+            'Run VoC language extraction, keep exact vivid buyer phrases in quotes.',
             'Verify every number, date, quote, and framework origin directly at its primary source.',
             'Close source tabs and write a 1-page Research Brief in your own words before outlining.',
           ],
@@ -788,7 +788,7 @@ export const module02: Module = {
         id: 'assign-c2-m2-l3',
         title: 'VoC & Fact-Checked Research Brief',
         instructions:
-          'Choose a familiar everyday product or service category (e.g., noise-canceling headphones, meal-kit subscriptions, or project management apps). Read at least 8 real public user reviews or official product docs (state clearly which source type you inspected—never invent quotes or stats). Build a structured Research Brief containing: 1. VoC Language Bank (at least 4 real or clearly marked observational insights across Trigger, Pain, Objection, Outcome), 2. Six claims classified strictly as [FACT], [ASSUMPTION], or [OPINION], and 3. A 100-word synthesis paragraph turning those findings into a clear content direction.',
+          'Choose a familiar everyday product or service category (e.g., noise-canceling headphones, meal-kit subscriptions, or project management apps). Read at least 8 real public user reviews or official product docs (state clearly which source type you inspected, never invent quotes or stats). Build a structured Research Brief containing: 1. VoC Language Bank (at least 4 real or clearly marked observational insights across Trigger, Pain, Objection, Outcome), 2. Six claims classified strictly as [FACT], [ASSUMPTION], or [OPINION], and 3. A 100-word synthesis paragraph turning those findings into a clear content direction.',
         deliverables: [
           'Source log stating what primary/public sources were examined',
           'VoC 4-Bucket breakdown with observed wording (explicitly labeled)',

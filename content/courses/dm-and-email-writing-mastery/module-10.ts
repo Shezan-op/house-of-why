@@ -46,22 +46,22 @@ export const module10: Module = {
           'Is the closing ask effortless (no cold calendar grab)?',
         ],
         debriefNote:
-          'When you anchor in real VoC ("whiteboard breaks the second an emergency call lands at 8 AM") and close with a modest, helpful step, busy trade founders recognise their exact morning—and actually reply.',
+          'When you anchor in real VoC ("whiteboard breaks the second an emergency call lands at 8 AM") and close with a modest, helpful step, busy trade founders recognise their exact morning, and actually reply.',
       },
       {
         id: 'sim-c1-m10-s3',
         stageTitle: 'Stage 3: Use AI Strictly as a Tough Critic (Without Letting It Write)',
         situation:
-          'Your rewrite is done. Suppose you want to stress-test your draft before sending 100 emails—using AI only as a diagnostic critic, never as a ghostwriter.',
+          'Your rewrite is done. Suppose you want to stress-test your draft before sending 100 emails, using AI only as a diagnostic critic, never as a ghostwriter.',
         prompt:
-          'Write the exact 3 critical questions you would ask an AI reviewer (or human peer) to expose logical gaps, friction, or unbelievability in *your* draft—plus how you would decide what feedback to reject.',
+          'Write the exact 3 critical questions you would ask an AI reviewer (or human peer) to expose logical gaps, friction, or unbelievability in *your* draft, plus how you would decide what feedback to reject.',
         selfCheckPoints: [
           'Do your review questions ask for weaknesses and buyer scepticism rather than "rewrite this better"?',
           'Did you explain why you must reject AI suggestions that re-introduce corporate polish or fake urgency?',
           'Is your independent editorial judgment clearly in charge?',
         ],
         debriefNote:
-          'Using AI as a hostile buyer simulator ("Read this as a sceptical 50-year-old HVAC owner with 12 trucks: which sentence makes you roll your eyes?") sharpens your own thinking—whereas hitting "Make it punchier" hands your voice back to robotic clichés.',
+          'Using AI as a hostile buyer simulator ("Read this as a sceptical 50-year-old HVAC owner with 12 trucks: which sentence makes you roll your eyes?") sharpens your own thinking, whereas hitting "Make it punchier" hands your voice back to robotic clichés.',
       },
     ],
   },
@@ -87,7 +87,7 @@ export const module10: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Copying viral templates blindly fails the moment your audience, price point, or product differs from the template’s original context. When you know *why* a winner works—and *where* a weak draft breaks—you can repair any message in any industry independently.',
+            'Copying viral templates blindly fails the moment your audience, price point, or product differs from the template’s original context. When you know *why* a winner works, and *where* a weak draft breaks, you can repair any message in any industry independently.',
           ],
         },
         {
@@ -104,11 +104,11 @@ export const module10: Module = {
         {
           heading: '4. How it works',
           paragraphs: [
-            'Practise two complementary habits—**Diagnose & Strip** on weak drafts, and **Reverse-Engineer** on winners:',
+            'Practise two complementary habits, **Diagnose & Strip** on weak drafts, and **Reverse-Engineer** on winners:',
           ],
           bullets: [
-            'Part A — The 6-Point Diagnostic Audit: Check (1) Hook/Relevance (why me, why now?), (2) Clarity/SVO (any buried actors or bloat?), (3) VoC Language (buyer words or vendor jargon?), (4) Value & Proof (concrete outcome + believable mechanism?), (5) Friction/Objection Check (what silent doubt remains unanswered?), (6) CTA Effort (how tiny is the next step?).',
-            'Part B — Reverse-Engineering Winners: Whenever you read an email or DM that genuinely made *you* reply or click, break it down into four questions: What pattern did the first line break? What specific tension did it name? How did it earn trust without bragging? Why did the CTA feel safe?',
+            'Part A ,  The 6-Point Diagnostic Audit: Check (1) Hook/Relevance (why me, why now?), (2) Clarity/SVO (any buried actors or bloat?), (3) VoC Language (buyer words or vendor jargon?), (4) Value & Proof (concrete outcome + believable mechanism?), (5) Friction/Objection Check (what silent doubt remains unanswered?), (6) CTA Effort (how tiny is the next step?).',
+            'Part B ,  Reverse-Engineering Winners: Whenever you read an email or DM that genuinely made *you* reply or click, break it down into four questions: What pattern did the first line break? What specific tension did it name? How did it earn trust without bragging? Why did the CTA feel safe?',
           ],
         },
         {
@@ -131,13 +131,13 @@ export const module10: Module = {
               context: 'Promotional email for a B2B proposal workshop',
               copy: 'Subject: Write better client proposals\n\nHi, if clients keep asking for discounts after reading your proposals, our 4-week Proposal Workshop teaches you how to structure clearer pricing tiers and handle objections. Click here to join for $499.',
               analysis:
-                'Plain English, which cuts Reading Friction—yet Belief and Action Friction remain high because there is zero mechanism, proof, or breakdown of what happens inside the workshop.',
+                'Plain English, which cuts Reading Friction, yet Belief and Action Friction remain high because there is zero mechanism, proof, or breakdown of what happens inside the workshop.',
             },
             {
               tier: 'good',
               label: 'Sharp Diagnosis Applied (VoC + Mechanism + Proof)',
               context: 'Promotional email for a B2B proposal workshop',
-              copy: 'Subject: Why good discovery calls go quiet after you send the PDF\n\nEver wrap up an amazing discovery call, send a 10-page PDF proposal, and suddenly hear crickets for two weeks?\n\nUsually it isn’t your price—it’s burying a single flat price on page 9 with no clear comparison options or champion summary.\n\nIn Tuesday’s live 90-minute Proposal Tear-Down Workshop (£149), we rebuild your actual proposal page-by-page using our 3-tier structure. See the syllabus here.',
+              copy: 'Subject: Why good discovery calls go quiet after you send the PDF\n\nEver wrap up an amazing discovery call, send a 10-page PDF proposal, and suddenly hear crickets for two weeks?\n\nUsually it isn’t your price, it’s burying a single flat price on page 9 with no clear comparison options or champion summary.\n\nIn Tuesday’s live 90-minute Proposal Tear-Down Workshop (£149), we rebuild your actual proposal page-by-page using our 3-tier structure. See the syllabus here.',
               analysis:
                 'Diagnoses the exact painful gap ("amazing call -> 10-page PDF -> crickets"), reveals a sharp mechanism, and lowers action friction ("See the syllabus here").',
             },
@@ -145,7 +145,7 @@ export const module10: Module = {
               tier: 'excellent',
               label: 'Zero-Friction Architecture (Reverse-Engineered Winner)',
               context: 'Promotional email for a B2B proposal workshop',
-              copy: 'Subject: The page-9 mistake killing warm proposals\nPreview: Why "great discovery call -> radio silence" happens.\n\nYou leave a 40-minute call thinking "They’re basically ready to sign."\n\nYou spend Sunday polishing a 12-page PDF. You hit send. And then... two weeks of polite silence.\n\nMost consultants assume the price was too high. Nine times out of ten, the buyer simply forwarded your PDF to a busy partner who couldn’t tell what made option A different from doing nothing—in under 60 seconds.\n\nNext Thursday I’m running a small hands-on workshop (£149, 15 seats max so we edit live) where you bring one real proposal and leave with a 1-page decision summary + 3 clean scope tiers ready to send.\n\nWant to check the full breakdown and see two before/after sample pages? Look here.',
+              copy: 'Subject: The page-9 mistake killing warm proposals\nPreview: Why "great discovery call -> radio silence" happens.\n\nYou leave a 40-minute call thinking "They’re basically ready to sign."\n\nYou spend Sunday polishing a 12-page PDF. You hit send. And then... two weeks of polite silence.\n\nMost consultants assume the price was too high. Nine times out of ten, the buyer simply forwarded your PDF to a busy partner who couldn’t tell what made option A different from doing nothing, in under 60 seconds.\n\nNext Thursday I’m running a small hands-on workshop (£149, 15 seats max so we edit live) where you bring one real proposal and leave with a 1-page decision summary + 3 clean scope tiers ready to send.\n\nWant to check the full breakdown and see two before/after sample pages? Look here.',
               analysis:
                 'Every piece of friction removed: visceral VoC scene (Reading Friction zero), surprising relatable insight (Belief Friction zero), bounded seat limit explained honestly + safe "see two sample pages" click (Action Friction zero).',
             },
@@ -198,7 +198,7 @@ export const module10: Module = {
             '1. Hook & Relevance: Does sentence 1 prove why this reader should care *today*?',
             '2. Clarity & SVO: Can every sentence be understood in one effortless pass?',
             '3. Audience Language (VoC): Would the buyer actually say these exact pain words aloud?',
-            '4. Value & Mechanism: Is the concrete outcome clear—and backed by *how* it works without headaches?',
+            '4. Value & Mechanism: Is the concrete outcome clear, and backed by *how* it works without headaches?',
             '5. Silent Objection Check: Did we disarm the #1 doubt (risk, time, price, trust)?',
             '6. Friction-Free CTA: Is the next step tiny, specific, and crystal clear?',
           ],
@@ -212,7 +212,7 @@ export const module10: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'Strong writers do not rely on luck or rigid templates—they diagnose Reading, Belief, and Action friction systematically, strip away everything unnecessary, and extract enduring principles from real-world winners.',
+            'Strong writers do not rely on luck or rigid templates, they diagnose Reading, Belief, and Action friction systematically, strip away everything unnecessary, and extract enduring principles from real-world winners.',
           ],
         },
       ],
@@ -221,7 +221,7 @@ export const module10: Module = {
           id: 'vb-c1-10-1-process',
           type: 'process-diagram',
           title: 'The 6-Point Message Diagnostic & Rewrite Loop',
-          caption: 'Never rewrite blindly—diagnose which friction wall broke first.',
+          caption: 'Never rewrite blindly, diagnose which friction wall broke first.',
           textSummary:
             'Three-stage diagnostic loop: Audit Reading Friction, Audit Belief Friction, Audit Action Friction -> Targeted Rewrite -> Real-World Signal Feedback.',
           stages: [
@@ -292,7 +292,7 @@ export const module10: Module = {
       title: 'AI-Assisted Research & Feedback Without Losing Independent Thinking',
       estimatedMinutes: 25,
       objectives: [
-        'Use AI safely as a research organiser, devil’s advocate, and logic critic—never as your primary voice or brain.',
+        'Use AI safely as a research organiser, devil’s advocate, and logic critic, never as your primary voice or brain.',
         'Spot subtle signs of generic, lifeless AI copy immediately during editing.',
         'Protect your independent thinking with a strict "Human First, AI Last (Optional)" workflow.',
       ],
@@ -300,21 +300,21 @@ export const module10: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'The whole point of this course is making *you* an independent, sharp communicator who can think through any audience and write natural, persuasive messages from scratch. That does not mean pretending AI tools do not exist—it means putting AI firmly in its proper place as a **junior research assistant and critical sounding board**, never the writer.',
-            'In this lesson, you learn exact rules for using AI to speed up research, test logic, and challenge blind spots—while keeping 100% ownership of thinking, structure, and final words.',
+            'The whole point of this course is making *you* an independent, sharp communicator who can think through any audience and write natural, persuasive messages from scratch. That does not mean pretending AI tools do not exist, it means putting AI firmly in its proper place as a **junior research assistant and critical sounding board**, never the writer.',
+            'In this lesson, you learn exact rules for using AI to speed up research, test logic, and challenge blind spots, while keeping 100% ownership of thinking, structure, and final words.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Whenever a writer prompts AI to "write a cold email for X" and accepts the first polished output, two things happen: first, the email sounds indistinguishable from thousands of other AI blasts flooding the exact same inbox; second, the writer’s own mental muscles slowly atrophy from disuse.',
-            'Knowing how to stay the strategist and writer—while leveraging tools only for raw synthesis and adversarial critique—gives you speed *without* surrendering craft or voice.',
+            'Knowing how to stay the strategist and writer, while leveraging tools only for raw synthesis and adversarial critique, gives you speed *without* surrendering craft or voice.',
           ],
         },
         {
           heading: '3. The psychology behind it',
           paragraphs: [
-            'Cognitive science notes **cognitive offloading** and **fluency illusion**: when a tool hands us smooth, confident paragraphs instantaneously, our brain mistakes *reading fluent text* for *having thought deeply*. Because we skipped the productive struggle of choosing the angle, pruning words, and testing objections, we fail to build genuine intuition—and fail immediately in live back-and-forth conversations where no prompt box can rescue us.',
+            'Cognitive science notes **cognitive offloading** and **fluency illusion**: when a tool hands us smooth, confident paragraphs instantaneously, our brain mistakes *reading fluent text* for *having thought deeply*. Because we skipped the productive struggle of choosing the angle, pruning words, and testing objections, we fail to build genuine intuition, and fail immediately in live back-and-forth conversations where no prompt box can rescue us.',
           ],
         },
         {
@@ -323,7 +323,7 @@ export const module10: Module = {
             'Follow the **Human-First, Critique-Only AI Workflow**:',
           ],
           bullets: [
-            '1. Think & Research First (Human Only): Define the ICP, pain, awareness stage, and VoC phrasing yourself—or at most ask AI to summarise *raw reviews you pasted* into pain clusters (always verifying against the source text).',
+            '1. Think & Research First (Human Only): Define the ICP, pain, awareness stage, and VoC phrasing yourself, or at most ask AI to summarise *raw reviews you pasted* into pain clusters (always verifying against the source text).',
             '2. Outline & Draft From Scratch (Human Only): Write your full first draft without any AI generation so your brain builds real sentence instincts and authentic human cadence.',
             '3. Spot Generic AI Tells (If Evaluating Outside Drafts): Watch for symmetrical triads ("clarity, efficiency, and impact"), breathless verbs ("unlock, elevate, supercharge, empower"), "In today’s fast-paced world", hollow openings ("I hope this finds you well"), and tidy cliché endings ("Let’s elevate together").',
             '4. Use AI Only as a Hostile Buyer Critic: Paste *your own finished draft* and ask: "Act as a sceptical CFO receiving 30 pitches a day. Where did you lose trust, where did you get bored, and what hidden objection went unanswered? Do NOT rewrite my email."',
@@ -364,7 +364,7 @@ export const module10: Module = {
               tier: 'excellent',
               label: 'AI Used Strictly for VoC Clustering + Adversarial Buyer Critique',
               context: 'Drafting a cold email campaign',
-              copy: '1. Human collects 25 real patient & dentist forum complaints.\n2. Uses AI only to group raw quotes by theme ("front-desk phone bottlenecks", "printed PDF forms") while keeping exact quotes.\n3. Human drafts 3 competing angles by hand, chooses PAS, writes 70 words aloud.\n4. Asks AI: "Play a grumpy 55-year-old clinic owner: flag any buzzword, weak assumption, or pushy ask—do not rewrite."\n5. Human edits manually using the 4-pass ear test.',
+              copy: '1. Human collects 25 real patient & dentist forum complaints.\n2. Uses AI only to group raw quotes by theme ("front-desk phone bottlenecks", "printed PDF forms") while keeping exact quotes.\n3. Human drafts 3 competing angles by hand, chooses PAS, writes 70 words aloud.\n4. Asks AI: "Play a grumpy 55-year-old clinic owner: flag any buzzword, weak assumption, or pushy ask, do not rewrite."\n5. Human edits manually using the 4-pass ear test.',
               analysis:
                 'Peak independent craftsmanship: accelerates raw synthesis, stress-tests weak logic, preserves 100% human thinking and natural voice.',
             },
@@ -380,19 +380,19 @@ export const module10: Module = {
               context: 'Cold outreach (Research)',
               situation: 'Preparing outreach for an unfamiliar industry like freight brokerage.',
               application:
-                'Ask AI to explain basic industry vocabulary and daily workflow bottlenecks ("Explain what a freight broker’s dispatchers do between 7 AM and 10 AM in plain English")—then verify with real forums/LinkedIn posts before writing your own message.',
+                'Ask AI to explain basic industry vocabulary and daily workflow bottlenecks ("Explain what a freight broker’s dispatchers do between 7 AM and 10 AM in plain English"), then verify with real forums/LinkedIn posts before writing your own message.',
             },
             {
               context: 'Business communication (Tone Check)',
               situation: 'About to send a tense boundary email to a client.',
               application:
-                'Draft it yourself, then ask: "Does any sentence here sound defensive or passive-aggressive to a stressed reader? Quote only the risky phrases—don’t rewrite."',
+                'Draft it yourself, then ask: "Does any sentence here sound defensive or passive-aggressive to a stressed reader? Quote only the risky phrases, don’t rewrite."',
             },
             {
               context: 'Marketing emails (Comparison)',
               situation: 'Testing whether your angle is obvious.',
               application:
-                'Brainstorm 10 raw angles yourself *before* ever asking a tool for 5 contrasting perspectives—rejecting weak clichés immediately.',
+                'Brainstorm 10 raw angles yourself *before* ever asking a tool for 5 contrasting perspectives, rejecting weak clichés immediately.',
             },
           ],
         },
@@ -402,10 +402,10 @@ export const module10: Module = {
             'Avoid slipping back into dependency:',
           ],
           bullets: [
-            'Asking AI to "make my draft sound more professional"—this almost always injects stiff corporate jargon and ruins natural voice.',
+            'Asking AI to "make my draft sound more professional", this almost always injects stiff corporate jargon and ruins natural voice.',
             'Accepting the first brainstormed subject lines or hooks instead of pushing past generic answers.',
             'Trusting AI-invented statistics, quotes, or prospect claims without verifying every fact yourself.',
-            'Skipping manual drafting on "easy" emails—easy emails are where your daily writing instincts stay sharp.',
+            'Skipping manual drafting on "easy" emails, easy emails are where your daily writing instincts stay sharp.',
           ],
         },
         {
@@ -414,10 +414,10 @@ export const module10: Module = {
             'Follow the **AI-As-Assistant Boundary Rules**:',
           ],
           checklist: [
-            'Rule 1 — Never Generate First Drafts: Always outline and draft your core message yourself first.',
-            'Rule 2 — Research & Verify: Use tools to explain unfamiliar industries or cluster raw VoC quotes you supply—never trust unverified facts.',
-            'Rule 3 — Critique, Never Rewrite: Prompt for "logical flaws, scepticism triggers, and vagueness—do NOT rewrite".',
-            'Rule 4 — Final Ear Test Is Yours: Delete any suggestion that sounds like a brochure, triad list, or polished robot.',
+            'Rule 1 ,  Never Generate First Drafts: Always outline and draft your core message yourself first.',
+            'Rule 2 ,  Research & Verify: Use tools to explain unfamiliar industries or cluster raw VoC quotes you supply, never trust unverified facts.',
+            'Rule 3 ,  Critique, Never Rewrite: Prompt for "logical flaws, scepticism triggers, and vagueness, do NOT rewrite".',
+            'Rule 4 ,  Final Ear Test Is Yours: Delete any suggestion that sounds like a brochure, triad list, or polished robot.',
           ],
         },
         {
@@ -429,7 +429,7 @@ export const module10: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'Your brain—not a prompt—is the strategist and writer. Think, research, outline, and draft independently first; if you use AI at all, use it only to organise raw research or play a sceptical reader who spots blind spots you can fix yourself.',
+            'Your brain, not a prompt, is the strategist and writer. Think, research, outline, and draft independently first; if you use AI at all, use it only to organise raw research or play a sceptical reader who spots blind spots you can fix yourself.',
           ],
         },
       ],
@@ -446,7 +446,7 @@ export const module10: Module = {
             {
               id: 'ai-1',
               condition: 'Understanding an unfamiliar industry or grouping raw VoC quotes you collected',
-              outcome: 'Permitted: Ask for plain-English workflow summaries or theme clustering—then verify facts against real sources.',
+              outcome: 'Permitted: Ask for plain-English workflow summaries or theme clustering, then verify facts against real sources.',
             },
             {
               id: 'ai-2',
@@ -461,7 +461,7 @@ export const module10: Module = {
                 {
                   id: 'ai-3a',
                   condition: 'Asking it to rewrite / "sound professional"',
-                  outcome: 'Stop — that injects generic AI phrasing and erodes your voice.',
+                  outcome: 'Stop ,  that injects generic AI phrasing and erodes your voice.',
                 },
                 {
                   id: 'ai-3b',
@@ -487,7 +487,7 @@ export const module10: Module = {
         {
           id: 'kc-c1-10-2-3',
           question: 'How can you use AI productively *after* writing your own draft without letting it replace your voice?',
-          selfCheckHint: 'Instruct it to role-play a sceptical recipient and list only weak logic, vague claims, or tone risks—explicitly forbidding rewrites.',
+          selfCheckHint: 'Instruct it to role-play a sceptical recipient and list only weak logic, vague claims, or tone risks, explicitly forbidding rewrites.',
         },
       ],
       assignment: {
@@ -525,7 +525,7 @@ export const module10: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'This Final Capstone Project is not a memory test of definitions—it is a full professional simulation. You will take one real or clearly defined business from zero to a complete, multi-channel communication system entirely through your own thinking and writing.',
+            'This Final Capstone Project is not a memory test of definitions, it is a full professional simulation. You will take one real or clearly defined business from zero to a complete, multi-channel communication system entirely through your own thinking and writing.',
             'Everything you rebuilt across Modules 1–10 comes together here: clean SVO sentences, low cognitive load, authentic trust signals, VoC research, awareness matching, DM flow, cold email sequences, lifecycle marketing, objection handling, and diagnostic optimisation.',
           ],
         },
@@ -549,7 +549,7 @@ export const module10: Module = {
           bullets: [
             '1. Business Profile & Offer Clarity: Understand the business, core offer, pricing/front-door entry, and real differentiator.',
             '2. Target Audience & ICP: Define the exact Ideal Customer Profile and buying-committee roles.',
-            '3. Customer Research Plan & Findings: Document realistic primary/secondary VoC insights (zero fabricated quotes presented as real if fictional—label fictional case clearly).',
+            '3. Customer Research Plan & Findings: Document realistic primary/secondary VoC insights (zero fabricated quotes presented as real if fictional, label fictional case clearly).',
             '4. Problems, Awareness & Motivations: Map surface vs deeper pain points, aspirations, and awareness stages.',
             '5. Communication Strategy: Define tone, channel roles (DM vs Cold Email vs Marketing Email), framing approach, and proof strategy.',
             '6. Cold DM Sequence: 3-message progression (Opener -> Diagnostic Follow-Up -> Bridge/Silence Exit).',
@@ -628,7 +628,7 @@ export const module10: Module = {
           bullets: [
             'Writing generic "everyone" ICPs instead of narrowing to a specific, trigger-ready segment.',
             'Changing your tone and value prop awkwardly between DM, Cold Email, and Marketing Email.',
-            'Using AI to write the drafts for you—defeating the entire purpose of rebuilding your own skill.',
+            'Using AI to write the drafts for you, defeating the entire purpose of rebuilding your own skill.',
             'Forgetting to run the 4-Pass Independent Self-Editing Routine and 30% Scalpel Pass across every deliverable.',
           ],
         },
@@ -655,7 +655,7 @@ export const module10: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'You are ready. Writing clearly is thinking clearly—and when you combine genuine curiosity about people, honest psychology, crisp plain English, and disciplined self-editing, you will never depend on an AI prompt to communicate effectively in any room or inbox.',
+            'You are ready. Writing clearly is thinking clearly, and when you combine genuine curiosity about people, honest psychology, crisp plain English, and disciplined self-editing, you will never depend on an AI prompt to communicate effectively in any room or inbox.',
           ],
         },
       ],
@@ -713,7 +713,7 @@ export const module10: Module = {
         {
           id: 'kc-c1-10-3-3',
           question: 'In Step 11, if your cold emails have <1% bounce rate yet 0.2% positive replies and 3% negative replies, what should you test changing first?',
-          selfCheckHint: 'Deliverability is healthy—the issue sits in ICP targeting, opening relevance, or pushy/generic framing.',
+          selfCheckHint: 'Deliverability is healthy, the issue sits in ICP targeting, opening relevance, or pushy/generic framing.',
         },
       ],
       assignment: {
@@ -721,7 +721,7 @@ export const module10: Module = {
         title: 'Final Capstone Project: Complete 11-Part Communication System',
         isCapstone: true,
         instructions:
-          'Choose ONE real business you know well OR clearly label a realistic fictional business (SaaS, agency, freelance service, e-commerce brand, or B2B consultancy). Independently—with zero AI-generated copy—complete all 11 deliverables below in one structured submission:\n\n1. **Business & Offer Overview**: Explain what the business sells, its core promise, and its bounded front-door entry offer.\n2. **Target Audience & ICP**: Define the exact Ideal Customer Profile, timing triggers, and key decision-makers.\n3. **Customer Research & VoC Insights**: Document 5 realistic buyer frustrations in plain Voice-of-Customer phrasing (note clearly if drawn from real public reviews or realistic persona synthesis).\n4. **Problems, Motivations & Awareness**: Separate surface pains, deeper operational/emotional costs, aspirations, and target awareness stage.\n5. **Communication Strategy**: Define tone, framing logic, proof approach, and how DM, Cold Email, and Marketing Email work together.\n6. **Cold DM Sequence**: Write a 3-message progression (Opening DM 15–45w -> Reflect/Diagnostic Turn 2 -> Low-Friction Meeting/Asset Bridge).\n7. **Cold Email Sequence + Deliverability Plan**: Write Cold Email #1 (65–95w + subject) PLUS a concise technical setup note (SPF/DKIM/DMARC, list verification, plain-text rules).\n8. **Follow-Up & Breakup Sequence**: Write Touch 2 (Day 4 fresh angle), Touch 3 (Day 9 reframe), and Touch 4 (Day 15 respectful breakup).\n9. **Marketing Email Campaign**: Write 2 warm campaign emails (1 Story/Educational email + 1 Offer/Conversion email, each with Subject Line, Preview Text, and single clear CTA).\n10. **Objection Handling Playbook**: Write calm replies to (a) a Price objection, (b) a Trust/Past-Burn objection, and (c) an Authority/Timing stall.\n11. **Performance Analysis & Optimisation Plan**: Identify the 2 biggest risks where this campaign could lose attention or trust, define the true metrics you will track (beyond open rates), and design 1 clean A/B test to improve results.',
+          'Choose ONE real business you know well OR clearly label a realistic fictional business (SaaS, agency, freelance service, e-commerce brand, or B2B consultancy). Independently, with zero AI-generated copy, complete all 11 deliverables below in one structured submission:\n\n1. **Business & Offer Overview**: Explain what the business sells, its core promise, and its bounded front-door entry offer.\n2. **Target Audience & ICP**: Define the exact Ideal Customer Profile, timing triggers, and key decision-makers.\n3. **Customer Research & VoC Insights**: Document 5 realistic buyer frustrations in plain Voice-of-Customer phrasing (note clearly if drawn from real public reviews or realistic persona synthesis).\n4. **Problems, Motivations & Awareness**: Separate surface pains, deeper operational/emotional costs, aspirations, and target awareness stage.\n5. **Communication Strategy**: Define tone, framing logic, proof approach, and how DM, Cold Email, and Marketing Email work together.\n6. **Cold DM Sequence**: Write a 3-message progression (Opening DM 15–45w -> Reflect/Diagnostic Turn 2 -> Low-Friction Meeting/Asset Bridge).\n7. **Cold Email Sequence + Deliverability Plan**: Write Cold Email #1 (65–95w + subject) PLUS a concise technical setup note (SPF/DKIM/DMARC, list verification, plain-text rules).\n8. **Follow-Up & Breakup Sequence**: Write Touch 2 (Day 4 fresh angle), Touch 3 (Day 9 reframe), and Touch 4 (Day 15 respectful breakup).\n9. **Marketing Email Campaign**: Write 2 warm campaign emails (1 Story/Educational email + 1 Offer/Conversion email, each with Subject Line, Preview Text, and single clear CTA).\n10. **Objection Handling Playbook**: Write calm replies to (a) a Price objection, (b) a Trust/Past-Burn objection, and (c) an Authority/Timing stall.\n11. **Performance Analysis & Optimisation Plan**: Identify the 2 biggest risks where this campaign could lose attention or trust, define the true metrics you will track (beyond open rates), and design 1 clean A/B test to improve results.',
         scenarioContext:
           'This Final Capstone tests your real-world capability to think clearly, research buyers, write naturally, persuade ethically, and diagnose communication performance independently.',
         deliverables: [

@@ -11,7 +11,7 @@ export const module01: Module = {
     title: 'The Precision Editor: Rescuing Bloated Corporate Copy',
     personaRole: 'Managing Editor at a B2B Productivity Company',
     scenarioBrief:
-      'A junior marketer used a generic AI prompt to draft an announcement for a new client-portal feature. The draft is grammatically flawless—and painfully stiff, passive, and vague. Your job is to diagnose and rebuild it from scratch without AI.',
+      'A junior marketer used a generic AI prompt to draft an announcement for a new client-portal feature. The draft is grammatically flawless, and painfully stiff, passive, and vague. Your job is to diagnose and rebuild it from scratch without AI.',
     constraints: [
       'Do not use AI tools to rewrite or suggest phrasing.',
       'Preserve the core facts: clients can now approve invoices and upload files in one shared link, no account password required.',
@@ -31,7 +31,7 @@ export const module01: Module = {
           'Did you state a concrete reader-centered intent ("Tell busy clients/users what changed and why it saves them hassle")?',
         ],
         debriefNote:
-          'Notice how every comma and verb conjugation in the draft is grammatically legal—yet the reader has to wade through 26 filler words before learning what actually changed. Throat-clearing, nominalizations (turning strong verbs like "approve" and "create" into heavy nouns like "approvals" and "creation"), and passive constructions hide the human actor and drain energy.',
+          'Notice how every comma and verb conjugation in the draft is grammatically legal, yet the reader has to wade through 26 filler words before learning what actually changed. Throat-clearing, nominalizations (turning strong verbs like "approve" and "create" into heavy nouns like "approvals" and "creation"), and passive constructions hide the human actor and drain energy.',
       },
       {
         id: 'sim-c2-m1-s2',
@@ -80,14 +80,14 @@ export const module01: Module = {
           heading: '3. How does it work?',
           paragraphs: [
             'Every effective piece of writing rests on three pre-draft decisions made before you choose words: Who is reading, What changed or matters to them right now, and What should they understand, feel, or do after reading.',
-            'Grammatically correct writing obeys school rules (subject-verb agreement, punctuation, clean spelling). Effective writing obeys the reader’s attention, curiosity, and real-world context—sometimes breaking informal textbook habits (like starting with "And" or using a crisp 3-word sentence) specifically to land a point cleanly.',
+            'Grammatically correct writing obeys school rules (subject-verb agreement, punctuation, clean spelling). Effective writing obeys the reader’s attention, curiosity, and real-world context, sometimes breaking informal textbook habits (like starting with "And" or using a crisp 3-word sentence) specifically to land a point cleanly.',
           ],
         },
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
             'Readers do not read every word like proofreaders; they scan for relevance and mental effort cost. When a sentence forces a reader to hold three abstract clauses in working memory before discovering who did what, cognitive load spikes and attention drops.',
-            'Thinking before writing shifts that mental labor onto you—the writer—so the reader experiences effortless clarity. Clarity signals competence and respect; fog signals that the writer either did not finish thinking or does not value the reader’s time.',
+            'Thinking before writing shifts that mental labor onto you, the writer, so the reader experiences effortless clarity. Clarity signals competence and respect; fog signals that the writer either did not finish thinking or does not value the reader’s time.',
           ],
           callout: {
             label: 'Core Principle',
@@ -109,12 +109,12 @@ export const module01: Module = {
         {
           heading: '6. Examples',
           paragraphs: [
-            'Compare four ways of announcing a shipping delay to online customers. All four are grammatically correct—yet they perform completely differently:',
+            'Compare four ways of announcing a shipping delay to online customers. All four are grammatically correct, yet they perform completely differently:',
           ],
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Grammatically Correct, Practically Useless',
+              label: 'Bad ,  Grammatically Correct, Practically Useless',
               context: 'Customer delay notice email',
               copy: 'Due to unforeseen logistical circumstances within our regional fulfillment network, please be advised that your recent order has been subjected to a temporary scheduling adjustment.',
               analysis:
@@ -122,7 +122,7 @@ export const module01: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Clearer, Still Robotic',
+              label: 'Average ,  Clearer, Still Robotic',
               context: 'Customer delay notice email',
               copy: 'We are writing to inform you that your order #4821 is delayed by two days due to carrier weather issues. We apologize for the inconvenience and appreciate your patience.',
               analysis:
@@ -130,7 +130,7 @@ export const module01: Module = {
             },
             {
               tier: 'good',
-              label: 'Good — Human, Direct, Intent-Driven',
+              label: 'Good ,  Human, Direct, Intent-Driven',
               context: 'Customer delay notice email',
               copy: 'Quick heads-up on order #4821: heavy storms slowed our Midwest carrier hub, so your package will now arrive Thursday instead of Tuesday. Your tracking link is live below, and if Thursday is too late, reply here for an instant refund.',
               analysis:
@@ -138,9 +138,9 @@ export const module01: Module = {
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Empathetic, Calm, Trust-Building',
+              label: 'Excellent ,  Empathetic, Calm, Trust-Building',
               context: 'Customer delay notice email',
-              copy: 'Order #4821 is running two days behind—now arriving Thursday, May 14. Storm delays hit our carrier hub overnight, and we didn’t want you guessing why tracking paused. Need it before Thursday? Reply "Cancel" and we’ll refund you today, no forms required.',
+              copy: 'Order #4821 is running two days behind, now arriving Thursday, May 14. Storm delays hit our carrier hub overnight, and we didn’t want you guessing why tracking paused. Need it before Thursday? Reply "Cancel" and we’ll refund you today, no forms required.',
               analysis:
                 'Leads with the exact answer in 12 words, names the unspoken frustration ("didn’t want you guessing"), avoids stiff phrasing, and turns potential anger into visible care.',
             },
@@ -180,7 +180,7 @@ export const module01: Module = {
           bullets: [
             'Throat-clearing openers: Starting with "In today’s modern world" or "I wanted to reach out to share" before thinking what you actually mean.',
             'Thesaurus inflation: Choosing "utilize," "facilitate," or "subsequently" to sound smart, which only slows comprehension.',
-            'Drafting to discover your point—and leaving the messy warm-up paragraphs inside the final version.',
+            'Drafting to discover your point, and leaving the messy warm-up paragraphs inside the final version.',
           ],
         },
         {
@@ -191,7 +191,7 @@ export const module01: Module = {
           checklist: [
             'Write one messy spoken sentence stating what this piece must achieve.',
             'Name the exact reader and their current mood or skepticism.',
-            'List the 2–3 facts or points that carry the weight—cut everything ornamental.',
+            'List the 2–3 facts or points that carry the weight, cut everything ornamental.',
             'Draft straight through without stopping to polish adjectives.',
             'Cut your first paragraph if your real point actually started in paragraph two.',
           ],
@@ -205,7 +205,7 @@ export const module01: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Grammar keeps sentences legal; clear intent and reader empathy make them work. Think through who is reading and what single shift you want before touching the keyboard—and never confuse smooth phrasing with effective communication.',
+            'Grammar keeps sentences legal; clear intent and reader empathy make them work. Think through who is reading and what single shift you want before touching the keyboard, and never confuse smooth phrasing with effective communication.',
           ],
         },
       ],
@@ -300,7 +300,7 @@ export const module01: Module = {
           question:
             'What is "throat-clearing" in an introduction, and how do you spot it during editing?',
           selfCheckHint:
-            'Test deleting your first one or two sentences—if the paragraph suddenly starts stronger, those sentences were warm-up fluff.',
+            'Test deleting your first one or two sentences, if the paragraph suddenly starts stronger, those sentences were warm-up fluff.',
         },
       ],
       assignment: {
@@ -398,29 +398,29 @@ export const module01: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Tangled Passive & Nominalizations',
+              label: 'Bad ,  Tangled Passive & Nominalizations',
               copy: 'In order for an improvement in weekly team productivity to be achieved by managers, the reduction of unnecessary status meetings must be prioritized, and the implementation of asynchronous written updates should be considered as an alternative.',
               analysis:
                 'Every strong verb is trapped inside a noun ("improvement", "reduction", "implementation") and buried under passive phrasing ("to be achieved", "must be prioritized"). The reader finishes exhausted.',
             },
             {
               tier: 'average',
-              label: 'Average — Active, But Monotonous Rhythm',
+              label: 'Average ,  Active, But Monotonous Rhythm',
               copy: 'Managers can improve weekly team productivity by reducing unnecessary status meetings. They should consider implementing asynchronous written updates instead. Written updates save time and help teams focus on deeper project work.',
               analysis:
                 'Clearer and active, yet all three sentences have nearly identical length and flat pacing. It reads like a textbook summary.',
             },
             {
               tier: 'good',
-              label: 'Good — Crisp SVO & Better Flow',
+              label: 'Good ,  Crisp SVO & Better Flow',
               copy: 'Want a more productive week? Cut half your live status meetings and replace them with short written updates. When people write down blockers instead of reading them aloud on Zoom, everyone reclaims hours for real work.',
               analysis:
                 'Opens with a direct question, uses concrete verbs ("Cut", "replace", "write down", "reclaims"), and links cause to effect cleanly.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Varied Cadence, Strong Transition, Zero Fat',
-              copy: 'Live status meetings rarely fix slow projects—they just broadcast the slowness in real time. Swap a 45-minute Monday call for a five-line written check-in. People think sharper on paper, blockers surface faster, and your team gets Monday morning back.',
+              label: 'Excellent ,  Varied Cadence, Strong Transition, Zero Fat',
+              copy: 'Live status meetings rarely fix slow projects, they just broadcast the slowness in real time. Swap a 45-minute Monday call for a five-line written check-in. People think sharper on paper, blockers surface faster, and your team gets Monday morning back.',
               analysis:
                 'Em-dash contrast hooks attention, the second sentence gives a tight directive, and the final three-part cadence lands with a crisp short ending.',
             },
@@ -459,7 +459,7 @@ export const module01: Module = {
           ],
           bullets: [
             'Overusing "There is / There are / It is" openers ("There are many writers who struggle" -> "Many writers struggle").',
-            'Banning passive voice blindly—when writing security notices or UX messages ("Your file was saved"), passive keeps focus where the user expects it.',
+            'Banning passive voice blindly, when writing security notices or UX messages ("Your file was saved"), passive keeps focus where the user expects it.',
             'Stringing four short 5-word sentences together nonstop until prose sounds breathless and gimmicky.',
           ],
         },
@@ -469,10 +469,10 @@ export const module01: Module = {
             'Run this five-step Sentence & Flow Polish after finishing a rough draft:',
           ],
           checklist: [
-            'Read the draft aloud—mark every spot where you run out of breath or stumble.',
+            'Read the draft aloud, mark every spot where you run out of breath or stumble.',
             'Highlight passive verbs ("was/were/been + participle") and flip to active unless the receiver is the real focus.',
             'Hunt "-tion/-ment" nominalizations and restore strong verbs.',
-            'Check consecutive sentence lengths—break up three long sentences in a row with one short anchor line.',
+            'Check consecutive sentence lengths, break up three long sentences in a row with one short anchor line.',
             'Read only the last sentence of each paragraph + first sentence of the next to verify smooth transitions.',
           ],
         },
@@ -485,7 +485,7 @@ export const module01: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Strong prose moves on clean Subject-Verb-Object bones, active verbs, deliberate rhythm contrast, and organic paragraph bridges. Read your work aloud—your ear catches stiffness faster than your eyes.',
+            'Strong prose moves on clean Subject-Verb-Object bones, active verbs, deliberate rhythm contrast, and organic paragraph bridges. Read your work aloud, your ear catches stiffness faster than your eyes.',
           ],
         },
       ],
@@ -525,7 +525,7 @@ export const module01: Module = {
           type: 'interactive-demo',
           title: 'Active vs. Passive Voice Decision Lab',
           caption:
-            'Explore when active voice is stronger—and the rare moments passive voice is actually better.',
+            'Explore when active voice is stronger, and the rare moments passive voice is actually better.',
           textSummary:
             'Interactive comparison showing Active Default for clarity and accountability, Strategic Passive when the receiver matters most, and Weak Passive to avoid.',
           prompt: 'Select a sentence scenario to see how voice shifts focus and trust:',
@@ -555,7 +555,7 @@ export const module01: Module = {
                 { label: 'Focus', detail: 'Foregrounds the thing the reader cares about most' },
                 { label: 'Best For', detail: 'UX alerts, scientific methods, unknown actors' },
               ],
-              takeaway: 'Passive voice is a scalpel, not a crime—use it deliberately when the receiver is the star.',
+              takeaway: 'Passive voice is a scalpel, not a crime, use it deliberately when the receiver is the star.',
             },
             {
               id: 'evasive-passive',
@@ -565,7 +565,7 @@ export const module01: Module = {
               outputBody:
                 'Sounds evasive and bureaucratic; readers feel talked around rather than respected.',
               breakdown: [
-                { label: 'Fix', detail: '"Our update broke checkout for 18 minutes—here is what we fixed."' },
+                { label: 'Fix', detail: '"Our update broke checkout for 18 minutes, here is what we fixed."' },
                 { label: 'Effect', detail: 'Direct ownership restores trust far faster than hedging.' },
               ],
               takeaway: 'If you broke something, own the verb.',
@@ -650,7 +650,7 @@ export const module01: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'When you write for executives, beginners, or customers without calibrating tone, you lose trust immediately—too casual in a legal/compliance update feels reckless; too academic in a product email feels cold.',
+            'When you write for executives, beginners, or customers without calibrating tone, you lose trust immediately, too casual in a legal/compliance update feels reckless; too academic in a product email feels cold.',
             'Even more importantly, generic AI writing suffers from "average corporate voice": polite, padded, cautious, and utterly forgettable. Learning to simplify ruthlessly and speak with natural confidence is how your real voice returns.',
           ],
         },
@@ -665,7 +665,7 @@ export const module01: Module = {
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Complex jargon triggers status anxiety and mental fatigue: readers assume either the product is unnecessarily hard or the writer is hiding shallow understanding behind big words. Plain language increases processing fluency—and research in cognitive psychology consistently links higher processing fluency with stronger perceptions of clarity and credibility.',
+            'Complex jargon triggers status anxiety and mental fatigue: readers assume either the product is unnecessarily hard or the writer is hiding shallow understanding behind big words. Plain language increases processing fluency, and research in cognitive psychology consistently links higher processing fluency with stronger perceptions of clarity and credibility.',
             'Writing with confidence does not mean shouting absolutes ("100% guaranteed!"). Quiet confidence comes from specificity, direct verbs, and dropping nervous qualifiers ("kind of", "sort of", "we feel that perhaps").',
           ],
         },
@@ -675,10 +675,10 @@ export const module01: Module = {
             'Use these four practical levers to simplify and sharpen voice:',
           ],
           bullets: [
-            'The Feynman Translation Check: Explain the idea as if to an intelligent friend outside your industry—spot every word that makes them squint.',
-            'Register Slider: Adjust three dials—Contractions (yes/no), Sentence Length (tight/measured), and Technical Vocabulary (translated/preserved).',
+            'The Feynman Translation Check: Explain the idea as if to an intelligent friend outside your industry, spot every word that makes them squint.',
+            'Register Slider: Adjust three dials, Contractions (yes/no), Sentence Length (tight/measured), and Technical Vocabulary (translated/preserved).',
             'The Qualifier Audit: Cut hedging fillers ("actually", "very", "basically", "in order to", "just") unless removing them changes factual accuracy.',
-            'Voice Fingerprint Test: Read your piece alongside a competitor’s—if your sentences sound interchangeable, inject concrete observations or sharper phrasing.',
+            'Voice Fingerprint Test: Read your piece alongside a competitor’s, if your sentences sound interchangeable, inject concrete observations or sharper phrasing.',
           ],
         },
         {
@@ -689,29 +689,29 @@ export const module01: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Unfiltered Jargon & Padding',
+              label: 'Bad ,  Unfiltered Jargon & Padding',
               copy: 'Webhooks represent an automated event-driven HTTP callback mechanism that facilitates real-time asynchronous data transmission between disparate software architectures whenever a predefined trigger condition is satisfied.',
               analysis:
                 'Technically accurate for an engineer, completely opaque to a shop owner. Zero human anchor or everyday picture.',
             },
             {
               tier: 'average',
-              label: 'Average — Simplified, Still Abstract',
+              label: 'Average ,  Simplified, Still Abstract',
               copy: 'A webhook is a way for two apps to talk to each other automatically. Instead of checking for updates manually, one app sends information to another app right when something happens.',
               analysis:
                 'Easy to read, though slightly vague ("something happens") and lacking a vivid picture.',
             },
             {
               tier: 'good',
-              label: 'Good — Concrete Everyday Analogy',
-              copy: 'Think of a webhook like a doorbell instead of checking the porch every ten minutes. When a customer pays an invoice in Stripe, a webhook immediately pings your accounting sheet with the receipt—no manual refreshing needed.',
+              label: 'Good ,  Concrete Everyday Analogy',
+              copy: 'Think of a webhook like a doorbell instead of checking the porch every ten minutes. When a customer pays an invoice in Stripe, a webhook immediately pings your accounting sheet with the receipt, no manual refreshing needed.',
               analysis:
                 'Accurate, immediate, and grounded in two real tools the reader already recognizes.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Confident, Memorable, Zero Clutter',
-              copy: 'Without webhooks, your apps keep knocking on each other’s doors asking, "Any news yet?" A webhook flips that: the moment a customer buys, your store texts your warehouse directly—instantly, automatically, and without polling.',
+              label: 'Excellent ,  Confident, Memorable, Zero Clutter',
+              copy: 'Without webhooks, your apps keep knocking on each other’s doors asking, "Any news yet?" A webhook flips that: the moment a customer buys, your store texts your warehouse directly, instantly, automatically, and without polling.',
               analysis:
                 'Captures the technical contrast ("polling vs. push") accurately in 36 memorable words, with crisp spoken rhythm and genuine personal style.',
             },
@@ -763,7 +763,7 @@ export const module01: Module = {
             'Check tone against your audience: too stiff, too casual, or calm and direct?',
             'Spot any abstract concept without an immediate concrete example or analogy.',
             'Delete doublets, filler adverbs ("very", "really", "actually"), and nervous hedges ("sort of", "maybe").',
-            'Check whether two neighboring sentences say the same thing in slightly different words—merge or cut one.',
+            'Check whether two neighboring sentences say the same thing in slightly different words, merge or cut one.',
             'Ask: "Would I actually say this sentence out loud to a smart colleague over coffee?"',
           ],
         },
@@ -776,7 +776,7 @@ export const module01: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Great style isn’t ornament—it is precision plus natural human rhythm. Simplify complex ideas through concrete reality, strip away timid filler words, and calibrate tone to respect who is reading.',
+            'Great style isn’t ornament, it is precision plus natural human rhythm. Simplify complex ideas through concrete reality, strip away timid filler words, and calibrate tone to respect who is reading.',
           ],
         },
       ],

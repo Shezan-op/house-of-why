@@ -46,7 +46,7 @@ export const module04: Module = {
           'Does the CTA match the visitor’s readiness level?',
         ],
         debriefNote:
-          'Strong conversion copy lowers perceived risk right next to the button. Replacing "Sign Up Now" with "Import Your First 5 Clients Free — Cancel Anytime" plus a clear 10-minute migration promise removes the exact friction holding buyers back.',
+          'Strong conversion copy lowers perceived risk right next to the button. Replacing "Sign Up Now" with "Import Your First 5 Clients Free ,  Cancel Anytime" plus a clear 10-minute migration promise removes the exact friction holding buyers back.',
       },
     ],
   },
@@ -72,7 +72,7 @@ export const module04: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'When writers confuse content with copy, landing pages read like sleepy encyclopedia articles with zero urgency—and conversely, when writers force hard direct-response copy into educational blogs, readers feel ambushed and tune out.',
+            'When writers confuse content with copy, landing pages read like sleepy encyclopedia articles with zero urgency, and conversely, when writers force hard direct-response copy into educational blogs, readers feel ambushed and tune out.',
             'Knowing the exact persuasion job of each asset keeps your tone calibrated, your offers clear, and your positioning sharp.',
           ],
         },
@@ -84,14 +84,14 @@ export const module04: Module = {
           bullets: [
             'Direct-Response Copywriting: Written to trigger a measurable immediate action (click, opt-in, purchase, booking) using tight hooks, desire, proof, and direct CTAs.',
             'Conversion Copywriting: Voice-of-Customer–driven website, landing page, pricing, and onboarding copy engineered to remove buying friction and clarify value.',
-            'Brand Copywriting: Distinct verbal identity—taglines, manifestos, packaging, tone—shaping emotional memory and cultural preference over time.',
+            'Brand Copywriting: Distinct verbal identity, taglines, manifestos, packaging, tone, shaping emotional memory and cultural preference over time.',
             'Advertising Copywriting: Paid-channel creative copy (search, social, display, video) built to stop distracted scrolls and align creative with offer.',
           ],
         },
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Human purchasing is rarely purely emotional or purely cold math. Buyers often feel an emotional pull first—relief from frustration, pride, security, belonging, autonomy—and then immediately require rational proof to justify the spend to themselves, a spouse, or a finance team.',
+            'Human purchasing is rarely purely emotional or purely cold math. Buyers often feel an emotional pull first, relief from frustration, pride, security, belonging, autonomy, and then immediately require rational proof to justify the spend to themselves, a spouse, or a finance team.',
             'Great copy feeds both engines: emotional resonance moves people to care; rational clarity lets them say yes without regret.',
           ],
           callout: {
@@ -119,29 +119,29 @@ export const module04: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Generic Slogan + Feature Buzzwords',
+              label: 'Bad ,  Generic Slogan + Feature Buzzwords',
               copy: 'Next-Generation Outerwear Solutions. Featuring 3-layer hydrostatic membrane technology and reinforced seams. Shop Collection.',
               analysis:
                 'Sounds like a factory spec sheet wrapped in hollow corporate phrasing. Zero human feeling or differentiation.',
             },
             {
               tier: 'average',
-              label: 'Average — Basic Benefit, Still Interchangeable',
+              label: 'Average ,  Basic Benefit, Still Interchangeable',
               copy: 'Stay Dry on Every Trail. Our lightweight waterproof jacket keeps rain out while staying comfortable all day.',
               analysis:
                 'Clear and pleasant, yet literally every outdoor jacket brand on earth makes the exact same claim.',
             },
             {
               tier: 'good',
-              label: 'Good — Specific Situation + Emotional/Rational Balance',
+              label: 'Good ,  Specific Situation + Emotional/Rational Balance',
               copy: 'Dry in Downpours, Cool on Steep Climbs. Breathable trail shell that packs into its own chest pocket and blocks sideways ridge wind without trapping sweat.',
               analysis:
                 'Solves the real hiker dilemma ("waterproof jackets usually turn into saunas") with a tangible packing detail.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Sharp USP + Vivid Benefit + Clear Offer',
-              copy: 'Storm Protection That Never Turns Into a Sauna. Built from high-airflow 3-layer shell fabric at just 7.4 ounces—so you stay bone-dry in sudden alpine squalls and pack it into a palm-sized pouch when the sun returns. Lifetime seam guarantee.',
+              label: 'Excellent ,  Sharp USP + Vivid Benefit + Clear Offer',
+              copy: 'Storm Protection That Never Turns Into a Sauna. Built from high-airflow 3-layer shell fabric at just 7.4 ounces, so you stay bone-dry in sudden alpine squalls and pack it into a palm-sized pouch when the sun returns. Lifetime seam guarantee.',
               analysis:
                 'Pairs emotional relief ("never turns into a sauna") with rational proof (7.4 oz, 3-layer shell, lifetime seam guarantee) and crystal-clear differentiation.',
             },
@@ -181,7 +181,7 @@ export const module04: Module = {
           bullets: [
             'Writing clever puns as headlines ("We’re Sew Good!") for a tailoring brand when clarity wins faster.',
             'Listing 12 minor features with zero hierarchy, drowning the 1–2 reasons buyers actually choose you.',
-            'Claiming "unmatched quality" or "best-in-class" as a USP—unproven superlatives trigger instant skepticism.',
+            'Claiming "unmatched quality" or "best-in-class" as a USP, unproven superlatives trigger instant skepticism.',
           ],
         },
         {
@@ -216,7 +216,7 @@ export const module04: Module = {
           type: 'comparison-diagram',
           title: 'Content Writing vs. Copywriting',
           caption:
-            'Distinct roles inside a healthy marketing ecosystem—knowing which job you are doing prevents tonal whiplash.',
+            'Distinct roles inside a healthy marketing ecosystem, knowing which job you are doing prevents tonal whiplash.',
           textSummary:
             'Compares Content Writing and Copywriting across Primary Goal, Time Horizon, Reader State, Structure, and Success Signal.',
           leftLabel: 'Content Writing',
@@ -318,8 +318,8 @@ export const module04: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Most bad copywriting isn’t a word-choice problem—it is a **timing and market-maturity** problem. Writing a discount headline for someone who doesn’t yet realize they have a problem fails just as badly as writing a beginner 101 essay for a jaded buyer who has already tried four competitors.',
-            'Here we master Eugene Schwartz’s two foundational diagnostic tools from *Breakthrough Advertising* (1966)—Stages of Awareness and Market Sophistication—alongside offer positioning and ethical persuasion.',
+            'Most bad copywriting isn’t a word-choice problem, it is a **timing and market-maturity** problem. Writing a discount headline for someone who doesn’t yet realize they have a problem fails just as badly as writing a beginner 101 essay for a jaded buyer who has already tried four competitors.',
+            'Here we master Eugene Schwartz’s two foundational diagnostic tools from *Breakthrough Advertising* (1966), Stages of Awareness and Market Sophistication, alongside offer positioning and ethical persuasion.',
           ],
         },
         {
@@ -344,8 +344,8 @@ export const module04: Module = {
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Second, diagnose **Market Sophistication** (how many competing claims buyers have already heard): in a brand-new Stage 1 market, simple direct claims work ("Automatic expense tracking"). By Stage 3–4, buyers are numb to big claims—so you must explain *how* your mechanism works differently. By Stage 5, exhausted skepticism requires leading with story, worldview, and genuine identification.',
-            'Crucially, **desire creation** is widely misunderstood: ethical copywriters do not *invent* fake desires from thin air. As Schwartz noted, copy channels existing human desires—safety, belonging, mastery, ease, status—toward a real, truthful product fit. Manipulation hides downsides, invents fake scarcity, or exploits irrational panic.',
+            'Second, diagnose **Market Sophistication** (how many competing claims buyers have already heard): in a brand-new Stage 1 market, simple direct claims work ("Automatic expense tracking"). By Stage 3–4, buyers are numb to big claims, so you must explain *how* your mechanism works differently. By Stage 5, exhausted skepticism requires leading with story, worldview, and genuine identification.',
+            'Crucially, **desire creation** is widely misunderstood: ethical copywriters do not *invent* fake desires from thin air. As Schwartz noted, copy channels existing human desires, safety, belonging, mastery, ease, status, toward a real, truthful product fit. Manipulation hides downsides, invents fake scarcity, or exploits irrational panic.',
           ],
         },
         {
@@ -367,29 +367,29 @@ export const module04: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Mismatched Awareness + Stage 1 Claim + Manipulative Urgency',
+              label: 'Bad ,  Mismatched Awareness + Stage 1 Claim + Manipulative Urgency',
               copy: 'BUY NOW: 40% OFF THE WORLD’S #1 ERGONOMIC WRIST PAD! ONLY 2 LEFT BEFORE PRICE TRIPLES AT MIDNIGHT!',
               analysis:
                 'Treats Problem-Aware browsers as Most-Aware deal hunters, makes an empty Stage 1 superlative claim, and relies on fake scarcity.',
             },
             {
               tier: 'average',
-              label: 'Average — Right Problem, Generic Sophistication',
+              label: 'Average ,  Right Problem, Generic Sophistication',
               copy: 'Stop Wrist Pain While Typing. Our comfortable memory-foam wrist pad supports your hands during long workdays.',
               analysis:
                 'Speaks to Problem-Aware buyers, yet sounds identical to 500 generic foam pads online.',
             },
             {
               tier: 'good',
-              label: 'Good — Mechanism Differentiation for Stage 3–4 Market',
+              label: 'Good ,  Mechanism Differentiation for Stage 3–4 Market',
               copy: 'Soft Foam Wrist Pads Actually Trap Your Wrist Higher Than Your Keys. Our split-angle hardwood rest keeps your palms neutral at keyboard height so tendons glide cleanly without sinking.',
               analysis:
                 'Respects market sophistication by explaining *why* standard foam pads fail and introducing a clear physical mechanism.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Awareness Match + Mechanism + Honest Offer Positioning',
-              copy: 'If your wrists ache by 4 PM even with a squishy gel pad, the problem might be height—not padding. Plush pads press upward into the carpal tunnel while tilting your knuckles back. GlideRest sits flush at 11mm with low-friction maple bevels that encourage floating posture instead of sinking. Try it on your desk for 30 days—full refund and free return label if your wrists don’t feel lighter.',
+              label: 'Excellent ,  Awareness Match + Mechanism + Honest Offer Positioning',
+              copy: 'If your wrists ache by 4 PM even with a squishy gel pad, the problem might be height, not padding. Plush pads press upward into the carpal tunnel while tilting your knuckles back. GlideRest sits flush at 11mm with low-friction maple bevels that encourage floating posture instead of sinking. Try it on your desk for 30 days, full refund and free return label if your wrists don’t feel lighter.',
               analysis:
                 'Hits Problem/Solution-Aware readers immediately, differentiates cleanly in a crowded market with a believable mechanism, avoids medical cure promises, and backs the offer ethically.',
             },
@@ -517,7 +517,7 @@ export const module04: Module = {
           id: 'kc-c2-m4-l2-2',
           question: 'In a Stage 3–4 sophisticated market where buyers have heard every big claim, what should your copy emphasize instead?',
           selfCheckHint:
-            'Explain the *Unique Mechanism*—how your solution works differently—paired with concrete proof.',
+            'Explain the *Unique Mechanism*, how your solution works differently, paired with concrete proof.',
         },
         {
           id: 'kc-c2-m4-l2-3',
@@ -530,7 +530,7 @@ export const module04: Module = {
         id: 'assign-c2-m4-l2',
         title: '5-Stage Awareness Headline & Lead Suite',
         instructions:
-          'Choose ONE everyday product or service (e.g., noise-canceling headphones, meal-prep delivery, or an accounting app for freelancers). Write 5 distinct opening hooks + 2-sentence leads—one for each of Schwartz’s 5 Stages of Awareness (Unaware, Problem Aware, Solution Aware, Product Aware, Most Aware). Label each stage and explain in 1 sentence why that lead fits that stage’s psychology.',
+          'Choose ONE everyday product or service (e.g., noise-canceling headphones, meal-prep delivery, or an accounting app for freelancers). Write 5 distinct opening hooks + 2-sentence leads, one for each of Schwartz’s 5 Stages of Awareness (Unaware, Problem Aware, Solution Aware, Product Aware, Most Aware). Label each stage and explain in 1 sentence why that lead fits that stage’s psychology.',
         deliverables: [
           '5 clearly labeled Hook + 2-Sentence Lead pairs (Stages 1 through 5)',
           '1-sentence strategic rationale for each stage plus a Market Sophistication diagnosis',
@@ -581,7 +581,7 @@ export const module04: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Weak copywriters react to slow conversions by adding louder promises and exclamation points—which only increases skepticism. Strong copywriters inspect *where hesitation lives* and answer it directly with evidence, fair guarantees, and crystal-clear next steps.',
+            'Weak copywriters react to slow conversions by adding louder promises and exclamation points, which only increases skepticism. Strong copywriters inspect *where hesitation lives* and answer it directly with evidence, fair guarantees, and crystal-clear next steps.',
           ],
         },
         {
@@ -593,15 +593,15 @@ export const module04: Module = {
           bullets: [
             'Layered Proof: Demonstrations (show the product working), Specific Testimonials (named role/context + exact friction solved), Mechanism Logic (why it works), and Credentials/Standards.',
             'Risk Reversal: Free trials without surprise auto-charges, conditional performance guarantees, milestone billing, or no-questions-asked refund windows.',
-            'Ethical Urgency & Scarcity: Real cohort seat limits, real seasonal shipping cutoffs, or real cost-of-delay explanations—never evergreen fake countdown timers.',
-            'Value-First CTAs: Replace vague commands ("Submit", "Learn More") with clear expectation-setting ("Start 14-Day Free Trial — No Card Required", "Download the 5-Page Pricing Guide").',
+            'Ethical Urgency & Scarcity: Real cohort seat limits, real seasonal shipping cutoffs, or real cost-of-delay explanations, never evergreen fake countdown timers.',
+            'Value-First CTAs: Replace vague commands ("Submit", "Learn More") with clear expectation-setting ("Start 14-Day Free Trial ,  No Card Required", "Download the 5-Page Pricing Guide").',
           ],
         },
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
             'Because humans feel potential losses more sharply than equivalent gains (loss aversion), reducing perceived downside often moves more buyers than promising another 10% upside. Telling a visitor "You can export all your data in one click if you cancel" quietly removes a massive unspoken fear.',
-            'When running **copy testing and optimization**, test meaningful hypotheses—such as shifting from a feature headline to a pain headline or clarifying guarantee terms next to the CTA—rather than obsessing over button color tweaks or inventing fake test results.',
+            'When running **copy testing and optimization**, test meaningful hypotheses, such as shifting from a feature headline to a pain headline or clarifying guarantee terms next to the CTA, rather than obsessing over button color tweaks or inventing fake test results.',
           ],
         },
         {
@@ -612,7 +612,7 @@ export const module04: Module = {
           bullets: [
             '1. Name the Hesitation Honestly: "Worried migration will derail your week?"',
             '2. Show Proof/Mechanism: "Our CSV mapper imports contacts in under 10 minutes with a preview check before saving."',
-            '3. Reverse the Risk: "Test it with sample data first—or cancel in two clicks."',
+            '3. Reverse the Risk: "Test it with sample data first, or cancel in two clicks."',
             '4. Pair With a Friction-Reducing CTA + Microcopy ("Takes 60 seconds • Cancel anytime").',
           ],
         },
@@ -624,29 +624,29 @@ export const module04: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Fake Scarcity + Vague Praise + Friction-Heavy CTA',
+              label: 'Bad ,  Fake Scarcity + Vague Praise + Friction-Heavy CTA',
               copy: 'Thousands of people love this course! HURRY, ONLY 3 SPOTS LEFT BEFORE THE TIMER HITS ZERO! Click Submit to Pay $199 Now!!',
               analysis:
-                'Digital courses don’t have "3 spots left"—buyers smell the lie immediately. "Click Submit" feels cold, and there is zero risk reversal.',
+                'Digital courses don’t have "3 spots left", buyers smell the lie immediately. "Click Submit" feels cold, and there is zero risk reversal.',
             },
             {
               tier: 'average',
-              label: 'Average — Standard Guarantee, Generic CTA',
+              label: 'Average ,  Standard Guarantee, Generic CTA',
               copy: 'Enroll in Bookkeeping Basics for $199. Comes with a 30-day money-back guarantee. Buy Now.',
               analysis:
                 'Honest and clear, yet misses why beginners hesitate ("What if my country’s tax rules differ?" or "How long does it take?").',
             },
             {
               tier: 'good',
-              label: 'Good — Specific Fit + Clear Risk Reversal + Better CTA',
-              copy: 'Built for US & Canadian solo service providers who want clean monthly books in 30 minutes a week. Try Module 1 and download the spreadsheet kit—if it feels too complex within 30 days, email us for a full refund. Enroll Today ($199).',
+              label: 'Good ,  Specific Fit + Clear Risk Reversal + Better CTA',
+              copy: 'Built for US & Canadian solo service providers who want clean monthly books in 30 minutes a week. Try Module 1 and download the spreadsheet kit, if it feels too complex within 30 days, email us for a full refund. Enroll Today ($199).',
               analysis:
                 'Qualifies fit clearly, specifies weekly time commitment, and shows exactly how the refund works.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Pre-Empts Objections, Real Proof, Frictionless CTA',
-              copy: 'Never touched an accounting ledger? That is exactly who we wrote this for. Every lesson uses plain English and downloadable templates—no tax-law jargon, and your receipts stay yours. Join 6 lessons + live Q&A archive for a one-time $199 fee. Test the full toolkit for 30 days; if it doesn’t save you hours before your next quarterly filing, one email gets 100% back. [Get Instant Access — $199] (One-time payment • Lifetime updates • 30-day full refund).',
+              label: 'Excellent ,  Pre-Empts Objections, Real Proof, Frictionless CTA',
+              copy: 'Never touched an accounting ledger? That is exactly who we wrote this for. Every lesson uses plain English and downloadable templates, no tax-law jargon, and your receipts stay yours. Join 6 lessons + live Q&A archive for a one-time $199 fee. Test the full toolkit for 30 days; if it doesn’t save you hours before your next quarterly filing, one email gets 100% back. [Get Instant Access ,  $199] (One-time payment • Lifetime updates • 30-day full refund).',
               analysis:
                 'Dismantles beginner fear immediately, answers pricing structure ("one-time"), grounds risk reversal in a real milestone, and uses click-trigger microcopy right below the CTA.',
             },
@@ -684,7 +684,7 @@ export const module04: Module = {
             'Avoid these conversion killers:',
           ],
           bullets: [
-            'Using evergreen resetting countdown timers—modern buyers refresh the page, catch the trick, and lose all trust.',
+            'Using evergreen resetting countdown timers, modern buyers refresh the page, catch the trick, and lose all trust.',
             'Hiding cancellation or refund conditions in microscopic footnotes.',
             'Stacking five competing CTAs in one section ("Book a Demo", "Read Blog", "Follow Us", "Watch Video").',
           ],
@@ -711,7 +711,7 @@ export const module04: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Great closers don’t shout louder—they clear away risk. Name real hesitations openly, prove claims with specific evidence, offer fair risk reversal, keep urgency honest, and guide readers into one unmistakable CTA.',
+            'Great closers don’t shout louder, they clear away risk. Name real hesitations openly, prove claims with specific evidence, offer fair risk reversal, keep urgency honest, and guide readers into one unmistakable CTA.',
           ],
         },
       ],
@@ -736,7 +736,7 @@ export const module04: Module = {
             },
             {
               id: 'seg-2',
-              text: 'Simple $29/month flat team plan—no per-seat surprise charges.',
+              text: 'Simple $29/month flat team plan, no per-seat surprise charges.',
               annotationLabel: '2. Price Clarity',
               explanation: 'Removes hidden-fee anxiety upfront.',
             },
@@ -749,7 +749,7 @@ export const module04: Module = {
             },
             {
               id: 'seg-4',
-              text: '[Start 14-Day Free Trial] — No credit card required • Cancel in 2 clicks.',
+              text: '[Start 14-Day Free Trial] ,  No credit card required • Cancel in 2 clicks.',
               annotationLabel: '4. Specific CTA + Click Trigger',
               explanation: 'States exact next step and kills last-second form hesitation.',
             },

@@ -37,7 +37,7 @@ export const module09: Module = {
         id: 'sim-c1-m9-s2',
         stageTitle: 'Stage 2: Read Between the Lines & Say No Professionally',
         situation:
-          'Marcus replies: "Thanks for owning that cleanly. Also, since we’re launching v3 next week, just whip up 6 extra onboarding emails by Friday—should only take an hour or two, right? No need for extra paperwork."',
+          'Marcus replies: "Thanks for owning that cleanly. Also, since we’re launching v3 next week, just whip up 6 extra onboarding emails by Friday, should only take an hour or two, right? No need for extra paperwork."',
         prompt:
           'Write a calm, respectful reply that says no to free out-of-scope rush work while offering constructive options so Marcus does not feel stonewalled.',
         selfCheckPoints: [
@@ -52,9 +52,9 @@ export const module09: Module = {
         id: 'sim-c1-m9-s3',
         stageTitle: 'Stage 3: De-Escalate a Sharp Reply & Disagree Professionally',
         situation:
-          'Marcus fires back tersely: "Fine, let’s swap next week’s newsletters—just make sure email #1 uses a 40%-off flash headline, I want big numbers fast." You know a 40% flash discount right after signup damages retention and violates their brand positioning.',
+          'Marcus fires back tersely: "Fine, let’s swap next week’s newsletters, just make sure email #1 uses a 40%-off flash headline, I want big numbers fast." You know a 40% flash discount right after signup damages retention and violates their brand positioning.',
         prompt:
-          'Write a 4–5 sentence reply disagreeing respectfully—protecting the client’s long-term metric while giving Marcus final control.',
+          'Write a 4–5 sentence reply disagreeing respectfully, protecting the client’s long-term metric while giving Marcus final control.',
         selfCheckPoints: [
           'Did you validate his goal ("fast day-one activation") before questioning his tactic ("40% flash headline")?',
           'Did you frame the risk logically without sounding condescending?',
@@ -80,14 +80,14 @@ export const module09: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'In text-only communication, there are no raised eyebrows, warm smiles, or calming vocal tones. Every pause, short sentence, and word choice gets interpreted—and often misread—by the reader’s mood.',
+            'In text-only communication, there are no raised eyebrows, warm smiles, or calming vocal tones. Every pause, short sentence, and word choice gets interpreted, and often misread, by the reader’s mood.',
             'Today we build **written emotional intelligence (EQ)**: learning how to read what people *really* mean beneath polite or terse replies, how to match tone smoothly across different personality types, and how to communicate clearly under tension without triggering defensiveness.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Many client breakups and internal conflicts start over misunderstood emails—a busy client writes a 4-word reply ("Need this fixed today."), the writer reads anger into it, snaps back defensively, and suddenly a minor schedule issue becomes a strained relationship.',
+            'Many client breakups and internal conflicts start over misunderstood emails, a busy client writes a 4-word reply ("Need this fixed today."), the writer reads anger into it, snaps back defensively, and suddenly a minor schedule issue becomes a strained relationship.',
             'Being able to read intent accurately and respond with steady emotional calibration keeps relationships calm when stakes are high.',
           ],
         },
@@ -105,7 +105,7 @@ export const module09: Module = {
           ],
           bullets: [
             '1. Decode Intent vs. Tone ("Reading Between the Lines"): Notice sudden shifts. When a usually chatty client drops to "Okay, noted." -> they are either overwhelmed or quietly unhappy. When someone says "Let’s circle back when things settle" twice -> they are signalling polite no without wanting confrontation.',
-            '2. Calibrate Warmth Intentionally: Because plain text reads ~20% colder than speech, add a brief 3-word human anchor ("Thanks for flagging—", "Good catch on this.") before delivering blunt facts.',
+            '2. Calibrate Warmth Intentionally: Because plain text reads ~20% colder than speech, add a brief 3-word human anchor ("Thanks for flagging, ", "Good catch on this.") before delivering blunt facts.',
             '3. Match Personality & Cadence: With a direct, bullet-loving founder -> keep intros to 1 line and use crisp bullets. With a warm, detail-oriented partner -> acknowledge context warmly before presenting structured steps.',
           ],
         },
@@ -129,13 +129,13 @@ export const module09: Module = {
               context: 'Client escalation email',
               copy: 'Hi Sara, the link pointed to the old URL due to an approval sheet mismatch. It has now been updated to the correct page.',
               analysis:
-                'Factual and avoids arguing, yet feels chilly—ignores that Sara might be catching heat from her boss right now.',
+                'Factual and avoids arguing, yet feels chilly, ignores that Sara might be catching heat from her boss right now.',
             },
             {
               tier: 'good',
               label: 'Calm Ownership + Clear Resolution',
               context: 'Client escalation email',
-              copy: 'Thanks for flagging this fast, Sara. We caught the old URL from an earlier draft doc and switched the live link to the updated landing page at 9:15 AM—traffic since then is routing cleanly.\n\nWe’ve added a final live-click check before every send so this won’t slip through again.',
+              copy: 'Thanks for flagging this fast, Sara. We caught the old URL from an earlier draft doc and switched the live link to the updated landing page at 9:15 AM, traffic since then is routing cleanly.\n\nWe’ve added a final live-click check before every send so this won’t slip through again.',
               analysis:
                 'Warmly thanks her, fixes the issue immediately, states exact time, and shows how it won’t repeat without grovelling or blaming.',
             },
@@ -143,7 +143,7 @@ export const module09: Module = {
               tier: 'excellent',
               label: 'High-EQ Ownership + Subtext Relief (Helps Her Look Good Internally)',
               context: 'Client escalation email',
-              copy: 'Good catch flagging this, Sara—and sorry for the fire drill this morning.\n\nThe link pulled an earlier draft URL, which we updated live at 9:15 AM. I checked the redirect logs: roughly 40 early clicks hit the old page (which still had the main signup button, just older copy), and every click since 9:15 AM is landing cleanly on the new page.\n\nWe’ve locked a final pre-send link audit into our QA checklist going forward. Let me know if you need a quick summary note for your team.',
+              copy: 'Good catch flagging this, Sara, and sorry for the fire drill this morning.\n\nThe link pulled an earlier draft URL, which we updated live at 9:15 AM. I checked the redirect logs: roughly 40 early clicks hit the old page (which still had the main signup button, just older copy), and every click since 9:15 AM is landing cleanly on the new page.\n\nWe’ve locked a final pre-send link audit into our QA checklist going forward. Let me know if you need a quick summary note for your team.',
               analysis:
                 'Masterful emotional intelligence. Reads between the lines ("Why did this happen?" often means "Do I have to explain a disaster to my leadership?"), gives exact scope (only 40 clicks, still had signup button), owns the QA fix calmly, and offers a team-ready note.',
             },
@@ -159,7 +159,7 @@ export const module09: Module = {
               context: 'Client conversations (Subtle Disengagement)',
               situation: 'A regular client starts taking 5 days to reply with "Looks fine, send it."',
               application:
-                'Notice the cooling temperature gently: "Noticed approvals have been flying fast lately—want to keep this lightweight async format, or would a quick 10-minute reset on priorities help next week?"',
+                'Notice the cooling temperature gently: "Noticed approvals have been flying fast lately, want to keep this lightweight async format, or would a quick 10-minute reset on priorities help next week?"',
             },
             {
               context: 'Business communication (Personality Types)',
@@ -171,7 +171,7 @@ export const module09: Module = {
               context: 'Cold outreach (Soft Brush-Off Subtext)',
               situation: 'Prospect replies "Interesting, send over info to keep on file."',
               application:
-                'Recognise polite disengagement; don’t fight it. Reply with 3 tight bullets + "Totally fine if this stays on the back burner—shout anytime timing opens."',
+                'Recognise polite disengagement; don’t fight it. Reply with 3 tight bullets + "Totally fine if this stays on the back burner, shout anytime timing opens."',
             },
           ],
         },
@@ -183,7 +183,7 @@ export const module09: Module = {
           bullets: [
             'Using passive-aggressive corporate clichés ("Per my last email", "As previously stated", "Just a friendly reminder...").',
             'Over-apologising ("I am SO, SO terribly sorry, I feel awful!") which forces an annoyed client to comfort *you* instead of feeling reassured.',
-            'Replying immediately while angry—writing a hot reaction draft in a scratchpad is fine; hitting send is fatal.',
+            'Replying immediately while angry, writing a hot reaction draft in a scratchpad is fine; hitting send is fatal.',
             'Treating every short message ("K.", "Fix this.") as personal hostility when the sender is often just typing fast on mobile.',
           ],
         },
@@ -234,7 +234,7 @@ export const module09: Module = {
           after: {
             label: 'After (Calm, Clear & High-EQ)',
             content:
-              'Happy to clarify—the £600 difference covers the two extra landing page rewrites we added after Tuesday’s call, alongside the standard monthly retainer.\n\nIf you’d prefer to keep this month’s invoice at the base rate and roll those two pages into next month’s allowance instead, just let me know before Friday.',
+              'Happy to clarify, the £600 difference covers the two extra landing page rewrites we added after Tuesday’s call, alongside the standard monthly retainer.\n\nIf you’d prefer to keep this month’s invoice at the base rate and roll those two pages into next month’s allowance instead, just let me know before Friday.',
             notes: [
               'Opens warmly ("Happy to clarify")',
               'Explains the number plainly without accusing anyone of forgetting',
@@ -247,12 +247,12 @@ export const module09: Module = {
         {
           id: 'kc-c1-9-1-1',
           question: 'Why do plain-text emails often sound colder or angrier than the sender intended?',
-          selfCheckHint: 'Without vocal tone or facial cues, readers show a negativity bias—interpreting neutral brevity as abruptness or irritation.',
+          selfCheckHint: 'Without vocal tone or facial cues, readers show a negativity bias, interpreting neutral brevity as abruptness or irritation.',
         },
         {
           id: 'kc-c1-9-1-2',
           question: 'When a normally responsive client suddenly starts sending 4-word replies ("Fine. Go ahead."), what are two healthy ways to read between the lines?',
-          selfCheckHint: 'Either they are slammed on mobile (most common) or quietly frustrated—a calm check-in clarifies without assuming hostility.',
+          selfCheckHint: 'Either they are slammed on mobile (most common) or quietly frustrated, a calm check-in clarifies without assuming hostility.',
         },
         {
           id: 'kc-c1-9-1-3',
@@ -293,14 +293,14 @@ export const module09: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Writing to a 10-person startup founder, a Fortune 500 VP, a long-term client, and a colleague across time zones and cultures all look "professional" on the surface—yet each audience processes clarity, directness, and hierarchy very differently.',
+            'Writing to a 10-person startup founder, a Fortune 500 VP, a long-term client, and a colleague across time zones and cultures all look "professional" on the surface, yet each audience processes clarity, directness, and hierarchy very differently.',
             'Today we learn how to write **executive-ready messages** that get fast decisions, how to adapt cleanly between **founders, executives, and clients**, and how to write **cross-culturally** so nothing gets lost or misread globally.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Senior leaders scan emails differently from practitioners: they do not want a chronological diary of your week ("First I checked HubSpot, then I spoke to Jane..."). They want the conclusion, the risk, and the decision needed—in the top five lines.',
+            'Senior leaders scan emails differently from practitioners: they do not want a chronological diary of your week ("First I checked HubSpot, then I spoke to Jane..."). They want the conclusion, the risk, and the decision needed, in the top five lines.',
             'Meanwhile, in global teams and international outreach, idioms ("let’s knock this out of the park", "circle the wagons") and vague politeness ("Maybe we could possibly consider...") cause genuine confusion across cultures.',
           ],
         },
@@ -360,7 +360,7 @@ export const module09: Module = {
               tier: 'excellent',
               label: 'BLUF + Options + Global Precision',
               context: 'Update to an international CEO',
-              copy: 'Subject: Decision by 4 PM GMT today: shift Q3 promo to Mon Oct 14\n\nHi Kenji — hope your Tokyo trip is going smoothly.\n\nBottom line: I recommend moving our promo email launch from Thursday, Oct 10 to Monday, Oct 14.\n\nContext: Checkout attribution tracking failed QA this morning; engineering confirmed a fix by Friday, Oct 11 at 5:00 PM GMT.\n\nOptions:\n• Option A (Recommended): Launch Mon Oct 14 with verified tracking.\n• Option B: Launch Thu Oct 10 as planned, accepting ~48 hours of manual order matching.\n\nCould you reply "Option A" or "Option B" before 4:00 PM GMT today so both teams can lock schedules?',
+              copy: 'Subject: Decision by 4 PM GMT today: shift Q3 promo to Mon Oct 14\n\nHi Kenji ,  hope your Tokyo trip is going smoothly.\n\nBottom line: I recommend moving our promo email launch from Thursday, Oct 10 to Monday, Oct 14.\n\nContext: Checkout attribution tracking failed QA this morning; engineering confirmed a fix by Friday, Oct 11 at 5:00 PM GMT.\n\nOptions:\n• Option A (Recommended): Launch Mon Oct 14 with verified tracking.\n• Option B: Launch Thu Oct 10 as planned, accepting ~48 hours of manual order matching.\n\nCould you reply "Option A" or "Option B" before 4:00 PM GMT today so both teams can lock schedules?',
               analysis:
                 'Exemplary executive and cross-cultural craft: warm 1-line greeting respectful of his trip, literal global time zones (GMT + full dates), clear BLUF recommendation, two concrete options with honest trade-offs, and an effortless 2-word reply trigger.',
             },
@@ -382,7 +382,7 @@ export const module09: Module = {
               context: 'Client conversations (Retainer)',
               situation: 'Wrapping up month two of a client engagement.',
               application:
-                'Lead with 3 concrete shipped wins, 1 honest learning/adjustment, and next month’s top two priorities—reinforcing steady momentum.',
+                'Lead with 3 concrete shipped wins, 1 honest learning/adjustment, and next month’s top two priorities, reinforcing steady momentum.',
             },
             {
               context: 'Business communication (Cross-Cultural)',
@@ -398,7 +398,7 @@ export const module09: Module = {
             'Avoid these executive and global pitfalls:',
           ],
           bullets: [
-            'Writing "mystery novels" to executives—building suspense through background details before revealing the point in paragraph four.',
+            'Writing "mystery novels" to executives, building suspense through background details before revealing the point in paragraph four.',
             'Escalating problems upward without bringing a concrete recommendation or Option A / Option B.',
             'Using sports slang, regional idioms, or sarcasm across international teams.',
             'Writing ambiguous dates like "04/05" (April 5 in the US vs May 4 in the UK/India) instead of "May 4" or "4 May", and omitting time zones.',
@@ -513,7 +513,7 @@ export const module09: Module = {
       objectives: [
         'Handle difficult conversations (late payments, missed deadlines, scope creep, ending a partnership) with calm clarity.',
         'Disagree professionally with bosses, peers, or clients without triggering ego battles.',
-        'Give and receive written feedback constructively—and say "no" firmly while keeping respect intact.',
+        'Give and receive written feedback constructively, and say "no" firmly while keeping respect intact.',
       ],
       sections: [
         {
@@ -547,7 +547,7 @@ export const module09: Module = {
             'Use four reliable structures for high-friction situations:',
           ],
           bullets: [
-            '1. Professional Disagreement (Align -> Evidence -> Propose Test): Agree on the shared objective first -> share your specific concern calmly -> propose a small test or clear fallback ("Totally agree we want fast signups. My worry with hiding price completely is unqualified demo bookings—want to test one page with transparent starting tiers vs hidden pricing for two weeks?").',
+            '1. Professional Disagreement (Align -> Evidence -> Propose Test): Agree on the shared objective first -> share your specific concern calmly -> propose a small test or clear fallback ("Totally agree we want fast signups. My worry with hiding price completely is unqualified demo bookings, want to test one page with transparent starting tiers vs hidden pricing for two weeks?").',
             '2. Giving Tough Feedback (Strength -> Specific Gap -> Clear Next Step): Skip fake "compliment sandwiches". Name what genuinely works, state the specific gap objectively against the *audience’s* need, and point to a concrete fix.',
             '3. Receiving Tough Feedback: Pause before replying -> thank them neutrally -> ask 1 clarifying question if vague -> confirm the exact revision date.',
             '4. Saying No Gracefully (Acknowledge -> Clear Boundary -> Constructive Alternative): Never apologise excessively or give fake excuses. State "no" cleanly, cite the real priority/constraint briefly, and offer what *is* possible ("I can’t take on a Friday rush add-on without risking Monday’s launch quality, though I can schedule it for next Tuesday or adjust this week’s newsletter slot.").',
@@ -579,7 +579,7 @@ export const module09: Module = {
               tier: 'good',
               label: 'Objective Audience-Focused Feedback + Clear Hold',
               context: 'Feedback email to a marketing colleague',
-              copy: 'Thanks for turning this draft around fast, Maya—the opening customer quote is super sharp.\n\nBefore we schedule it tomorrow, the middle three paragraphs repeat the feature list and push the CTA way below the fold on mobile. Let’s hold sending until we trim those middle paragraphs down to two crisp bullets so readers actually reach the button.\n\nWant me to take a 10-minute pass on the middle cut, or do you want first crack?',
+              copy: 'Thanks for turning this draft around fast, Maya, the opening customer quote is super sharp.\n\nBefore we schedule it tomorrow, the middle three paragraphs repeat the feature list and push the CTA way below the fold on mobile. Let’s hold sending until we trim those middle paragraphs down to two crisp bullets so readers actually reach the button.\n\nWant me to take a 10-minute pass on the middle cut, or do you want first crack?',
               analysis:
                 'Honest, respectful, specific (points to exact paragraphs and reader behaviour), firm boundary ("hold sending until we trim"), and collaborative.',
             },
@@ -587,7 +587,7 @@ export const module09: Module = {
               tier: 'excellent',
               label: 'Shared-Goal Alignment + Actionable Precision + Supportive Boundary',
               context: 'Feedback email to a marketing colleague',
-              copy: 'Maya — thanks for getting the v1 launch draft ready early. The opening story about the broken spreadsheet immediately hooks the exact frustration our subscribers feel.\n\nTo hit our click goal tomorrow, I’d like to hold scheduling until we tighten one spot: paragraphs 3–5 explain the technical setup before showing the reader outcome, which makes mobile readers scroll three screens to find the link.\n\nIf we cut paragraphs 3–5 to two benefit bullets right under the story, the whole piece flows cleanly. Happy to sketch that trim by 3 PM for your review—does that work?',
+              copy: 'Maya ,  thanks for getting the v1 launch draft ready early. The opening story about the broken spreadsheet immediately hooks the exact frustration our subscribers feel.\n\nTo hit our click goal tomorrow, I’d like to hold scheduling until we tighten one spot: paragraphs 3–5 explain the technical setup before showing the reader outcome, which makes mobile readers scroll three screens to find the link.\n\nIf we cut paragraphs 3–5 to two benefit bullets right under the story, the whole piece flows cleanly. Happy to sketch that trim by 3 PM for your review, does that work?',
               analysis:
                 'Gold-standard difficult feedback: genuine specific praise, anchors critique in the *shared goal* ("hit our click goal") and *reader experience* ("scroll three screens"), says no to sending prematurely, and offers concrete collaborative momentum.',
             },
@@ -603,7 +603,7 @@ export const module09: Module = {
               context: 'Client conversations (Late Invoice)',
               situation: 'An invoice is 14 days overdue and the client keeps emailing new tasks.',
               application:
-                '"Happy to queue up next week’s campaign once Invoice #104 (£2,400, due Oct 1) clears—could you nudge finance today so we don’t pause Tuesday’s sprint?" Calm, factual, zero anger, clear boundary.',
+                '"Happy to queue up next week’s campaign once Invoice #104 (£2,400, due Oct 1) clears, could you nudge finance today so we don’t pause Tuesday’s sprint?" Calm, factual, zero anger, clear boundary.',
             },
             {
               context: 'Business communication (Disagreeing with a Boss)',
@@ -615,7 +615,7 @@ export const module09: Module = {
               context: 'Business communication (Receiving Harsh Feedback)',
               situation: 'A client writes: "This sequence feels totally off-brand and generic."',
               application:
-                '"Thanks for flagging that directly—no point running copy that doesn’t sound like you. Which two lines felt furthest off-voice, and is there one past email you loved so I can recalibrate cleanly by Thursday?"',
+                '"Thanks for flagging that directly, no point running copy that doesn’t sound like you. Which two lines felt furthest off-voice, and is there one past email you loved so I can recalibrate cleanly by Thursday?"',
             },
           ],
         },
@@ -625,7 +625,7 @@ export const module09: Module = {
             'Avoid these difficult-conversation traps:',
           ],
           bullets: [
-            'Hinting instead of saying no ("I’ll try to see if maybe I can possibly squeeze it in...")—creates false hope and resentment.',
+            'Hinting instead of saying no ("I’ll try to see if maybe I can possibly squeeze it in..."), creates false hope and resentment.',
             'Using "always / never" absolutes during conflict ("You always change specs last minute").',
             'Delivering pure fluff compliment sandwiches where the actual problem gets buried.',
             'Arguing over email for 8 rounds when a 10-minute calm voice/video call would resolve emotion faster.',

@@ -24,14 +24,14 @@ export const module06: Module = {
         situation:
           'Four days after Email #1 ("Subject: your demo routing"), Devon has not replied. You know B2B VPs bury emails accidentally every day.',
         prompt:
-          'Write Email #2 (under 65 words) replying in the same thread—adding one concrete observation or peer-sized result rather than nagging.',
+          'Write Email #2 (under 65 words) replying in the same thread, adding one concrete observation or peer-sized result rather than nagging.',
         selfCheckPoints: [
           'Did you avoid passive-aggressive guilt ("Just circling back again")?',
           'Does Email #2 give Devon a *new* reason to care instead of repeating Email #1 verbatim?',
           'Is there zero image/tracking-bloat or multi-link clutter?',
         ],
         debriefNote:
-          'Great follow-ups earn attention by adding value—such as a second specific detail ("Noticed your Enterprise form asks 9 fields before assigning an AE; trimming that to 3 fields for a similar HR SaaS team cut lead-response lag significantly")—never by begging for a reply.',
+          'Great follow-ups earn attention by adding value, such as a second specific detail ("Noticed your Enterprise form asks 9 fields before assigning an AE; trimming that to 3 fields for a similar HR SaaS team cut lead-response lag significantly"), never by begging for a reply.',
       },
       {
         id: 'sim-c1-m6-s2',
@@ -46,13 +46,13 @@ export const module06: Module = {
           'Does it respect Devon’s decision to ignore you?',
         ],
         debriefNote:
-          'Respectful breakup emails frequently generate the highest replies in a sequence because removing pressure makes busy executives comfortable giving a straight answer ("Actually, revisit us in October—just froze tools for Q3").',
+          'Respectful breakup emails frequently generate the highest replies in a sequence because removing pressure makes busy executives comfortable giving a straight answer ("Actually, revisit us in October, just froze tools for Q3").',
       },
       {
         id: 'sim-c1-m6-s3',
         stageTitle: 'Stage 3: Manage a Terse Positive-Curious Reply',
         situation:
-          'Devon replies to the breakup email: "Sorry, missed these—Q3 was chaos. Send me 3 bullets on how you fix routing without breaking our Salesforce sync, and who else in HR tech uses it."',
+          'Devon replies to the breakup email: "Sorry, missed these, Q3 was chaos. Send me 3 bullets on how you fix routing without breaking our Salesforce sync, and who else in HR tech uses it."',
         prompt:
           'Write a crisp reply delivering exactly what Devon asked for in plain text, plus a clean low-friction next step.',
         selfCheckPoints: [
@@ -61,7 +61,7 @@ export const module06: Module = {
           'Did you propose an easy next step without forcing a 45-minute pitch?',
         ],
         debriefNote:
-          'Fast, structured reply management separates amateurs from pros. Answering the exact two questions directly—without drowning him in a 10-page deck—proves you are easy to work with.',
+          'Fast, structured reply management separates amateurs from pros. Answering the exact two questions directly, without drowning him in a 10-page deck, proves you are easy to work with.',
       },
     ],
   },
@@ -80,21 +80,21 @@ export const module06: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Most cold emails fail in the first two lines—not because the writer lacked "personalisation", but because they confused **personal trivia** ("Loved your photo from the Denver marathon!") with **business relevance** ("Noticed your team is hiring three account executives right after launching self-serve").',
+            'Most cold emails fail in the first two lines, not because the writer lacked "personalisation", but because they confused **personal trivia** ("Loved your photo from the Denver marathon!") with **business relevance** ("Noticed your team is hiring three account executives right after launching self-serve").',
             'In this lesson, we learn the exact 4-part architecture of an effective cold email and why relevance always beats forced personal compliments.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Decision-makers instantly spot mechanical "first-line personalisation" scraped by bots or VAs ("I saw you graduated from Ohio State—Go Buckeyes! Anyways, buy our SEO..."). Instead of warming up the reader, mismatched trivia highlights how transactional the pivot is.',
+            'Decision-makers instantly spot mechanical "first-line personalisation" scraped by bots or VAs ("I saw you graduated from Ohio State, Go Buckeyes! Anyways, buy our SEO..."). Instead of warming up the reader, mismatched trivia highlights how transactional the pivot is.',
             'When your opening line proves you noticed a real business signal tied directly to the problem you solve, the whole email flows naturally from sentence one to your CTA.',
           ],
         },
         {
           heading: '3. The psychology behind it',
           paragraphs: [
-            'Human brains run a strict **relevance heuristic** in work inboxes: "Why does this matter to my role *today*?" Unrelated compliments trigger **bait-and-switch detection**—when the reader sees you praise their marathon and immediately pivot to software, trust drops below zero.',
+            'Human brains run a strict **relevance heuristic** in work inboxes: "Why does this matter to my role *today*?" Unrelated compliments trigger **bait-and-switch detection**, when the reader sees you praise their marathon and immediately pivot to software, trust drops below zero.',
             'By contrast, **contextual relevance** creates instant coherence: the opener already contains the seed of the problem, lowering cognitive load and signalling genuine competence.',
           ],
         },
@@ -104,9 +104,9 @@ export const module06: Module = {
             'Build every cold email around this crisp 4-part skeleton (60–100 words total):',
           ],
           bullets: [
-            '1. Relevant Opener (1 sentence): Name a real business trigger, live site observation, or ICP pain—never irrelevant personal trivia.',
+            '1. Relevant Opener (1 sentence): Name a real business trigger, live site observation, or ICP pain, never irrelevant personal trivia.',
             '2. Problem & Cost (1–2 sentences): Connect that observation to a concrete operational leak or friction.',
-            '3. Value + Credibility (1–2 sentences): State plainly how you fix it—without their usual headache—backed by 1 peer-matched example.',
+            '3. Value + Credibility (1–2 sentences): State plainly how you fix it, without their usual headache, backed by 1 peer-matched example.',
             '4. Low-Friction CTA (1 sentence): Ask an interest question ("Worth sending a 2-minute walkthrough?") rather than grabbing 30 minutes immediately.',
           ],
         },
@@ -120,7 +120,7 @@ export const module06: Module = {
               tier: 'bad',
               label: 'Creepy Trivia Personalisation + Bloated Pitch',
               context: 'Cold email to a VP of Product',
-              copy: 'Subject: Fellow dog lover!! 🐶\n\nHi Jenna, I saw on your LinkedIn banner that you have a golden retriever—adorable! I hope you’re crushing Q3! Speaking of loyalty, our full-service agency leverages best-in-class retention frameworks to skyrocket SaaS LTV by 300%. Let’s hop on a 30-min call Thursday!',
+              copy: 'Subject: Fellow dog lover!! 🐶\n\nHi Jenna, I saw on your LinkedIn banner that you have a golden retriever, adorable! I hope you’re crushing Q3! Speaking of loyalty, our full-service agency leverages best-in-class retention frameworks to skyrocket SaaS LTV by 300%. Let’s hop on a 30-min call Thursday!',
               analysis:
                 'Painful bait-and-switch. Dog trivia has zero connection to SaaS retention, the pivot ("Speaking of loyalty...") feels cringeworthy, and "skyrocket LTV by 300%" is unbelievable hype.',
             },
@@ -130,13 +130,13 @@ export const module06: Module = {
               context: 'Cold email to a VP of Product',
               copy: 'Subject: User onboarding\n\nHi Jenna, as VP of Product at LedgerFlow, improving trial-to-paid conversion is probably a priority. We help SaaS teams improve activation emails and onboarding checklists. Open to learning more?',
               analysis:
-                'Avoids cringe trivia, so far better than the bad example, yet completely generic—zero proof that the writer ever looked at LedgerFlow’s actual onboarding.',
+                'Avoids cringe trivia, so far better than the bad example, yet completely generic, zero proof that the writer ever looked at LedgerFlow’s actual onboarding.',
             },
             {
               tier: 'good',
               label: 'Real Product Observation + Crisp Structure',
               context: 'Cold email to a VP of Product',
-              copy: 'Subject: LedgerFlow trial day 1\n\nHi Jenna — I tested LedgerFlow’s free trial yesterday. Right after signup, the welcome email links to four different help docs instead of the single 2-minute CSV import step.\n\nWe helped a similar bookkeeping SaaS trim day-one emails to one clear first action so more trialists reached their first report. Want to see the before/after breakdown?',
+              copy: 'Subject: LedgerFlow trial day 1\n\nHi Jenna ,  I tested LedgerFlow’s free trial yesterday. Right after signup, the welcome email links to four different help docs instead of the single 2-minute CSV import step.\n\nWe helped a similar bookkeeping SaaS trim day-one emails to one clear first action so more trialists reached their first report. Want to see the before/after breakdown?',
               analysis:
                 'Strong 4-part structure. Proves real effort ("tested free trial -> 4 help docs vs CSV import"), stays concise, cites a matching peer, and offers a low-friction next step.',
             },
@@ -144,7 +144,7 @@ export const module06: Module = {
               tier: 'excellent',
               label: 'Trigger + Diagnostic Relevance + Effortless Flow',
               context: 'Cold email to a VP of Product',
-              copy: 'Subject: your trial welcome email\n\nHi Jenna — saw your changelog note about launching self-serve trials last month.\n\nI signed up to check the flow: your first email gives new users four separate help-center links, while the actual 2-minute bank-feed connection isn’t mentioned until email three.\n\nWhen self-serve buyers hit setup confusion on day one, they quietly abandon before ever seeing a live dashboard. We recently rewrote day-one flows for two fintech SaaS teams around a single 3-minute win—happy to send a 2-paragraph teardown of yours?',
+              copy: 'Subject: your trial welcome email\n\nHi Jenna ,  saw your changelog note about launching self-serve trials last month.\n\nI signed up to check the flow: your first email gives new users four separate help-center links, while the actual 2-minute bank-feed connection isn’t mentioned until email three.\n\nWhen self-serve buyers hit setup confusion on day one, they quietly abandon before ever seeing a live dashboard. We recently rewrote day-one flows for two fintech SaaS teams around a single 3-minute win, happy to send a 2-paragraph teardown of yours?',
               analysis:
                 'Flawless execution. Combines a real timing trigger (new self-serve launch) with firsthand product experience, states the exact mechanism behind trial drop-off, shows peer-matched credibility, and asks an easy yes/no question.',
             },
@@ -172,7 +172,7 @@ export const module06: Module = {
               context: 'Business communication',
               situation: 'Cold-emailing a potential guest speaker for an industry summit.',
               application:
-                'Reference the specific talk or article that sparked the invite—not generic praise—and state the exact audience benefit immediately.',
+                'Reference the specific talk or article that sparked the invite, not generic praise, and state the exact audience benefit immediately.',
             },
           ],
         },
@@ -183,7 +183,7 @@ export const module06: Module = {
           ],
           bullets: [
             'Using "merge-tag personalisation" that looks obviously automated ("I really admire what you’re doing at {{Company_Name_LLC}}!").',
-            'Leading with "My name is Alex and I’m the CEO of..."—nobody cares who you are until they know why you matter to them.',
+            'Leading with "My name is Alex and I’m the CEO of...", nobody cares who you are until they know why you matter to them.',
             'Writing over 120 words on email #1 when 75 sharper words say more.',
             'Forgetting to read how the first 10 words look in a mobile preview pane alongside the subject line.',
           ],
@@ -226,9 +226,9 @@ export const module06: Module = {
           segments: [
             {
               id: 'ce-s1',
-              text: 'Hi Jenna — saw your changelog note about launching self-serve trials last month. I signed up and noticed email #1 links four help docs instead of your 2-minute bank-feed setup.',
+              text: 'Hi Jenna ,  saw your changelog note about launching self-serve trials last month. I signed up and noticed email #1 links four help docs instead of your 2-minute bank-feed setup.',
               annotationLabel: '1. Relevance Anchor',
-              explanation: 'Proves real product observation tied to an active company launch—zero fake personal trivia.',
+              explanation: 'Proves real product observation tied to an active company launch, zero fake personal trivia.',
               highlight: true,
             },
             {
@@ -246,7 +246,7 @@ export const module06: Module = {
             },
             {
               id: 'ce-s4',
-              text: ' Happy to send a 2-paragraph teardown of yours—worth a peek?',
+              text: ' Happy to send a 2-paragraph teardown of yours, worth a peek?',
               annotationLabel: '4. Low-Friction CTA',
               explanation: 'Interest-based ask requiring a 2-second yes/no reply.',
             },
@@ -262,7 +262,7 @@ export const module06: Module = {
         {
           id: 'kc-c1-6-1-2',
           question: 'Why should you almost never start a cold email with "Hi, my name is X and I run Y"?',
-          selfCheckHint: 'Recipients triage by asking "why does this matter to me?", not "who are you?"—putting your bio first wastes the crucial preview pane.',
+          selfCheckHint: 'Recipients triage by asking "why does this matter to me?", not "who are you?", putting your bio first wastes the crucial preview pane.',
         },
         {
           id: 'kc-c1-6-1-3',
@@ -311,7 +311,7 @@ export const module06: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Asking a total stranger to buy a £3,000/month retainer or sit through a 45-minute discovery pitch asks for massive trust before you have earned an ounce of it.',
-            'When you lower the entry threshold—offering a 2-minute custom teardown, a tight fixed-scope audit, or a zero-risk pilot—paired with grounded proof, cold prospects say yes far more often because the downside feels tiny.',
+            'When you lower the entry threshold, offering a 2-minute custom teardown, a tight fixed-scope audit, or a zero-risk pilot, paired with grounded proof, cold prospects say yes far more often because the downside feels tiny.',
           ],
         },
         {
@@ -331,9 +331,9 @@ export const module06: Module = {
             'Strengthen the middle and end of your cold emails in three steps:',
           ],
           bullets: [
-            '1. Pick Grounded Proof: Use one of three honest forms—(a) Peer case outcome ("helped two regional clinics fix X"), (b) Diagnostic demonstration (showing 2 real issues on their own site right now), or (c) Relevant mechanism ("we replace 6-step PDF intake with a 90-second web form"). Never invent fake logos or numbers.',
+            '1. Pick Grounded Proof: Use one of three honest forms, (a) Peer case outcome ("helped two regional clinics fix X"), (b) Diagnostic demonstration (showing 2 real issues on their own site right now), or (c) Relevant mechanism ("we replace 6-step PDF intake with a 90-second web form"). Never invent fake logos or numbers.',
             '2. Package a "Front-Door Offer": Instead of pitching your full ongoing agency retainer on email #1, lead with a clear, easy-to-digest first step ("3-email welcome rewrite", "48-hour speed cleanup", "free 3-bullet teardown").',
-            '3. Pick the Right Low-Friction CTA: Choose between (a) Asset Offer ("Want me to send the 2-minute Loom?"), (b) Diagnostic Question ("Are you handling that in-house right now?"), or (c) Soft Meeting Ask ("Open to a 10-minute look Thursday?")—starting with (a) or (b) on cold touch #1.',
+            '3. Pick the Right Low-Friction CTA: Choose between (a) Asset Offer ("Want me to send the 2-minute Loom?"), (b) Diagnostic Question ("Are you handling that in-house right now?"), or (c) Soft Meeting Ask ("Open to a 10-minute look Thursday?"), starting with (a) or (b) on cold touch #1.',
           ],
         },
         {
@@ -362,7 +362,7 @@ export const module06: Module = {
               tier: 'good',
               label: 'Grounded Mechanism + Micro-Asset CTA',
               context: 'Cold email to a cybersecurity CMO',
-              copy: 'Hi Dana — noticed your SOC-2 compliance page speaks mostly to developers, even though CISOs sign the check.\n\nWe rewrote two mid-market security sites last quarter to separate technical docs from executive risk proof, lifting qualified demo requests. Happy to send a 3-bullet markup of your current page—useful?',
+              copy: 'Hi Dana ,  noticed your SOC-2 compliance page speaks mostly to developers, even though CISOs sign the check.\n\nWe rewrote two mid-market security sites last quarter to separate technical docs from executive risk proof, lifting qualified demo requests. Happy to send a 3-bullet markup of your current page, useful?',
               analysis:
                 'Sharp positioning insight, believable peer proof ("two mid-market security sites"), and an easy yes/no micro-asset CTA.',
             },
@@ -370,7 +370,7 @@ export const module06: Module = {
               tier: 'excellent',
               label: 'Diagnostic Proof + Packaged Front-Door Offer + Effortless CTA',
               context: 'Cold email to a cybersecurity CMO',
-              copy: 'Hi Dana — read your Series A press release this morning.\n\nQuick look at your SOC-2 page: the headline and top three sections explain API specs to engineers, while the compliance-risk proof a CISO needs to approve budget sits buried at the bottom.\n\nI specialise in messaging splits for Series A security tools—usually starting with a quick 1-page homepage + demo-flow wireframe before any big retainer. Mind if I send a 2-minute annotated screenshot of the top fold?',
+              copy: 'Hi Dana ,  read your Series A press release this morning.\n\nQuick look at your SOC-2 page: the headline and top three sections explain API specs to engineers, while the compliance-risk proof a CISO needs to approve budget sits buried at the bottom.\n\nI specialise in messaging splits for Series A security tools, usually starting with a quick 1-page homepage + demo-flow wireframe before any big retainer. Mind if I send a 2-minute annotated screenshot of the top fold?',
               analysis:
                 'Rock-solid credibility: shows real expertise *right in the email* (diagnostic proof), de-risks the working relationship with a small front-door scope ("1-page wireframe before any big retainer"), and asks for permission to send a tiny visual.',
             },
@@ -392,7 +392,7 @@ export const module06: Module = {
               context: 'Sales situations (Agency)',
               situation: 'Selling £4,000/month SEO retainers to hesitant B2B founders.',
               application:
-                'Position a crisp £500 or complimentary 5-page opportunity blueprint first—once they see your thinking on paper, the full retainer becomes an easy yes.',
+                'Position a crisp £500 or complimentary 5-page opportunity blueprint first, once they see your thinking on paper, the full retainer becomes an easy yes.',
             },
             {
               context: 'Cold outreach (SaaS)',
@@ -408,8 +408,8 @@ export const module06: Module = {
             'Avoid these proof and CTA mistakes:',
           ],
           bullets: [
-            'Inventing fake percentage claims ("increased conversions by 147%")—experienced buyers smell made-up numbers instantly.',
-            'Using "I have no experience, I’ll work for free!" which signals desperation rather than competence—offer a *bounded sample* or *audit* confidently instead.',
+            'Inventing fake percentage claims ("increased conversions by 147%"), experienced buyers smell made-up numbers instantly.',
+            'Using "I have no experience, I’ll work for free!" which signals desperation rather than competence, offer a *bounded sample* or *audit* confidently instead.',
             'Asking for 30 minutes of someone’s calendar before proving why 2 minutes of reading is worthwhile.',
             'Describing your full 12-week service roadmap in cold email #1.',
           ],
@@ -435,7 +435,7 @@ export const module06: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'Cold prospects say yes to small, safe steps backed by grounded proof—never giant blind leaps. Show expertise through sharp diagnosis, package a bounded front-door offer, and make the next reply feel effortless.',
+            'Cold prospects say yes to small, safe steps backed by grounded proof, never giant blind leaps. Show expertise through sharp diagnosis, package a bounded front-door offer, and make the next reply feel effortless.',
           ],
         },
       ],
@@ -451,24 +451,24 @@ export const module06: Module = {
           branches: [
             {
               id: 'pr-yes',
-              condition: 'Yes — peer-matched client experience',
+              condition: 'Yes ,  peer-matched client experience',
               followUpQuestion: 'Is the problem visible publicly on their site or product?',
               children: [
                 {
                   id: 'pr-yes-vis',
-                  condition: 'Yes — visible gap + peer proof',
+                  condition: 'Yes ,  visible gap + peer proof',
                   outcome: 'Pair 1-line diagnosis + peer proof -> Offer a 2-minute teardown or annotated screenshot.',
                 },
                 {
                   id: 'pr-yes-hid',
-                  condition: 'No — internal workflow problem',
+                  condition: 'No ,  internal workflow problem',
                   outcome: 'Cite peer outcome calmly -> Ask 1 diagnostic question to confirm the leak exists.',
                 },
               ],
             },
             {
               id: 'pr-no',
-              condition: 'No — newer specialist or adjacent niche',
+              condition: 'No ,  newer specialist or adjacent niche',
               outcome: 'Lead 100% with Diagnostic Proof (spot 1 real, verifiable flaw) -> Offer a no-strings 3-bullet fix or mini sample.',
             },
           ],
@@ -478,7 +478,7 @@ export const module06: Module = {
         {
           id: 'kc-c1-6-2-1',
           question: 'If you have very few past clients in a niche, how can you still establish credible proof in a cold email without exaggerating?',
-          selfCheckHint: 'Use Diagnostic Proof—name one real, sharp problem or missed opportunity directly visible on their own page or flow.',
+          selfCheckHint: 'Use Diagnostic Proof, name one real, sharp problem or missed opportunity directly visible on their own page or flow.',
         },
         {
           id: 'kc-c1-6-2-2',
@@ -525,7 +525,7 @@ export const module06: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Most cold outreach replies do not come from email #1—they come from emails #2, #3, or #4. Yet most follow-ups are awful: lazy one-liners ("Bumping this up!", "Did you see my last email?") that annoy prospects and train them to block you.',
+            'Most cold outreach replies do not come from email #1, they come from emails #2, #3, or #4. Yet most follow-ups are awful: lazy one-liners ("Bumping this up!", "Did you see my last email?") that annoy prospects and train them to block you.',
             'Today we learn how to build a **multi-touch outreach sequence** where each message earns its spot, how to write a classy **breakup email**, and how to handle every type of **real inbox reply** once prospects write back.',
           ],
         },
@@ -542,7 +542,7 @@ export const module06: Module = {
           ],
           bullets: [
             'Timing & Attention Windows: Silence on Day 1 rarely means "I hate your offer"; it usually means "wrong hour". Spaced touches across 2–3 weeks catch different inbox windows without overwhelming the reader.',
-            'Loss of Optionality & Guilt Removal: When a polite breakup email removes all obligation ("Won’t keep crowding your inbox—totally fine if this isn’t a priority"), it reduces guilt and prompts honest closure—often surfacing delayed interest or timing cues.',
+            'Loss of Optionality & Guilt Removal: When a polite breakup email removes all obligation ("Won’t keep crowding your inbox, totally fine if this isn’t a priority"), it reduces guilt and prompts honest closure, often surfacing delayed interest or timing cues.',
           ],
         },
         {
@@ -551,10 +551,10 @@ export const module06: Module = {
             'Structure a clean 4-touch cadence across ~14–18 days, plus disciplined reply playbooks:',
           ],
           bullets: [
-            'Touch 1 (Day 1 — Observation + Value + Soft CTA): The core hook in the same thread.',
-            'Touch 2 (Day 4 — New Angle or Micro-Proof): Reply in-thread with 2–3 sentences offering a fresh proof point or concrete example—never "just bumping".',
-            'Touch 3 (Day 9 — Alternative Frame / Quick Question): Approach the same problem from another stakeholder’s perspective (e.g., support tickets or team hours) in ~40 words.',
-            'Touch 4 (Day 15 — Classy Breakup): ~30–40 words closing the loop respectfully ("Sounds like onboarding isn’t on the Q3 list—I’ll stop bugging you here. Reach out anytime if priorities shift.").',
+            'Touch 1 (Day 1 ,  Observation + Value + Soft CTA): The core hook in the same thread.',
+            'Touch 2 (Day 4 ,  New Angle or Micro-Proof): Reply in-thread with 2–3 sentences offering a fresh proof point or concrete example, never "just bumping".',
+            'Touch 3 (Day 9 ,  Alternative Frame / Quick Question): Approach the same problem from another stakeholder’s perspective (e.g., support tickets or team hours) in ~40 words.',
+            'Touch 4 (Day 15 ,  Classy Breakup): ~30–40 words closing the loop respectfully ("Sounds like onboarding isn’t on the Q3 list, I’ll stop bugging you here. Reach out anytime if priorities shift.").',
             'Reply Management Rules: Positive reply -> offer 2 specific times + short agenda. "Send me info" -> send 3 crisp bullets + 1 qualifying question (never a 20-page PDF dump). "Wrong person" -> thank them and ask cleanly who owns it.',
           ],
         },
@@ -568,7 +568,7 @@ export const module06: Module = {
               tier: 'bad',
               label: 'Passive-Aggressive Guilt Trip',
               context: 'Day 14 breakup email',
-              copy: 'Hi Mark, I’ve emailed you three times now without a response. Guess you don’t care about fixing your broken onboarding leaks! Let me know if you ever decide to prioritise growth—otherwise I’ll cross you off my list.',
+              copy: 'Hi Mark, I’ve emailed you three times now without a response. Guess you don’t care about fixing your broken onboarding leaks! Let me know if you ever decide to prioritise growth, otherwise I’ll cross you off my list.',
               analysis:
                 'Childish and hostile. Guarantees Mark blocks your domain and remembers your brand negatively forever.',
             },
@@ -578,13 +578,13 @@ export const module06: Module = {
               context: 'Day 5 follow-up',
               copy: 'Hi Mark, just floating this back to the top of your inbox in case it got buried! Any thoughts on my email below?',
               analysis:
-                'Polite enough, yet adds zero new value or fresh context—forcing Mark to scroll down and re-read an email he already skipped.',
+                'Polite enough, yet adds zero new value or fresh context, forcing Mark to scroll down and re-read an email he already skipped.',
             },
             {
               tier: 'good',
               label: 'Fresh Angle Follow-Up',
               context: 'Day 5 follow-up',
-              copy: 'Hi Mark — one quick detail I forgot to mention below: fixing those day-one welcome links usually also cuts the "how do I import?" tickets your support inbox gets each week.\n\nStill happy to send that 2-minute markup if useful.',
+              copy: 'Hi Mark ,  one quick detail I forgot to mention below: fixing those day-one welcome links usually also cuts the "how do I import?" tickets your support inbox gets each week.\n\nStill happy to send that 2-minute markup if useful.',
               analysis:
                 'Adds a genuinely new benefit (support-ticket relief) in 38 words, stays calm, and reminds Mark easily of the small offer.',
             },
@@ -592,7 +592,7 @@ export const module06: Module = {
               tier: 'excellent',
               label: 'Respectful Breakup That Sparks Honest Replies',
               context: 'Day 15 breakup email',
-              copy: 'Hi Mark — since I haven’t heard back, I’ll assume onboarding emails are working fine or locked until next quarter.\n\nI won’t clutter your inbox further—if Q4 priorities shift and you want a quick outside pair of eyes, feel free to reply here anytime.',
+              copy: 'Hi Mark ,  since I haven’t heard back, I’ll assume onboarding emails are working fine or locked until next quarter.\n\nI won’t clutter your inbox further, if Q4 priorities shift and you want a quick outside pair of eyes, feel free to reply here anytime.',
               analysis:
                 'Confident, adult, zero manipulation or fake humour. Preserves complete goodwill and invites an honest "actually, try me in October" reply.',
             },
@@ -608,7 +608,7 @@ export const module06: Module = {
               context: 'Positive reply ("Sure, send the teardown")',
               situation: 'Prospect accepts your micro-asset offer.',
               application:
-                'Deliver it within hours—crisp, tailored, zero fluff—and finish with: "If any of those three spots align with what you’re tackling this month, open to a 12-minute chat Thursday at 2 PM or Friday at 10 AM?"',
+                'Deliver it within hours, crisp, tailored, zero fluff, and finish with: "If any of those three spots align with what you’re tackling this month, open to a 12-minute chat Thursday at 2 PM or Friday at 10 AM?"',
             },
             {
               context: 'Neutral ("Send me some more info first")',
@@ -620,7 +620,7 @@ export const module06: Module = {
               context: 'Wrong person ("I don’t handle email")',
               situation: 'You reached the wrong executive.',
               application:
-                '"Thanks for letting me know, Maya—appreciate it. Would that sit with Sam in Growth, or someone else on your team?"',
+                '"Thanks for letting me know, Maya, appreciate it. Would that sit with Sam in Growth, or someone else on your team?"',
             },
           ],
         },
@@ -630,10 +630,10 @@ export const module06: Module = {
             'Avoid these sequence and reply mistakes:',
           ],
           bullets: [
-            'Sending 8–10 aggressive follow-ups after zero engagement—crosses from persistence into spam.',
+            'Sending 8–10 aggressive follow-ups after zero engagement, crosses from persistence into spam.',
             'Using cheesy viral breakup lines ("Are you chased by crocodiles?") with serious B2B buyers.',
             'Starting a brand-new subject thread for every follow-up when replying in the original thread keeps context intact (unless testing one final fresh angle).',
-            'Waiting 48 hours to reply when a prospect actually says yes—speed and clarity win deals.',
+            'Waiting 48 hours to reply when a prospect actually says yes, speed and clarity win deals.',
           ],
         },
         {
@@ -646,7 +646,7 @@ export const module06: Module = {
             'Touch 2 (Day 4–5): Same thread; add a *second* angle, quick example, or concrete consequence (no "just checking in").',
             'Touch 3 (Day 9–10): ~35-word reframe around time, risk, or another stakeholder.',
             'Touch 4 (Day 14–16): ~35-word respectful breakup preserving goodwill and leaving the door open.',
-            'Reply SLA: Answer positive or info requests same-day with 3 crisp bullets—not an attachment dump.',
+            'Reply SLA: Answer positive or info requests same-day with 3 crisp bullets, not an attachment dump.',
           ],
         },
         {
@@ -724,7 +724,7 @@ export const module06: Module = {
         id: 'assign-c1-6-3',
         title: 'Write a Complete 4-Touch Sequence + Reply Playbook',
         instructions:
-          'Scenario: You are pitching a website copy & onboarding cleanup for a 20-person B2B software company.\n\n1. Write a full 4-email sequence (Touch 1 Day 1, Touch 2 Day 4, Touch 3 Day 9, Touch 4 Day 15 Breakup)—each email bringing a genuinely new angle or respectful close.\n2. Write two reply responses: (a) responding to "Send me more info on how you work without needing our engineers", and (b) responding to "I’m not the right person, try our Head of Growth".',
+          'Scenario: You are pitching a website copy & onboarding cleanup for a 20-person B2B software company.\n\n1. Write a full 4-email sequence (Touch 1 Day 1, Touch 2 Day 4, Touch 3 Day 9, Touch 4 Day 15 Breakup), each email bringing a genuinely new angle or respectful close.\n2. Write two reply responses: (a) responding to "Send me more info on how you work without needing our engineers", and (b) responding to "I’m not the right person, try our Head of Growth".',
         deliverables: [
           '4 complete sequenced emails (clearly dated, plain-text style).',
           '2 tailored reply-management responses.',
@@ -747,13 +747,13 @@ export const module06: Module = {
       objectives: [
         'Explain the critical difference between writing a great email and running a healthy cold email campaign.',
         'Understand email authentication basics (SPF, DKIM, DMARC), domain warmup, and common spam triggers.',
-        'Interpret campaign metrics accurately—especially why open rates mislead and why positive reply rate + meeting conversion matter most.',
+        'Interpret campaign metrics accurately, especially why open rates mislead and why positive reply rate + meeting conversion matter most.',
       ],
       sections: [
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'You can write the most thoughtful, well-crafted cold email of your career—and if it lands in the Spam folder, nobody reads a single word.',
+            'You can write the most thoughtful, well-crafted cold email of your career, and if it lands in the Spam folder, nobody reads a single word.',
             'In this lesson, we pull back the curtain on **cold email infrastructure and measurement**: how inbox providers decide who enters the Primary inbox, what **SPF, DKIM, and DMARC** do in plain English, which writing habits trigger spam filters, and how to measure campaign health without getting fooled by vanity metrics.',
           ],
         },
@@ -768,7 +768,7 @@ export const module06: Module = {
           heading: '3. The psychology behind it',
           paragraphs: [
             'Inbox providers (Google, Microsoft) act like automated bouncers protecting human attention. They watch two kinds of signals: **technical identity** (can we prove who sent this?) and **human engagement behaviour** (do recipients reply, or do they ignore, delete, and hit Report Spam?).',
-            'When cold senders blast 500 unresearched contacts with heavy HTML, tracking pixels, and spammy promises, human recipients stop replying or flag spam—teaching inbox algorithms to bury future sends automatically.',
+            'When cold senders blast 500 unresearched contacts with heavy HTML, tracking pixels, and spammy promises, human recipients stop replying or flag spam, teaching inbox algorithms to bury future sends automatically.',
           ],
         },
         {
@@ -779,7 +779,7 @@ export const module06: Module = {
           bullets: [
             '1. Authentication Fundamentals (SPF, DKIM, DMARC): Think of **SPF** as the guest list of servers allowed to send mail for your domain; **DKIM** as a tamper-proof wax seal proving the email wasn’t altered; and **DMARC** as the instruction policy telling receiving servers what to do if SPF/DKIM fail. Without all three configured cleanly, major inbox providers downgrade or block mail.',
             '2. Sender Hygiene & Spam Triggers: Never blast cold campaigns from your primary company domain (use a properly warmed secondary outreach domain); verify email lists beforehand to keep **bounce rates** very low; write plain text; avoid link shorteners, attachments, ALL CAPS, and excessive links or tracking pixels.',
-            '3. Real Metrics vs. Vanity Metrics: **Open rates** are unreliable in modern outreach because Apple/corporate security scanners auto-trigger open pixels and image-blocking hides real opens—plus tracking pixels themselves can hurt deliverability. Judge copy by **Deliverability/Low Bounces**, **Total Reply Rate**, **Positive Reply Rate** (interested/curious replies vs "unsubscribe"), and **Meeting Conversion Rate**.',
+            '3. Real Metrics vs. Vanity Metrics: **Open rates** are unreliable in modern outreach because Apple/corporate security scanners auto-trigger open pixels and image-blocking hides real opens, plus tracking pixels themselves can hurt deliverability. Judge copy by **Deliverability/Low Bounces**, **Total Reply Rate**, **Positive Reply Rate** (interested/curious replies vs "unsubscribe"), and **Meeting Conversion Rate**.',
             '4. Clean A/B Testing: Test ONE major variable at a time (e.g., Angle A vs Angle B, or CTA A vs CTA B) across clean sample sizes before declaring a winner.',
           ],
         },
@@ -801,7 +801,7 @@ export const module06: Module = {
               tier: 'average',
               label: 'Authenticated Setup, Misread Metrics',
               context: 'Cold email campaign review',
-              copy: 'Sender configures SPF/DKIM/DMARC properly and keeps copy plain text, getting 0.8% bounces and a 6% reply rate—mostly "Please remove me". They call the campaign a success because total replies hit 6%.',
+              copy: 'Sender configures SPF/DKIM/DMARC properly and keeps copy plain text, getting 0.8% bounces and a 6% reply rate, mostly "Please remove me". They call the campaign a success because total replies hit 6%.',
               analysis:
                 'Technical setup is sound, yet confusing total reply rate with *positive* reply rate hides that the messaging or targeting is annoying recipients.',
             },
@@ -833,13 +833,13 @@ export const module06: Module = {
               context: 'Cold outreach (Zero replies on great copy)',
               situation: 'You wrote crisp 75-word emails and got literally 0 replies across 150 sends.',
               application:
-                'Before rewriting your hook, check bounce notifications, run an authentication check (SPF/DKIM/DMARC), and send a test email to seed inboxes—you may have a technical spam-folder issue, not a writing problem.',
+                'Before rewriting your hook, check bounce notifications, run an authentication check (SPF/DKIM/DMARC), and send a test email to seed inboxes, you may have a technical spam-folder issue, not a writing problem.',
             },
             {
               context: 'Cold outreach (High negative replies)',
               situation: 'Emails are landing in Primary, yet 4% of recipients reply "Stop emailing me".',
               application:
-                'Deliverability is fine—your *ICP list* or *opening tone* feels irrelevant or intrusive. Tighten targeting and check for pushy phrasing.',
+                'Deliverability is fine, your *ICP list* or *opening tone* feels irrelevant or intrusive. Tighten targeting and check for pushy phrasing.',
             },
             {
               context: 'Marketing emails vs Cold outreach',
@@ -855,8 +855,8 @@ export const module06: Module = {
             'Avoid these expensive campaign mistakes:',
           ],
           bullets: [
-            'Blasting cold outreach from your primary brand domain—one spam spike can break transactional invoices and team emails.',
-            'Ignoring bounce rates—sending to unverified addresses above ~2–3% damages domain reputation quickly.',
+            'Blasting cold outreach from your primary brand domain, one spam spike can break transactional invoices and team emails.',
+            'Ignoring bounce rates, sending to unverified addresses above ~2–3% damages domain reputation quickly.',
             'Testing five variables at once (new subject + new ICP + new offer + new CTA) so you never learn *why* performance changed.',
             'Optimising for open rate using clickbait subjects that cause high spam complaints.',
           ],
@@ -933,13 +933,13 @@ export const module06: Module = {
         },
         {
           id: 'kc-c1-6-4-2',
-          question: 'Why are cold email open rates unreliable—and why do many practitioners turn open tracking off completely?',
+          question: 'Why are cold email open rates unreliable, and why do many practitioners turn open tracking off completely?',
           selfCheckHint: 'Security bots trigger fake opens, privacy features block pixels, and tracking pixels can reduce deliverability into Primary inboxes.',
         },
         {
           id: 'kc-c1-6-4-3',
           question: 'Suppose Campaign A has a 5% reply rate ("Not interested / remove me") and Campaign B has a 3% reply rate ("Sure, send the breakdown"). Which performed better and why?',
-          selfCheckHint: 'Campaign B—Positive Reply Rate measures real opportunity, whereas high negative replies signal poor targeting or annoying tone.',
+          selfCheckHint: 'Campaign B, Positive Reply Rate measures real opportunity, whereas high negative replies signal poor targeting or annoying tone.',
         },
       ],
       assignment: {

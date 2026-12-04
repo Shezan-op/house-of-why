@@ -22,7 +22,7 @@ export const module08: Module = {
         id: 'sim-c1-m8-s1',
         stageTitle: 'Stage 1: Diagnose Before Defending',
         situation:
-          'Owen raised two shields at once: "£4,500 feels steeper than planned" (Price) AND "two big bids due next week -> next quarter" (Timing). Responding with a defensive breakdown of your hourly rate—or instantly cutting £1,000 off—will weaken your position.',
+          'Owen raised two shields at once: "£4,500 feels steeper than planned" (Price) AND "two big bids due next week -> next quarter" (Timing). Responding with a defensive breakdown of your hourly rate, or instantly cutting £1,000 off, will weaken your position.',
         prompt:
           'Write a calm 4-sentence email reply acknowledging his busy bid week and asking 1–2 gentle diagnostic questions to find out whether the real blocker is price, bandwidth, or confidence in payoff.',
         selfCheckPoints: [
@@ -31,7 +31,7 @@ export const module08: Module = {
           'Does your question cleanly separate bandwidth ("don’t have time to manage a vendor") from budget/ROI doubt?',
         ],
         debriefNote:
-          'Combined "price + timing" objections often hide perceived *effort* or *risk* ("I can’t babysit a £4,500 project while juggling bids"). Isolating the real blocker calmly ("Totally get the bid crunch—is the hesitation mainly your team’s bandwidth over the next 10 days, or wanting clearer certainty on whether £4,500 pays back?") unlocks an honest answer.',
+          'Combined "price + timing" objections often hide perceived *effort* or *risk* ("I can’t babysit a £4,500 project while juggling bids"). Isolating the real blocker calmly ("Totally get the bid crunch, is the hesitation mainly your team’s bandwidth over the next 10 days, or wanting clearer certainty on whether £4,500 pays back?") unlocks an honest answer.',
       },
       {
         id: 'sim-c1-m8-s2',
@@ -39,7 +39,7 @@ export const module08: Module = {
         situation:
           'Owen replies: "Fair question. Honestly, we hired an agency last year for £5k and spent 15 hours on calls with nothing usable to show for it. I don’t have 15 hours to babysit another project, and my partners are sceptical."',
         prompt:
-          'Write a thoughtful reply addressing the hidden Trust + Authority/Partner Risk objection—reducing perceived risk and effort without discounting.',
+          'Write a thoughtful reply addressing the hidden Trust + Authority/Partner Risk objection, reducing perceived risk and effort without discounting.',
         selfCheckPoints: [
           'Did you empathise with getting burned by the £5k agency without trash-talking competitors?',
           'Did you address his *partners’* scepticism AND his *time* worry ("no 15 hours of calls")?',
@@ -80,21 +80,21 @@ export const module08: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'When a buyer says "It’s too expensive" or "Let’s circle back next month", amateur sellers argue immediately with what the buyer *said*. Seasoned communicators pause first—because polite surface objections frequently hide a deeper unspoken worry.',
+            'When a buyer says "It’s too expensive" or "Let’s circle back next month", amateur sellers argue immediately with what the buyer *said*. Seasoned communicators pause first, because polite surface objections frequently hide a deeper unspoken worry.',
             'Today we learn **why people hesitate**, how **perceived risk** quietly stalls deals, and how to diagnose **hidden objections** in writing without making the prospect feel interrogated.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'If a buyer secretly fears "My boss will blame me if this rollout fails" and you respond to their "Check back in Q3" stall by offering a 15% discount, you miss the real problem completely. The deal dies anyway—and you looked eager to slash your prices.',
+            'If a buyer secretly fears "My boss will blame me if this rollout fails" and you respond to their "Check back in Q3" stall by offering a 15% discount, you miss the real problem completely. The deal dies anyway, and you looked eager to slash your prices.',
             'Diagnosing the real barrier first lets you answer the actual fear cleanly, build genuine trust, and protect your value.',
           ],
         },
         {
           heading: '3. The psychology behind it',
           paragraphs: [
-            'Buying hesitation is rarely pure stubbornness—it is **risk protection**. When a person considers changing tools, hiring a consultant, or approving a new vendor, their brain weighs four distinct risks:',
+            'Buying hesitation is rarely pure stubbornness, it is **risk protection**. When a person considers changing tools, hiring a consultant, or approving a new vendor, their brain weighs four distinct risks:',
           ],
           bullets: [
             '1. Financial Risk: "Will this money feel wasted if it doesn’t work?"',
@@ -114,22 +114,22 @@ export const module08: Module = {
             'Never fight a surface stall blindly. Run the **3-Step Diagnostic Response**:',
           ],
           bullets: [
-            'Step 1 — Disarm (Agree with their right to be cautious): Remove adversarial tension ("Totally fair—taking on a new project right before quarter-end is a lot").',
-            'Step 2 — Isolate (Offer a safe multiple-choice check): Give them permission to name the real worry ("Usually when teams pause here, it’s either budget timing, concern about how much internal time setup takes, or wanting more proof before showing partners. Which is closest?").',
-            'Step 3 — Listen & Tailor: Address only the blocker they actually point to.',
+            'Step 1 ,  Disarm (Agree with their right to be cautious): Remove adversarial tension ("Totally fair, taking on a new project right before quarter-end is a lot").',
+            'Step 2 ,  Isolate (Offer a safe multiple-choice check): Give them permission to name the real worry ("Usually when teams pause here, it’s either budget timing, concern about how much internal time setup takes, or wanting more proof before showing partners. Which is closest?").',
+            'Step 3 ,  Listen & Tailor: Address only the blocker they actually point to.',
           ],
         },
         {
           heading: '5. Examples',
           paragraphs: [
-            'Watch how four writers respond when a warm prospect emails: "Thanks for the proposal—we’re going to hold off until next quarter."',
+            'Watch how four writers respond when a warm prospect emails: "Thanks for the proposal, we’re going to hold off until next quarter."',
           ],
           examples: [
             {
               tier: 'bad',
               label: 'Pushy Combat + Fake Urgency',
               context: 'Post-proposal follow-up email',
-              copy: 'Hold on—waiting until next quarter will cost you 3 months of lost leads! If you sign by Friday I can knock 20% off, otherwise rates go up next month!',
+              copy: 'Hold on, waiting until next quarter will cost you 3 months of lost leads! If you sign by Friday I can knock 20% off, otherwise rates go up next month!',
               analysis:
                 'Combative, manipulative, and ignores why they paused. Training prospects that stalling earns instant 20% discounts ruins credibility.',
             },
@@ -139,13 +139,13 @@ export const module08: Module = {
               context: 'Post-proposal follow-up email',
               copy: 'No problem at all! Totally understand. I’ll set a reminder to reach back out in three months. Have a great quarter!',
               analysis:
-                'Polite and non-pushy, yet misses an ethical chance to ask one calm question—and often masks a small fixable misunderstanding ("Wait, we thought setup took 6 weeks, not 3 days").',
+                'Polite and non-pushy, yet misses an ethical chance to ask one calm question, and often masks a small fixable misunderstanding ("Wait, we thought setup took 6 weeks, not 3 days").',
             },
             {
               tier: 'good',
               label: 'Calm Curiosity Question',
               context: 'Post-proposal follow-up email',
-              copy: 'Totally fair, Sam—appreciate the straight heads-up.\n\nJust so I don’t misread things for next quarter: is holding off mostly about bandwidth right now, or did something in the scope or pricing feel off?',
+              copy: 'Totally fair, Sam, appreciate the straight heads-up.\n\nJust so I don’t misread things for next quarter: is holding off mostly about bandwidth right now, or did something in the scope or pricing feel off?',
               analysis:
                 'Warm, respects their decision completely, and asks a clean low-pressure diagnostic question that often surfaces real fixable questions.',
             },
@@ -153,7 +153,7 @@ export const module08: Module = {
               tier: 'excellent',
               label: 'De-Escalated Safe Isolation',
               context: 'Post-proposal follow-up email',
-              copy: 'Totally understand, Sam—thanks for letting me know directly.\n\nNo pressure to change course at all. Purely so I know how to be useful later: when teams hit pause here, is it usually (a) timing/bandwidth this month, (b) budget fit, or (c) wanting lower upfront risk before committing?\n\nEither way, happy to check in next quarter—or clear up anything quick if it’s (c).',
+              copy: 'Totally understand, Sam, thanks for letting me know directly.\n\nNo pressure to change course at all. Purely so I know how to be useful later: when teams hit pause here, is it usually (a) timing/bandwidth this month, (b) budget fit, or (c) wanting lower upfront risk before committing?\n\nEither way, happy to check in next quarter, or clear up anything quick if it’s (c).',
               analysis:
                 'Brilliant psychological safety. Explicitly removes sales pressure first ("No pressure to change course"), normalises the three common worries so none feel embarrassing, and keeps the door effortlessly open.',
             },
@@ -175,13 +175,13 @@ export const module08: Module = {
               context: 'Sales situations (B2C high-ticket)',
               situation: 'A coaching lead says "I need to think about it" after reading your program outline.',
               application:
-                'Respond calmly: "Of course—it’s a real commitment. Usually ’thinking it over’ comes down to either weekly time available or wondering if it works for beginners. Which feels heavier on your mind?"',
+                'Respond calmly: "Of course, it’s a real commitment. Usually ’thinking it over’ comes down to either weekly time available or wondering if it works for beginners. Which feels heavier on your mind?"',
             },
             {
               context: 'Cold outreach',
               situation: 'Prospect replies "We already have a vendor."',
               application:
-                '"Good to hear you’re covered—always smart not to fix what isn’t broken. Out of curiosity, does your current team handle post-purchase retention flows too, or mostly weekly promos?"',
+                '"Good to hear you’re covered, always smart not to fix what isn’t broken. Out of curiosity, does your current team handle post-purchase retention flows too, or mostly weekly promos?"',
             },
           ],
         },
@@ -203,7 +203,7 @@ export const module08: Module = {
             'Follow the **Disarm–Surface–Solve Sequence** whenever a buyer hesitates:',
           ],
           checklist: [
-            'Disarm: Acknowledge their caution as smart and normal—zero argument.',
+            'Disarm: Acknowledge their caution as smart and normal, zero argument.',
             'Offer Safe Choices: List 2–3 plausible underlying worries (bandwidth, budget, proof/risk, stakeholder sign-off) so admitting the real one feels easy.',
             'Listen for the Risk Type: Identify whether the true fear is Financial, Time/Effort, Workflow Disruption, or Reputational.',
             'Address Only That Risk: Propose a calm adjustment (phased scope, done-for-you onboarding, partner summary) rather than a blind discount.',
@@ -276,7 +276,7 @@ export const module08: Module = {
         {
           id: 'kc-c1-8-1-1',
           question: 'Why is offering an immediate 20% discount when a prospect says "Let’s wait till next quarter" usually a mistake?',
-          selfCheckHint: 'You haven’t verified whether budget is the real blocker—often the stall hides time fear or partner scepticism, and discounting hurts credibility.',
+          selfCheckHint: 'You haven’t verified whether budget is the real blocker, often the stall hides time fear or partner scepticism, and discounting hurts credibility.',
         },
         {
           id: 'kc-c1-8-1-2',
@@ -293,7 +293,7 @@ export const module08: Module = {
         id: 'assign-c1-8-1',
         title: 'Diagnose Three Polite Stalls with Zero Pressure',
         instructions:
-          'Write calm, 3–4 sentence diagnostic email replies to each of these three polite stalls from warm B2B prospects:\n1. "Thanks for the demo—looks great, we’ll probably revisit this in Q4."\n2. "Appreciate the proposal. Let me think it over for a couple weeks."\n3. "Interesting idea, though we’re pretty happy with our current agency right now."\n\nFor each reply, state which of the 4 risk dimensions you suspect and how your diagnostic question surfaces it gently without arguing or discounting.',
+          'Write calm, 3–4 sentence diagnostic email replies to each of these three polite stalls from warm B2B prospects:\n1. "Thanks for the demo, looks great, we’ll probably revisit this in Q4."\n2. "Appreciate the proposal. Let me think it over for a couple weeks."\n3. "Interesting idea, though we’re pretty happy with our current agency right now."\n\nFor each reply, state which of the 4 risk dimensions you suspect and how your diagnostic question surfaces it gently without arguing or discounting.',
         deliverables: [
           '3 complete diagnostic email replies (3–4 sentences each).',
           '1–2 sentences beneath each naming the suspected risk and why your wording lowers defensiveness.',
@@ -316,14 +316,14 @@ export const module08: Module = {
       objectives: [
         'Respond effectively in writing to the five classic buying objections: Price, Timing, Trust, Need, and Authority.',
         'Use value comparison, scope adjustment, and champion enablement rather than knee-jerk discounting.',
-        'Know when an objection is a genuine disqualification—and exit gracefully.',
+        'Know when an objection is a genuine disqualification, and exit gracefully.',
       ],
       sections: [
         {
           heading: '1. What are we learning?',
           paragraphs: [
             'Once you diagnose what is truly stopping a buyer, you will almost always face one (or a blend) of five classic objections: **Price**, **Timing**, **Trust**, **Need**, or **Authority**.',
-            'In this lesson, you get clear, ethical playbooks for answering each of the five in emails and DMs—plus how to tell the difference between a solvable concern and an honest "not a fit".',
+            'In this lesson, you get clear, ethical playbooks for answering each of the five in emails and DMs, plus how to tell the difference between a solvable concern and an honest "not a fit".',
           ],
         },
         {
@@ -343,7 +343,7 @@ export const module08: Module = {
             'Timing Objection ("Not right now"): The perceived pain of acting *this month* feels larger than the pain of waiting.',
             'Trust Objection ("How do I know this works for us?"): Proof feels too distant, abstract, or risky.',
             'Need Objection ("We’re fine / already have something"): They don’t yet feel the gap between their status quo and a better alternative.',
-            'Authority Objection ("My boss / co-founder decides"): Your reader cannot—or feels unsafe to—make the pitch internally alone.',
+            'Authority Objection ("My boss / co-founder decides"): Your reader cannot, or feels unsafe to, make the pitch internally alone.',
           ],
         },
         {
@@ -355,7 +355,7 @@ export const module08: Module = {
             '1. Price -> Anchor Value or Adjust Scope (Never Blindly Discount): Compare cost calmly to the existing leak ("£2,500 once vs losing ~15 trial signups a month") OR trim deliverables cleanly ("We can remove the 4-week newsletter build and do just the core 3-email onboarding fix for £1,400").',
             '2. Timing -> Separate Effort from Delay Cost: Show how little time they need to invest ("Just 20 minutes from you; we draft the rest") OR agree cleanly on a concrete future trigger date ("If Q3 ends Sept 30, okay if I send a 2-line check-in Oct 7?").',
             '3. Trust -> Lower Risk + Peer Proof: Offer a bounded Phase 1 test, clear milestone sign-off, or a direct peer example matching their size.',
-            '4. Need -> Gentle Gap Question: Ask one respectful comparison question ("Makes sense—are your current welcome emails already driving repeat orders, or mainly acting as receipts?")—if they truly don’t need it, walk away cleanly.',
+            '4. Need -> Gentle Gap Question: Ask one respectful comparison question ("Makes sense, are your current welcome emails already driving repeat orders, or mainly acting as receipts?"), if they truly don’t need it, walk away cleanly.',
             '5. Authority -> Equip the Champion: Never bypass your contact aggressively. Write a 4-bullet forwardable summary (Problem, Solution, Investment, Risk Control) they can paste straight to their co-founder/CFO.',
           ],
         },
@@ -377,7 +377,7 @@ export const module08: Module = {
               tier: 'average',
               label: 'Weak Sympathy Without Tools',
               context: 'Email reply to a Head of Growth',
-              copy: 'I totally understand—a lot of founders feel burned by agencies. We’re really different though and care deeply about results! Let me know if he changes his mind.',
+              copy: 'I totally understand, a lot of founders feel burned by agencies. We’re really different though and care deeply about results! Let me know if he changes his mind.',
               analysis:
                 'Friendly, yet gives your champion zero logical evidence or low-risk structure to take back into the room.',
             },
@@ -385,7 +385,7 @@ export const module08: Module = {
               tier: 'good',
               label: 'Validates Co-Founder + Offers Phased Risk Control',
               context: 'Email reply to a Head of Growth',
-              copy: 'Honestly, your co-founder’s scepticism makes complete sense—plenty of agencies overpromise on retainers.\n\nInstead of a 6-month retainer, would he feel safer starting with just the single welcome sequence audit for £900? If the drafts don’t beat what you have, we stop there.',
+              copy: 'Honestly, your co-founder’s scepticism makes complete sense, plenty of agencies overpromise on retainers.\n\nInstead of a 6-month retainer, would he feel safer starting with just the single welcome sequence audit for £900? If the drafts don’t beat what you have, we stop there.',
               analysis:
                 'Smart move: aligns with the co-founder’s caution and shrinks risk into a small, verifiable Phase 1.',
             },
@@ -393,7 +393,7 @@ export const module08: Module = {
               tier: 'excellent',
               label: 'Aligns + Equips Champion with Forwardable Summary',
               context: 'Email reply to a Head of Growth',
-              copy: 'Your co-founder is right to be cautious—bad agency retainers are a real tax.\n\nRather than asking him to trust a big pitch, here are 3 bullets you can forward him directly:\n• Zero retainer: fixed £900 pilot rewriting just the 3-email trial welcome flow.\n• Zero heavy calls: 20 minutes from your team total; all assets yours to keep.\n• Clear benchmark: judge the live rewrite after 30 days before discussing anything ongoing.\n\nIf you’d like, I’m also happy to record a 2-minute Loom walking through our plan so he doesn’t have to sit on a sales call. Would that help?',
+              copy: 'Your co-founder is right to be cautious, bad agency retainers are a real tax.\n\nRather than asking him to trust a big pitch, here are 3 bullets you can forward him directly:\n• Zero retainer: fixed £900 pilot rewriting just the 3-email trial welcome flow.\n• Zero heavy calls: 20 minutes from your team total; all assets yours to keep.\n• Clear benchmark: judge the live rewrite after 30 days before discussing anything ongoing.\n\nIf you’d like, I’m also happy to record a 2-minute Loom walking through our plan so he doesn’t have to sit on a sales call. Would that help?',
               analysis:
                 'Text-book mastery. Respects the sceptical co-founder, packages a concrete risk-free pilot, writes copy ready to forward verbatim, and respects the co-founder’s calendar.',
             },
@@ -409,7 +409,7 @@ export const module08: Module = {
               context: 'Price objection (Freelance / Agency)',
               situation: 'Client says "We only budgeted £1,800, not £3,000."',
               application:
-                'Keep value intact by adjusting scope: "Got it—respect your £1,800 cap. To hit that cleanly without cutting quality, we can deliver the Homepage + Pricing Page now for £1,800 and leave the 5-email nurture sequence for Q4. Does that fit better?"',
+                'Keep value intact by adjusting scope: "Got it, respect your £1,800 cap. To hit that cleanly without cutting quality, we can deliver the Homepage + Pricing Page now for £1,800 and leave the 5-email nurture sequence for Q4. Does that fit better?"',
             },
             {
               context: 'Timing objection (SaaS)',
@@ -421,7 +421,7 @@ export const module08: Module = {
               context: 'Need objection (Service)',
               situation: 'Prospect says "Our intern already writes our newsletters."',
               application:
-                'Test gently once ("Awesome having in-house help—do they mostly handle updates, or lifecycle/cart flows too?"). If they are genuinely satisfied, wish them well cleanly.',
+                'Test gently once ("Awesome having in-house help, do they mostly handle updates, or lifecycle/cart flows too?"). If they are genuinely satisfied, wish them well cleanly.',
             },
           ],
         },
@@ -431,8 +431,8 @@ export const module08: Module = {
             'Avoid these common objection-handling errors:',
           ],
           bullets: [
-            'Cutting price while keeping full scope ("Fine, I’ll do the £3,000 package for £1,800")—teaches buyers your original price was inflated.',
-            'Arguing against a genuine Need disqualification—trying to convince someone with zero problem wastes everyone’s time.',
+            'Cutting price while keeping full scope ("Fine, I’ll do the £3,000 package for £1,800"), teaches buyers your original price was inflated.',
+            'Arguing against a genuine Need disqualification, trying to convince someone with zero problem wastes everyone’s time.',
             'Trying to go around your contact straight to their boss behind their back.',
             'Writing walls of defensive proof when a simple 3-bullet scope pilot solves the worry cleanly.',
           ],
@@ -443,7 +443,7 @@ export const module08: Module = {
             'Keep the **5-Objection Quick Matrix** handy during live negotiations:',
           ],
           checklist: [
-            'Price -> Compare to ongoing cost of inaction OR trim scope proportionally—never discount blindly.',
+            'Price -> Compare to ongoing cost of inaction OR trim scope proportionally, never discount blindly.',
             'Timing -> Check if "busy" = fear of setup effort (solve with done-for-you) OR real freeze (lock a clean follow-up date).',
             'Trust -> Shrink commitment into a bounded pilot / Phase 1 with clear ownership of deliverables.',
             'Need -> Ask 1 gentle gap question; accept true "not needed" gracefully.',
@@ -459,7 +459,7 @@ export const module08: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'Every objection is just an unanswered question about value, timing, trust, fit, or internal support. Answer the exact concern calmly—using scope flexibility, low-risk pilots, and forwardable clarity—without ever slipping into defensive pressure.',
+            'Every objection is just an unanswered question about value, timing, trust, fit, or internal support. Answer the exact concern calmly, using scope flexibility, low-risk pilots, and forwardable clarity, without ever slipping into defensive pressure.',
           ],
         },
       ],
@@ -468,7 +468,7 @@ export const module08: Module = {
           id: 'vb-c1-8-2-matrix',
           type: 'matrix-grid',
           title: 'The 5 Classic Objections: Weak Reflex vs. Strong Response',
-          caption: 'Stop defaulting to discounts or arguments—respond to the underlying imbalance.',
+          caption: 'Stop defaulting to discounts or arguments, respond to the underlying imbalance.',
           textSummary:
             'Grid contrasting weak reflexes vs strong written responses across Price, Timing, Trust, Need, and Authority objections.',
           xAxisLabel: 'Response Approach',
@@ -502,7 +502,7 @@ export const module08: Module = {
               rowIndex: 1,
               colIndex: 1,
               title: 'Low-Effort Setup or Locked Date',
-              summary: 'Show minimal hours needed—or agree on exact future check-in.',
+              summary: 'Show minimal hours needed, or agree on exact future check-in.',
               action: 'Respects real calendar constraints.',
               highlight: true,
             },
@@ -575,7 +575,7 @@ export const module08: Module = {
         id: 'assign-c1-8-2',
         title: 'Write Complete Written Responses to Three Classic Objections',
         instructions:
-          'Scenario: You pitched a £3,200 4-week email & landing page retention overhaul to a 20-person software company.\n\nWrite three separate calm, persuasive email replies (70–110 words each) handling:\n1. **Price Objection**: "£3,200 is above what we budgeted for Q3—can you do it for £2,000?" (Protect rate via scope trade-off or Phase 1—no blind discounting.)\n2. **Authority Objection**: "I like the plan, though our CEO hates outside consultants and wants to review this." (Write a forwardable champion-enabling email.)\n3. **Trust + Timing Objection**: "We got burned by a freelancer earlier this year and don’t have hours to manage someone right now."',
+          'Scenario: You pitched a £3,200 4-week email & landing page retention overhaul to a 20-person software company.\n\nWrite three separate calm, persuasive email replies (70–110 words each) handling:\n1. **Price Objection**: "£3,200 is above what we budgeted for Q3, can you do it for £2,000?" (Protect rate via scope trade-off or Phase 1, no blind discounting.)\n2. **Authority Objection**: "I like the plan, though our CEO hates outside consultants and wants to review this." (Write a forwardable champion-enabling email.)\n3. **Trust + Timing Objection**: "We got burned by a freelancer earlier this year and don’t have hours to manage someone right now."',
         deliverables: [
           '3 complete objection-handling emails (70–110 words each).',
           '1–2 sentences below each explaining the psychological principle applied.',
@@ -611,7 +611,7 @@ export const module08: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Many deals stall right after a friendly call because nobody defines a clear mutual next step—the email ends with "Let me know what you think!" and drifts into limbo for weeks. Meanwhile, unskilled negotiators make one-sided concessions ("Okay, I’ll throw in extra deliverables for free") that destroy both profit and respect.',
+            'Many deals stall right after a friendly call because nobody defines a clear mutual next step, the email ends with "Let me know what you think!" and drifts into limbo for weeks. Meanwhile, unskilled negotiators make one-sided concessions ("Okay, I’ll throw in extra deliverables for free") that destroy both profit and respect.',
             'Clear diagnostic writing, balanced negotiation, and decisive next-step framing close the gap between "good conversation" and "signed project".',
           ],
         },
@@ -634,8 +634,8 @@ export const module08: Module = {
           bullets: [
             '1. Diagnostic Question Pairs: Ask 1 current-state question + 1 impact question ("How are follow-ups handled after demos today?" + "Roughly how many good leads go quiet because reps run out of time?"). Keep it to 1–2 questions per email so replying stays light.',
             '2. "Give–Get" Negotiation Rule: Never grant a concession (lower price, faster rush delivery, split payment) without a clear, reasonable condition ("If we move kickoff to Monday and split payment 50/50, I can hold the pilot rate / deliver by the 20th").',
-            '3. Handling Hard Rejection with Class: ("We chose another vendor / passing completely") -> "Thanks for letting me know straight up, Maya—glad you found a good fit for the launch. Wishing the team a strong Q4, and shout anytime if priorities ever cross again." Dignity keeps future doors open.',
-            '4. Concrete Next-Step Framing: Replace "Let me know what you think" with a specific step + date ("If the Phase-1 scope looks solid, reply ’Go’ and I’ll send the 1-page agreement + Thursday kickoff link—or tell me which line needs tweaking.").',
+            '3. Handling Hard Rejection with Class: ("We chose another vendor / passing completely") -> "Thanks for letting me know straight up, Maya, glad you found a good fit for the launch. Wishing the team a strong Q4, and shout anytime if priorities ever cross again." Dignity keeps future doors open.',
+            '4. Concrete Next-Step Framing: Replace "Let me know what you think" with a specific step + date ("If the Phase-1 scope looks solid, reply ’Go’ and I’ll send the 1-page agreement + Thursday kickoff link, or tell me which line needs tweaking.").',
           ],
         },
         {
@@ -664,7 +664,7 @@ export const module08: Module = {
               tier: 'good',
               label: 'Clear Recap + Balanced Trade-Off + Defined Next Step',
               context: 'Negotiation reply after Alex asks for faster delivery',
-              copy: 'Hi Alex — glad the scope aligns.\n\nWe can definitely hit your October 18 launch date instead of the 28th. To make that compressed timeline work without cutting quality, we’d just need your team’s feedback on Draft 1 within 48 hours and signed kickoff by Thursday 2 PM.\n\nDoes that review turnaround feel realistic on your end?',
+              copy: 'Hi Alex ,  glad the scope aligns.\n\nWe can definitely hit your October 18 launch date instead of the 28th. To make that compressed timeline work without cutting quality, we’d just need your team’s feedback on Draft 1 within 48 hours and signed kickoff by Thursday 2 PM.\n\nDoes that review turnaround feel realistic on your end?',
               analysis:
                 'Text-book "Give–Get" negotiation: says yes warmly to the rush request while locking the exact client input needed to keep quality safe.',
             },
@@ -672,7 +672,7 @@ export const module08: Module = {
               tier: 'excellent',
               label: 'Diagnostic Recap + Zero-Friction Close',
               context: 'Post-discovery recap email',
-              copy: 'Hi Alex — thanks for walking through your trial funnel today.\n\nFrom what you shared, two leaks stood out: ~35% of signups stall before importing data, and fixing that before November’s campaign is top priority so ad spend doesn’t leak.\n\nAttached is the 1-page plan (£2,800 fixed, live in 14 days, 20 mins of your time total). If you’re happy with the scope, just reply "Approved" and I’ll send the invoice and Thursday kickoff slot—or let me know which detail to adjust.',
+              copy: 'Hi Alex ,  thanks for walking through your trial funnel today.\n\nFrom what you shared, two leaks stood out: ~35% of signups stall before importing data, and fixing that before November’s campaign is top priority so ad spend doesn’t leak.\n\nAttached is the 1-page plan (£2,800 fixed, live in 14 days, 20 mins of your time total). If you’re happy with the scope, just reply "Approved" and I’ll send the invoice and Thursday kickoff slot, or let me know which detail to adjust.',
               analysis:
                 'Combines client-stated pain and urgency, tiny effort framing, transparent fixed terms, and an effortless 1-word approval trigger ("Approved") with a safe tweak option.',
             },
@@ -694,13 +694,13 @@ export const module08: Module = {
               context: 'Client conversations (Scope Creep)',
               situation: 'A retainer client asks in Slack/email for two extra landing pages outside scope.',
               application:
-                '"Happy to take those two pages on—to keep Friday’s launch email on schedule, we can either swap out next week’s newsletter slot for them, or add them as a quick £650 sprint. Which works better?"',
+                '"Happy to take those two pages on, to keep Friday’s launch email on schedule, we can either swap out next week’s newsletter slot for them, or add them as a quick £650 sprint. Which works better?"',
             },
             {
               context: 'Sales situations (Graceful Rejection)',
               situation: 'Prospect chooses a cheaper competitor.',
               application:
-                '"Appreciate you closing the loop directly, Jordan—hope the rollout goes smoothly. If you ever want a second pair of eyes after launch, my inbox is always open." (Often brings boomerang clients back 4 months later.)',
+                '"Appreciate you closing the loop directly, Jordan, hope the rollout goes smoothly. If you ever want a second pair of eyes after launch, my inbox is always open." (Often brings boomerang clients back 4 months later.)',
             },
           ],
         },
@@ -713,7 +713,7 @@ export const module08: Module = {
             'Pre-emptively discounting before the client even raises an objection.',
             'Ending proposals with "Let me know your thoughts!" instead of proposing a concrete decision trigger.',
             'Accepting rush timelines or extra deliverables without asking for faster feedback or adjusted terms in return.',
-            'Getting snippy or ghosting when a prospect says no—professional exits protect your long-term reputation.',
+            'Getting snippy or ghosting when a prospect says no, professional exits protect your long-term reputation.',
           ],
         },
         {
@@ -725,7 +725,7 @@ export const module08: Module = {
             'Buyer’s Own Words: Did you recap the problem and urgency using what *they* told you?',
             'Diagnostic Clarity: If urgency feels fuzzy, did you ask 1 gentle impact question?',
             'Give–Get Rule: Does every concession (price, speed, terms) come with a clear, fair client commitment?',
-            'One-Tap Next Step: Is there an unmistakable way to say yes ("Reply Approved") or ask for an edit—without vague limbo?',
+            'One-Tap Next Step: Is there an unmistakable way to say yes ("Reply Approved") or ask for an edit, without vague limbo?',
           ],
         },
         {
@@ -790,7 +790,7 @@ export const module08: Module = {
         {
           id: 'kc-c1-8-3-2',
           question: 'What is the "Give–Get" rule in written negotiation?',
-          selfCheckHint: 'Never grant a price, timeline, or terms concession unilaterally—pair every "give" with a fair, clear "get" (like trimmed scope, faster review, or upfront payment).',
+          selfCheckHint: 'Never grant a price, timeline, or terms concession unilaterally, pair every "give" with a fair, clear "get" (like trimmed scope, faster review, or upfront payment).',
         },
         {
           id: 'kc-c1-8-3-3',
@@ -802,7 +802,7 @@ export const module08: Module = {
         id: 'assign-c1-8-3',
         title: 'Write a Proposal Recap, a Give–Get Negotiation Reply & a Classy Rejection Exit',
         instructions:
-          'Write three short, realistic sales emails (70–105 words each):\n1. **Post-Discovery Proposal Recap**: Summary using the prospect’s own stated pain, bounded terms, and a clear 1-word/easy next-step close.\n2. **Give–Get Negotiation Reply**: Prospect asks to cut the timeline in half OR split payments into 3 months—say yes conditionally using a fair "If–Then" trade-off.\n3. **Graceful Rejection Reply**: Prospect emails "We decided to go with another option this quarter." Write a dignified 3-sentence response that preserves long-term goodwill.',
+          'Write three short, realistic sales emails (70–105 words each):\n1. **Post-Discovery Proposal Recap**: Summary using the prospect’s own stated pain, bounded terms, and a clear 1-word/easy next-step close.\n2. **Give–Get Negotiation Reply**: Prospect asks to cut the timeline in half OR split payments into 3 months, say yes conditionally using a fair "If–Then" trade-off.\n3. **Graceful Rejection Reply**: Prospect emails "We decided to go with another option this quarter." Write a dignified 3-sentence response that preserves long-term goodwill.',
         deliverables: [
           '3 complete emails clearly labelled.',
           'Brief note identifying the "Give" and the "Get" in Email #2.',

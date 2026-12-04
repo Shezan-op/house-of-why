@@ -11,9 +11,9 @@ export const module03: Module = {
     title: 'The Multi-Format Content Desk: Four Modes, One Core Subject',
     personaRole: 'Senior Editorial Lead at an Independent Finance Publication',
     scenarioBrief:
-      'Your readers are self-employed designers and consultants struggling with irregular monthly income. You need to tackle one subject—"managing cash flow between client payouts"—across distinct content modes without sounding repetitive or salesy.',
+      'Your readers are self-employed designers and consultants struggling with irregular monthly income. You need to tackle one subject, "managing cash flow between client payouts", across distinct content modes without sounding repetitive or salesy.',
     constraints: [
-      'Write genuinely distinct openings and structures for each mode—do not just swap headings.',
+      'Write genuinely distinct openings and structures for each mode, do not just swap headings.',
       'Zero invented financial statistics.',
       'Teach clearly without lecturing.',
     ],
@@ -81,7 +81,7 @@ export const module03: Module = {
           ],
           bullets: [
             'Explainers & Beginner Guides: Answer "What is this, how does it work, and why should I care?" using plain analogies before specialized terms.',
-            'Tutorials & Step-by-Step How-Tos: Match prose order strictly to execution order—Prerequisites -> Numbered Actions (one action per step) -> Expected Output / Verification.',
+            'Tutorials & Step-by-Step How-Tos: Match prose order strictly to execution order, Prerequisites -> Numbered Actions (one action per step) -> Expected Output / Verification.',
             'Technical Explanations: Keep precision intact while clarifying cause-and-effect, constraints, and failure modes.',
             'Problem-Solving & Troubleshooting Guides: Organize by visible symptom ("If X happens -> likely cause -> exact fix"), mistake patterns, practical recommendations, and honest decision guides ("Choose Option A when... Choose Option B when...").',
           ],
@@ -103,7 +103,7 @@ export const module03: Module = {
             '2. Prerequisites First: List tools, permissions, or baseline terms up front.',
             '3. Actionable Steps: Start every step with a clear imperative verb + brief "why" + concrete example.',
             '4. Friction Warnings: Call out the exact mistake people commonly make at step 3.',
-            '5. Decision Matrix / Verification: Tell readers how to verify success—or how to pick between two valid paths.',
+            '5. Decision Matrix / Verification: Tell readers how to verify success, or how to pick between two valid paths.',
           ],
         },
         {
@@ -114,28 +114,28 @@ export const module03: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Vague Advice Disguised as Tutorial',
+              label: 'Bad ,  Vague Advice Disguised as Tutorial',
               copy: 'Backing up your data is critical in today’s digital landscape. Step 1: Choose a good backup solution. Step 2: Back up your important files regularly. Step 3: Stay protected on your trip.',
               analysis:
                 'Zero actionable instruction. A reader finishes knowing no more than when they clicked.',
             },
             {
               tier: 'average',
-              label: 'Average — Functional, Missing Edge Cases',
+              label: 'Average ,  Functional, Missing Edge Cases',
               copy: 'Plug in an external hard drive and turn on automatic backup in Settings. Wait until the progress bar finishes before unplugging. You can also use cloud storage for important folders.',
               analysis:
                 'Covers basics, yet skips verification, size limits, and the difference between local drives and cloud sync.',
             },
             {
               tier: 'good',
-              label: 'Good — Clear Prerequisites, Actions & Distinction',
-              copy: 'Before packing: grab an external SSD (or verify your cloud storage has enough free space). Note that Dropbox or iCloud Drive sync deletions—they are not true offline archives unless version history is enabled. Run one full local copy overnight and verify two random folders open cleanly before boarding.',
+              label: 'Good ,  Clear Prerequisites, Actions & Distinction',
+              copy: 'Before packing: grab an external SSD (or verify your cloud storage has enough free space). Note that Dropbox or iCloud Drive sync deletions, they are not true offline archives unless version history is enabled. Run one full local copy overnight and verify two random folders open cleanly before boarding.',
               analysis:
                 'Prevents a real beginner trap (confusing sync with backup) and builds in a concrete verification step.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Empathy, Decision Clarity & Troubleshooting Built In',
+              label: 'Excellent ,  Empathy, Decision Clarity & Troubleshooting Built In',
               copy: 'This 20-minute pre-flight check protects you if a bag goes missing or airport security drops your laptop. Pick one rule: keep one copy offline (an encrypted SSD left at home) plus your active cloud folder. Why? Cloud sync mirrors accidental deletions; an offline drive does not. Step 1: Check free space... Step 2: Run the copy and open three recent client files on the drive to confirm they are not corrupted shortcuts.',
               analysis:
                 'Clarifies stakes without fearmongering, explains why the rule exists, and gives an unmistakable physical verification check.',
@@ -185,7 +185,7 @@ export const module03: Module = {
             'Use this 5-step Teaching Test before publishing any guide or tutorial:',
           ],
           checklist: [
-            'Walk through your own steps literally—did you skip any "obvious" click or assumption?',
+            'Walk through your own steps literally, did you skip any "obvious" click or assumption?',
             'Check every step starts with a concrete action verb.',
             'Insert at least one "Common Pitfall / If this fails..." note at the trickiest stage.',
             'Translate every specialist term on first use.',
@@ -254,13 +254,13 @@ export const module03: Module = {
           id: 'kc-c2-m3-l1-2',
           question: 'Why should troubleshooting warnings sit before a risky step rather than at the bottom of an article?',
           selfCheckHint:
-            'Think about execution order—readers act step-by-step and hit the mistake before reaching the footer.',
+            'Think about execution order, readers act step-by-step and hit the mistake before reaching the footer.',
         },
         {
           id: 'kc-c2-m3-l1-3',
           question: 'What makes a Decision Guide trustworthy compared to a disguised sales pitch?',
           selfCheckHint:
-            'Honest boundary conditions showing who should choose the alternative—or walk away.',
+            'Honest boundary conditions showing who should choose the alternative, or walk away.',
         },
       ],
       assignment: {
@@ -319,7 +319,7 @@ export const module03: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Busy professionals drown in updates yet starve for clarity. Most "industry news" blogs merely rewrite press releases with zero context, or cherry-pick a dramatic chart without checking who funded the study or how small the sample was.',
-            'A writer who can distill complex reports and breaking changes accurately—stating clearly what is known, what is uncertain, and who it actually affects—becomes a reader’s first stop.',
+            'A writer who can distill complex reports and breaking changes accurately, stating clearly what is known, what is uncertain, and who it actually affects, becomes a reader’s first stop.',
           ],
         },
         {
@@ -336,7 +336,7 @@ export const module03: Module = {
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Human brains suffer from salience bias and headline illusions—we overweight dramatic anomalies ("100% surge!") and ignore base rates ("up from 2 cases to 4"). Responsible informational writers protect readers from false panic by anchoring percentages in real denominators and time horizons.',
+            'Human brains suffer from salience bias and headline illusions, we overweight dramatic anomalies ("100% surge!") and ignore base rates ("up from 2 cases to 4"). Responsible informational writers protect readers from false panic by anchoring percentages in real denominators and time horizons.',
           ],
         },
         {
@@ -359,28 +359,28 @@ export const module03: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Panic Clickbait & Missing Facts',
+              label: 'Bad ,  Panic Clickbait & Missing Facts',
               copy: 'Email marketing is officially broken! New tech rules mean most business emails will vanish into spam folders forever unless you buy an expensive new platform immediately.',
               analysis:
                 'Exaggerates panic, omits what actually changed, and pushes fear without factual substance.',
             },
             {
               tier: 'average',
-              label: 'Average — Dry Press Release Recap',
+              label: 'Average ,  Dry Press Release Recap',
               copy: 'Major email providers announced updated sender requirements regarding SPF, DKIM, DMARC, and unsubscribe links. Businesses sending bulk messages are encouraged to review their DNS configuration.',
               analysis:
                 'Factual, yet gives zero operational clarity on *who* qualifies as a bulk sender or what happens first.',
             },
             {
               tier: 'good',
-              label: 'Good — Structured Signal + Audience Filter',
+              label: 'Good ,  Structured Signal + Audience Filter',
               copy: 'If your business sends promotional campaigns or bulk notifications, inbox providers now expect three basics: SPF/DKIM authentication, a published DMARC record, and visible one-click unsubscribe headers. Casual 1-to-1 personal emails are unaffected, but marketing teams should audit DNS records this week.',
               analysis:
                 'Filters who cares vs. who does not, states exact technical items clearly, and gives calm next steps.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Inverted Pyramid + Caveats + Operational Checklist',
+              label: 'Excellent ,  Inverted Pyramid + Caveats + Operational Checklist',
               copy: 'Bulk email senders face stricter inbox enforcement: missing DMARC records, broken one-click unsubscribe links, or elevated spam complaints now risk delivery throttling. Who this hits: teams sending high-volume marketing or automated alerts (small 1-to-1 replies remain outside bulk thresholds). Start with three verifiable checks: confirm domain alignment in your ESP, publish a basic `p=none` DMARC monitoring record first so valid mail isn’t blocked accidentally, and prune inactive subscribers.',
               analysis:
                 'Leads with exact stakes, separates affected vs. unaffected readers, avoids fake panic numbers, and gives safe staged implementation advice.',
@@ -433,7 +433,7 @@ export const module03: Module = {
             'Confirm every number, date, and policy rule directly against the primary announcement or study.',
             'Put the core news/finding in paragraph one (Inverted Pyramid).',
             'State sample, scope, or affected audience boundaries explicitly.',
-            'Check for causal overreach—replace "proves" with "suggests" or "associates with" where appropriate.',
+            'Check for causal overreach, replace "proves" with "suggests" or "associates with" where appropriate.',
             'Include a clear "Last verified / Source" attribution.',
           ],
         },
@@ -446,7 +446,7 @@ export const module03: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Informational writing wins loyalty through accuracy, context, and restraint. Lead with verified signal, state caveats cleanly, and tell readers plainly whether—and how—a development affects them.',
+            'Informational writing wins loyalty through accuracy, context, and restraint. Lead with verified signal, state caveats cleanly, and tell readers plainly whether, and how, a development affects them.',
           ],
         },
       ],
@@ -515,7 +515,7 @@ export const module03: Module = {
         id: 'assign-c2-m3-l2',
         title: 'Inverted-Pyramid Industry Briefing',
         instructions:
-          'Choose a real, verifiable platform, workplace, or technology update you know accurately (or summarize an official public policy/product documentation page you actually inspect—do NOT invent stats). Write a 240–320 word Informational Briefing using the Inverted Pyramid + Context structure: Core Signal -> Who It Affects / Who It Doesn’t -> Verified Mechanics -> 3-Step Practical Action List.',
+          'Choose a real, verifiable platform, workplace, or technology update you know accurately (or summarize an official public policy/product documentation page you actually inspect, do NOT invent stats). Write a 240–320 word Informational Briefing using the Inverted Pyramid + Context structure: Core Signal -> Who It Affects / Who It Doesn’t -> Verified Mechanics -> 3-Step Practical Action List.',
         deliverables: [
           '240–320 word informational briefing with named primary source',
           'Explicit scope/caveat sentence preventing misinterpretation',
@@ -560,7 +560,7 @@ export const module03: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Not every piece of writing teaches a technical checklist or summarizes news. Some of the most shared, loyalty-building content inspires action, earns a genuine smile, or sparks real conversation inside a community.',
-            'Here we examine motivational writing, personal development reflections, career and transformation stories, humorous and observational writing, and interactive or community-driven posts—without ever sounding corny, fake, or desperate for likes.',
+            'Here we examine motivational writing, personal development reflections, career and transformation stories, humorous and observational writing, and interactive or community-driven posts, without ever sounding corny, fake, or desperate for likes.',
           ],
         },
         {
@@ -573,7 +573,7 @@ export const module03: Module = {
         {
           heading: '3. How does it work?',
           paragraphs: [
-            'Grounded Inspirational Content earns emotion through specificity and cost, not slogans. Show the exact doubt, embarrassing false start, or quiet decision behind a career shift or lesson from experience—never preach from a pedestal.',
+            'Grounded Inspirational Content earns emotion through specificity and cost, not slogans. Show the exact doubt, embarrassing false start, or quiet decision behind a career shift or lesson from experience, never preach from a pedestal.',
             'Humour and Entertainment in professional writing rarely come from telling setup-punchline jokes. They come from Recognition (naming tiny absurdities everyone silently notices), Understatement, and Sharp Contrast between grand expectations and messy Tuesday reality.',
             'Community & Engagement Content succeeds when you invite real stories or nuanced choices ("Which constraint slows your team down more: unclear scope or slow approvals?") rather than cheap engagement bait ("Comment YES if you agree!").',
           ],
@@ -582,7 +582,7 @@ export const module03: Module = {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
             'People share inspirational and relatable writing because of social identity and emotional validation: "Yes! Someone finally put that exact feeling into words."',
-            'Generic motivational posters trigger psychological reactance—our brain detects manipulation when someone lectures us with unearned optimism. Honest reflection ("I nearly quit in month four because I misunderstood X") invites empathy and self-reflection instead.',
+            'Generic motivational posters trigger psychological reactance, our brain detects manipulation when someone lectures us with unearned optimism. Honest reflection ("I nearly quit in month four because I misunderstood X") invites empathy and self-reflection instead.',
           ],
         },
         {
@@ -604,29 +604,29 @@ export const module03: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Hollow Motivational Clichés & Fake Energy',
-              copy: 'Stop doubting yourself!! Every master was once a beginner!! Rise and grind today, champions—your breakthrough is right around the corner! Drop a 🔥 if you are ready!',
+              label: 'Bad ,  Hollow Motivational Clichés & Fake Energy',
+              copy: 'Stop doubting yourself!! Every master was once a beginner!! Rise and grind today, champions, your breakthrough is right around the corner! Drop a 🔥 if you are ready!',
               analysis:
                 'Pure poster-slogan noise. Zero lived experience, zero insight, and blatant engagement bait.',
             },
             {
               tier: 'average',
-              label: 'Average — True, Yet Broad and Forgettable',
-              copy: 'My first year freelancing was harder than I expected because finding clients takes patience. Do not give up if month one feels slow—things improve as your network grows.',
+              label: 'Average ,  True, Yet Broad and Forgettable',
+              copy: 'My first year freelancing was harder than I expected because finding clients takes patience. Do not give up if month one feels slow, things improve as your network grows.',
               analysis:
                 'Polite and honest, yet abstract ("things improve", "takes patience") with nothing vivid to picture.',
             },
             {
               tier: 'good',
-              label: 'Good — Specific Detail + Honest Vulnerability',
-              copy: 'Nobody told me the hardest part of year one freelancing is not doing the client work—it is finishing a project on Wednesday afternoon and realizing your calendar for next Tuesday is completely blank. That quiet panic teaches you to market while you are busy.',
+              label: 'Good ,  Specific Detail + Honest Vulnerability',
+              copy: 'Nobody told me the hardest part of year one freelancing is not doing the client work, it is finishing a project on Wednesday afternoon and realizing your calendar for next Tuesday is completely blank. That quiet panic teaches you to market while you are busy.',
               analysis:
                 'Immediate emotional recognition ("calendar for next Tuesday is blank") paired with a sharp, practical takeaway.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Observational Wit + Grounded Encouragement + Real Prompt',
-              copy: 'Year one freelancing is 30% craft, 30% invoicing, and 40% staring at a silent inbox wondering if everyone in your industry simultaneously went on vacation. The turning point for me was not a mindset quote—it was tracking outreach on paper so quiet weeks felt like a solvable pipeline task, not a personal verdict. What surprised you most in your first year out on your own?',
+              label: 'Excellent ,  Observational Wit + Grounded Encouragement + Real Prompt',
+              copy: 'Year one freelancing is 30% craft, 30% invoicing, and 40% staring at a silent inbox wondering if everyone in your industry simultaneously went on vacation. The turning point for me was not a mindset quote, it was tracking outreach on paper so quiet weeks felt like a solvable pipeline task, not a personal verdict. What surprised you most in your first year out on your own?',
               analysis:
                 'Uses the Rule of Three for warm observational wit, avoids preachy slogans, gives a grounded practical shift, and closes with an open prompt readers genuinely want to answer.',
             },
@@ -676,7 +676,7 @@ export const module03: Module = {
           ],
           checklist: [
             'Cut every generic motivational phrase ("never give up", "believe in yourself") and replace it with a concrete scene or action.',
-            'Verify the story or observation is 100% honest—no exaggerated stakes.',
+            'Verify the story or observation is 100% honest, no exaggerated stakes.',
             'Test humour aloud: does it punch with shared reality, never down at readers?',
             'Ensure the insight serves the reader’s life, not your own ego.',
             'If asking a community question, make sure you would genuinely enjoy answering it.',
@@ -818,9 +818,9 @@ export const module03: Module = {
           ],
           bullets: [
             'Expert Commentary: Explain the invisible incentive or structural bottleneck behind a surface symptom.',
-            'Contrarian Perspectives: Use Steelman-Then-Refute—state the best case for the popular rule first, then prove precisely where it breaks.',
+            'Contrarian Perspectives: Use Steelman-Then-Refute, state the best case for the popular rule first, then prove precisely where it breaks.',
             'Conditional Predictions: Avoid sweeping fortune-telling; map "If driver A continues while constraint B holds, expect shift C."',
-            'Original Frameworks: Codify a repeating 3–4 part pattern from real experience into a clear diagnostic tool—not cute alliteration.',
+            'Original Frameworks: Codify a repeating 3–4 part pattern from real experience into a clear diagnostic tool, not cute alliteration.',
           ],
         },
         {
@@ -847,29 +847,29 @@ export const module03: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Empty Loud Hot Take',
-              copy: 'If you hide your pricing on your website, you are basically scamming prospects! Always show prices—no exceptions ever!',
+              label: 'Bad ,  Empty Loud Hot Take',
+              copy: 'If you hide your pricing on your website, you are basically scamming prospects! Always show prices, no exceptions ever!',
               analysis:
                 'Dogmatic, ignores real custom-enterprise contexts, and alienates thoughtful buyers.',
             },
             {
               tier: 'average',
-              label: 'Average — Fence-Sitting Summary',
+              label: 'Average ,  Fence-Sitting Summary',
               copy: 'Showing pricing has pros and cons. It builds transparency, though custom projects vary. Businesses should test what works best for them.',
               analysis:
                 'Technically fair, yet offers zero decisive guidance or insight.',
             },
             {
               tier: 'good',
-              label: 'Good — Experience-Based Trade-Off',
-              copy: 'Most agencies avoid listing prices because scopes vary—yet silence forces tire-kickers onto discovery calls. Even publishing realistic starting ranges ("Retainers begin at $4,500/month") filters mismatched leads without locking you into rigid fixed fees.',
+              label: 'Good ,  Experience-Based Trade-Off',
+              copy: 'Most agencies avoid listing prices because scopes vary, yet silence forces tire-kickers onto discovery calls. Even publishing realistic starting ranges ("Retainers begin at $4,500/month") filters mismatched leads without locking you into rigid fixed fees.',
               analysis:
                 'Respects the real objection ("scopes vary") and offers a practical middle mechanism.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Steelman + Diagnostic Framework',
-              copy: 'Hiding pricing makes sense in true custom engineering where two projects rarely share components. Elsewhere, "Contact us for a quote" usually masks fear of sticker shock—and burns hours on unqualified calls. Use the 3-Tier Price Anchor Rule: publish exact fees for productized audits, publish starting floors for custom retainers, and hide pricing only when variables genuinely span 10x.',
+              label: 'Excellent ,  Steelman + Diagnostic Framework',
+              copy: 'Hiding pricing makes sense in true custom engineering where two projects rarely share components. Elsewhere, "Contact us for a quote" usually masks fear of sticker shock, and burns hours on unqualified calls. Use the 3-Tier Price Anchor Rule: publish exact fees for productized audits, publish starting floors for custom retainers, and hide pricing only when variables genuinely span 10x.',
               analysis:
                 'Steelmans when hiding prices works, names the real hidden friction, and delivers an immediately usable 3-condition framework.',
             },
@@ -934,7 +934,7 @@ export const module03: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'True authority is calm, diagnostic, and honest about limits. Steelman smart opposing views, expose hidden incentives, and build frameworks that genuinely help readers decide—not buzzwords that merely decorate slides.',
+            'True authority is calm, diagnostic, and honest about limits. Steelman smart opposing views, expose hidden incentives, and build frameworks that genuinely help readers decide, not buzzwords that merely decorate slides.',
           ],
         },
       ],
