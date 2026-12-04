@@ -11,9 +11,9 @@ export const module02: Module = {
     title: 'Turning Raw Reviews & Competitor Ads into Ad Messaging',
     personaRole: 'Junior Performance Copywriter on a D2C Sleep Supplement Launch',
     scenarioBrief:
-      'You are launching Magnesium Calm, a non-melatonin evening drink mix. You have three real review snippets from competitors: (A) "Melatonin leaves me groggy until noon." (B) "I don’t have trouble falling asleep—I wake up at 3 AM staring at the ceiling." (C) "Tastes like chalky medicine, couldn’t finish the tub." Competitor ads all say "Deep Sleep Guaranteed. Clinically Formulated."',
+      'You are launching Magnesium Calm, a non-melatonin evening drink mix. You have three real review snippets from competitors: (A) "Melatonin leaves me groggy until noon." (B) "I don’t have trouble falling asleep, I wake up at 3 AM staring at the ceiling." (C) "Tastes like chalky medicine, couldn’t finish the tub." Competitor ads all say "Deep Sleep Guaranteed. Clinically Formulated."',
     constraints: [
-      'Use only actual buyer words and pains from the brief—no invented statistics.',
+      'Use only actual buyer words and pains from the brief, no invented statistics.',
       'Differentiate directly against the generic competitor positioning.',
       'Ensure strict message match between ad hook and landing promise.',
     ],
@@ -73,7 +73,7 @@ export const module02: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Copywriters rarely run out of talent; they run out of research. When you invent customer problems from a blank desk, your ads sound polished, stiff, and slightly off-key.',
-            'Using real VoC phrasing creates instant recognition—the reader thinks, "How did they describe my Tuesday morning so accurately?"',
+            'Using real VoC phrasing creates instant recognition, the reader thinks, "How did they describe my Tuesday morning so accurately?"',
           ],
         },
         {
@@ -87,7 +87,7 @@ export const module02: Module = {
           heading: '4. Psychology behind it',
           paragraphs: [
             'Buyers rarely purchase features in isolation; they buy relief from friction, protection of status, or movement toward a desired identity.',
-            'When an ad uses the buyer’s own vocabulary rather than internal company jargon, fluency increases—the brain processes the message effortlessly and feels a stronger sense of personal fit.',
+            'When an ad uses the buyer’s own vocabulary rather than internal company jargon, fluency increases, the brain processes the message effortlessly and feels a stronger sense of personal fit.',
           ],
         },
         {
@@ -120,7 +120,7 @@ export const module02: Module = {
               label: 'Good Example (VoC-Driven ICP)',
               copy: 'Trigger: Losing paper fuel receipts in the truck and spending Sunday night sorting bank statements. Exact VoC: "I hate doing paperwork at 9 PM after being on site all day."',
               analysis:
-                'Captures the real setting, time of day, and emotional frustration—giving the copywriter immediate hooks and visuals.',
+                'Captures the real setting, time of day, and emotional frustration, giving the copywriter immediate hooks and visuals.',
             },
           ],
         },
@@ -234,7 +234,7 @@ export const module02: Module = {
               customerThought: 'Can I test this without entering a credit card?',
               emotion: 'Cautious interest',
               frictionPoint: 'Fear of getting locked into another subscription',
-              opportunity: 'Pair CTA with "Try 14 days free—no card needed"',
+              opportunity: 'Pair CTA with "Try 14 days free, no card needed"',
             },
           ],
         },
@@ -288,7 +288,7 @@ export const module02: Module = {
         {
           heading: '1. What is it?',
           paragraphs: [
-            'Buying objections are the specific doubts—around price, trust, timing, effort, or personal fit—that stop an interested reader from clicking or buying.',
+            'Buying objections are the specific doubts, around price, trust, timing, effort, or personal fit, that stop an interested reader from clicking or buying.',
             'Competitor ad research examines active ads in tools like the Meta Ad Library, TikTok Creative Center, and Google Ads Transparency Center to see what promises, formats, and hooks competitors repeat over months.',
             'Message match is the alignment between what your ad promises and what your landing page immediately confirms above the fold.',
           ],
@@ -303,7 +303,7 @@ export const module02: Module = {
         {
           heading: '3. How does it work?',
           paragraphs: [
-            'When researching competitor ads, look at longevity first: ads running for 60+ days usually survive because they clear performance benchmarks. Catalog their main hook types, visual formats, and landing pages—then note what they leave unsaid.',
+            'When researching competitor ads, look at longevity first: ads running for 60+ days usually survive because they clear performance benchmarks. Catalog their main hook types, visual formats, and landing pages, then note what they leave unsaid.',
             'Next, list the top 4 objections your audience raises and build answers right into your primary text, visual proof, and landing page hero.',
           ],
         },
@@ -341,7 +341,7 @@ export const module02: Module = {
             {
               tier: 'good',
               label: 'Good Example (Tight Message Match)',
-              copy: 'Ad Headline: "Install Live Support in 5 Minutes." -> Landing Page H1: "Add Live Support to Your Site in 5 Minutes—No Developer Required."',
+              copy: 'Ad Headline: "Install Live Support in 5 Minutes." -> Landing Page H1: "Add Live Support to Your Site in 5 Minutes, No Developer Required."',
               analysis:
                 'Confirms the promise immediately, reinforces the "no developer" objection handler, and keeps momentum intact.',
             },
@@ -358,7 +358,7 @@ export const module02: Module = {
               situation:
                 'By reading competitor comment sections and reviews, you notice prospects complain that "you only talk to bots until tax week."',
               application:
-                'Instead of copying "Stress-Free Taxes," you build an angle around "A dedicated human bookkeeper you can message by name—not a ticket queue."',
+                'Instead of copying "Stress-Free Taxes," you build an angle around "A dedicated human bookkeeper you can message by name, not a ticket queue."',
             },
           ],
         },
@@ -431,7 +431,7 @@ export const module02: Module = {
           },
           after: {
             label: 'Locked Match',
-            content: 'Ad: "Remove filler words from your podcast in 1 click" -> Page H1: "Cut Every ‘Um’ and Awkward Pause in 1 Click—Upload a Sample Track"',
+            content: 'Ad: "Remove filler words from your podcast in 1 click" -> Page H1: "Cut Every ‘Um’ and Awkward Pause in 1 Click, Upload a Sample Track"',
             notes: ['Echoes exact ad promise', 'Includes immediate, low-friction next step'],
           },
         },

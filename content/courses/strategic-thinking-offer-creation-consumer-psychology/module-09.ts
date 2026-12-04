@@ -77,22 +77,22 @@ export const module09: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Most beginners think "building a good product" or "having a useful skill" is enough—and if it does not sell, they slap a 20% discount coupon on top and call that an offer. In reality, a Product is only the raw engine. An Offer is the entire vehicle, steering wheel, warranty, fuel guide, and price tag wrapped around that engine so a real human can use it safely.',
-            'In this lesson, you will learn the exact difference between a product, a service, a feature, a promotion, and a true commercial Offer—and how to build offers that balance buyer desire with delivery feasibility and profit.',
+            'Most beginners think "building a good product" or "having a useful skill" is enough, and if it does not sell, they slap a 20% discount coupon on top and call that an offer. In reality, a Product is only the raw engine. An Offer is the entire vehicle, steering wheel, warranty, fuel guide, and price tag wrapped around that engine so a real human can use it safely.',
+            'In this lesson, you will learn the exact difference between a product, a service, a feature, a promotion, and a true commercial Offer, and how to build offers that balance buyer desire with delivery feasibility and profit.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Two coaches or two software companies can deliver the exact same underlying skill or tool, yet one scrapes by at commodity pricing while the other commands 3x margins with a waitlist. Almost always, the difference lives in the Offer architecture—how clearly the outcome is framed, how smoothly friction is removed, and how fairly risk is handled.',
+            'Two coaches or two software companies can deliver the exact same underlying skill or tool, yet one scrapes by at commodity pricing while the other commands 3x margins with a waitlist. Almost always, the difference lives in the Offer architecture, how clearly the outcome is framed, how smoothly friction is removed, and how fairly risk is handled.',
           ],
         },
         {
           heading: '3. Core concepts',
           paragraphs: ['Distinguish every foundational building block cleanly:'],
           bullets: [
-            'Product vs. Service vs. Feature vs. Promotion vs. Offer: A Product/Service is what you make or perform; a Feature is a technical attribute; a Promotion is a temporary price/perk incentive; an Offer is the complete commercial promise—Who it is for, Desired Outcome, Deliverables, Terms, Price, and Risk Reversal.',
-            'Core Value Proposition (UVP / USP): The clear, credible reason a specific buyer chooses your solution over alternatives and "doing nothing"—combining Outcome + Differentiation + Proof.',
+            'Product vs. Service vs. Feature vs. Promotion vs. Offer: A Product/Service is what you make or perform; a Feature is a technical attribute; a Promotion is a temporary price/perk incentive; an Offer is the complete commercial promise, Who it is for, Desired Outcome, Deliverables, Terms, Price, and Risk Reversal.',
+            'Core Value Proposition (UVP / USP): The clear, credible reason a specific buyer chooses your solution over alternatives and "doing nothing", combining Outcome + Differentiation + Proof.',
             'Customer Outcome & Desired Transformation: Where the buyer starts (painful messy Before) -> Where they arrive (measurable, calmer After).',
             'Problem-Solution Fit vs. Offer-Market Fit: Problem-Solution Fit proves the mechanism works; Offer-Market Fit proves buyers willingly accept your specific price, terms, messaging, and delivery packaging at profitable acquisition costs.',
             'Offer Clarity & Relevance: Can the right prospect grasp what they get, what it replaces, and why it fits them in under 10 seconds?',
@@ -110,7 +110,7 @@ export const module09: Module = {
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Notice how a bare product forces buyers to do hard mental translation: "Okay, I get 4 hours of accounting—does that include fixing last year’s messy receipts, or will they charge surprise hourly fees? Will my staff need to manage it?" Every unanswered question lowers Perceived Value and inflates Perceived Effort.',
+            'Notice how a bare product forces buyers to do hard mental translation: "Okay, I get 4 hours of accounting, does that include fixing last year’s messy receipts, or will they charge surprise hourly fees? Will my staff need to manage it?" Every unanswered question lowers Perceived Value and inflates Perceived Effort.',
             'A well-engineered Offer answers those silent doubts before they turn into "I will think about it."',
           ],
         },
@@ -128,7 +128,7 @@ export const module09: Module = {
               context: 'Everyday example',
               situation: 'Selling a loose $18 bag of coffee beans vs. a "Weekend Pour-Over Starter Kit."',
               application:
-                'Kit pairs pre-weighed fresh beans + 20 paper filters + 3-step brew temperature card for $28—higher margin and vastly better morning outcome for beginners.',
+                'Kit pairs pre-weighed fresh beans + 20 paper filters + 3-step brew temperature card for $28, higher margin and vastly better morning outcome for beginners.',
             },
             {
               context: 'Consumer example',
@@ -146,7 +146,7 @@ export const module09: Module = {
               context: 'Advanced professional example',
               situation: 'An enterprise AI search API competing on raw token latency vs. "SOC2-Ready Internal Support Copilot Launch Package."',
               application:
-                'Bundles API access with pre-built connector templates, PII redaction guardrails, and 30-day pilot governance—unlocking enterprise procurement fast.',
+                'Bundles API access with pre-built connector templates, PII redaction guardrails, and 30-day pilot governance, unlocking enterprise procurement fast.',
             },
           ],
         },
@@ -156,7 +156,7 @@ export const module09: Module = {
           examples: [
             {
               tier: 'incorrect',
-              label: 'Incorrect Application — Bare Skill + Random Discount',
+              label: 'Incorrect Application ,  Bare Skill + Random Discount',
               context: 'Freelance copywriter outreach.',
               copy: '"I write blogs, emails, and landing pages for $60/hour. Book this week for 25% off!"',
               analysis:
@@ -164,7 +164,7 @@ export const module09: Module = {
             },
             {
               tier: 'average',
-              label: 'Average Application — Vague Benefit Slogan',
+              label: 'Average Application ,  Vague Benefit Slogan',
               context: 'Copywriting agency homepage.',
               copy: '"High-converting copywriting that grows your brand and boosts sales fast!"',
               analysis:
@@ -172,9 +172,9 @@ export const module09: Module = {
             },
             {
               tier: 'effective',
-              label: 'Effective Application — Complete Outcome-Anchored Offer',
+              label: 'Effective Application ,  Complete Outcome-Anchored Offer',
               context: 'B2B SaaS conversion specialist.',
-              copy: '"10-Day Trial-to-Paid Onboarding Email & Empty-State Rewrite for Seed/Series-A SaaS ($3,200 flat). Includes session-drop audit, 7 lifecycle emails, in-app Day-1 prompts, and 2 revision passes—zero ongoing retainer required."',
+              copy: '"10-Day Trial-to-Paid Onboarding Email & Empty-State Rewrite for Seed/Series-A SaaS ($3,200 flat). Includes session-drop audit, 7 lifecycle emails, in-app Day-1 prompts, and 2 revision passes, zero ongoing retainer required."',
               analysis:
                 'Crisp ICP, sharp outcome, exact deliverables, clear timeline, and clean zero-lock-in terms.',
             },
@@ -190,7 +190,7 @@ export const module09: Module = {
           heading: '10. Common mistakes',
           paragraphs: ['Watch for these foundational offer traps:'],
           bullets: [
-            'Equating "Offer" with "Discount Coupon"—discounts are promotions, not value architecture.',
+            'Equating "Offer" with "Discount Coupon", discounts are promotions, not value architecture.',
             'Promising vague transformations ("10x your life") instead of concrete, believable milestones.',
             'Ignoring Actual Value: slick packaging that disappoints during delivery poisons repeat business permanently.',
           ],
@@ -213,7 +213,7 @@ export const module09: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Customers rarely buy raw features or loose hours—they buy clear, believable, low-friction outcomes. Turn products into structured offers that align perceived clarity, actual delivery excellence, and sustainable margins.',
+            'Customers rarely buy raw features or loose hours, they buy clear, believable, low-friction outcomes. Turn products into structured offers that align perceived clarity, actual delivery excellence, and sustainable margins.',
           ],
         },
       ],
@@ -352,7 +352,7 @@ export const module09: Module = {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
             'A smart Downsell saves relationships that hard-selling would lose: instead of pressuring a cautious $1,000-budget prospect into a $6,000 retainer, offering a $1,200 Productised Audit delivers real value today and builds the trust that converts them into a $6,000 client next quarter.',
-            'Meanwhile, separating optional Add-ons prevents bloating the Core price for buyers who do not want extras—protecting both simplicity and gross margin.',
+            'Meanwhile, separating optional Add-ons prevents bloating the Core price for buyers who do not want extras, protecting both simplicity and gross margin.',
           ],
         },
         {
@@ -397,7 +397,7 @@ export const module09: Module = {
           examples: [
             {
               tier: 'incorrect',
-              label: 'Incorrect Application — Kitchen-Sink Bloat + Pushy Upsell',
+              label: 'Incorrect Application ,  Kitchen-Sink Bloat + Pushy Upsell',
               context: 'Video studio pitch.',
               copy: '"$8,000 Custom Video Package + 12 unrelated stock-music packs + mystery e-book! Say no? Okay here is a chaotic 5-popup discount downsell!"',
               analysis:
@@ -405,7 +405,7 @@ export const module09: Module = {
             },
             {
               tier: 'average',
-              label: 'Average Application — Single Rigid Quote',
+              label: 'Average Application ,  Single Rigid Quote',
               context: 'Video studio pitch.',
               copy: '"We shoot custom brand videos starting at $7,500. Let us know if you want a custom proposal."',
               analysis:
@@ -413,7 +413,7 @@ export const module09: Module = {
             },
             {
               tier: 'effective',
-              label: 'Effective Application — Modular Productised Ecosystem',
+              label: 'Effective Application ,  Modular Productised Ecosystem',
               context: 'Video studio serving B2B SaaS & Healthcare.',
               copy: '"Entry Sprint ($1,900): 1-Day Customer Proof Filming (delivers 1 flagship testimonial + 4 vertical clips in 10 days). Core Tier ($4,800): Full Product Walkthrough + 3 Case Clips. Continuity Retainer ($1,600/mo): Monthly 2-video release & ad cutdowns. Bonus included in all tiers: Pre-Interview Script Builder so busy clients prep in 10 minutes."',
               analysis:
@@ -431,7 +431,7 @@ export const module09: Module = {
           heading: '10. Common mistakes',
           paragraphs: ['Avoid these engineering mistakes:'],
           bullets: [
-            'Offering Outcome-Based pricing when the client controls 70% of execution—you end up working free when clients skip homework.',
+            'Offering Outcome-Based pricing when the client controls 70% of execution, you end up working free when clients skip homework.',
             'Stuffing unrelated bonuses into an offer just to pad a stack.',
             'Letting Productised Services morph quietly back into Custom work without add-on fees.',
           ],
@@ -441,7 +441,7 @@ export const module09: Module = {
           paragraphs: ['Use the Offer Engineering Blueprint:'],
           checklist: [
             '1. Define Core Offer: 1 clear problem + 1 reliable delivery engine (Productised, Tiered, SaaS, or Hybrid).',
-            '2. Add 1–2 Friction Bonuses: Solve the exact next obstacle (templates, setup, checklists)—cut irrelevant filler.',
+            '2. Add 1–2 Friction Bonuses: Solve the exact next obstacle (templates, setup, checklists), cut irrelevant filler.',
             '3. Separate Paid Add-Ons: Keep optional high-effort extras modular so base price stays attractive.',
             '4. Design Entry / Downsell: Lower initial trust barrier for cautious buyers without cheapening core value.',
             '5. Build Continuity / Cross-Sell: Give satisfied buyers an obvious next step.',
@@ -454,7 +454,7 @@ export const module09: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Offer engineering turns a single fragile pitch into a thoughtful ecosystem—matching buyer readiness with clear entry points, obstacle-removing bonuses, focused tiers, and natural recurring paths.',
+            'Offer engineering turns a single fragile pitch into a thoughtful ecosystem, matching buyer readiness with clear entry points, obstacle-removing bonuses, focused tiers, and natural recurring paths.',
           ],
         },
       ],
@@ -522,7 +522,7 @@ export const module09: Module = {
         id: 'assign-9-2',
         title: 'Complete Modular Offer Ecosystem Design',
         instructions:
-          'Design a 4-layer Offer Ecosystem for a business model of your choice (e.g., B2B agency, solo consultant, SaaS tool, e-commerce brand, or local clinic): (1) Low-Risk Entry/Diagnostic Offer, (2) Core Offer + 2 obstacle-removing Bonuses (explain why each is NOT filler), (3) 1 Paid Add-On or Speed Upsell + 1 ethical Downsell, and (4) 1 Recurring Continuity or Cross-Sell model—stating how simplicity and delivery margins are preserved.',
+          'Design a 4-layer Offer Ecosystem for a business model of your choice (e.g., B2B agency, solo consultant, SaaS tool, e-commerce brand, or local clinic): (1) Low-Risk Entry/Diagnostic Offer, (2) Core Offer + 2 obstacle-removing Bonuses (explain why each is NOT filler), (3) 1 Paid Add-On or Speed Upsell + 1 ethical Downsell, and (4) 1 Recurring Continuity or Cross-Sell model, stating how simplicity and delivery margins are preserved.',
         deliverables: [
           'Entry Offer, Core Offer + 2 Bonuses, Add-On/Upsell/Downsell, Continuity.',
           'Margin and operational feasibility check.',
@@ -553,7 +553,7 @@ export const module09: Module = {
       title: 'The Value Equation & Increasing Real Customer Value',
       estimatedMinutes: 50,
       objectives: [
-        'Use the Value Equation popularised by Alex Hormozi accurately as a strategic heuristic—explicitly distinguishing it from a literal scientific law.',
+        'Use the Value Equation popularised by Alex Hormozi accurately as a strategic heuristic, explicitly distinguishing it from a literal scientific law.',
         'Improve all four levers: Desired Outcome, Perceived Likelihood of Achievement, Time Delay, and Effort & Sacrifice.',
         'Increase ACTUAL customer value and simplify offers instead of inflating superficial hype.',
       ],
@@ -568,7 +568,7 @@ export const module09: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Most amateurs try to raise sales by shouting bigger outcomes ("Get rich! Lose 30 lbs! Double revenue!") while leaving time delay slow, effort exhausting, and proof weak. The Value Equation teaches a smarter truth: cutting Time Delay and Customer Effort—and raising real Delivery Confidence—often multiplies value far more ethically and credibly than exaggerating the headline dream.',
+            'Most amateurs try to raise sales by shouting bigger outcomes ("Get rich! Lose 30 lbs! Double revenue!") while leaving time delay slow, effort exhausting, and proof weak. The Value Equation teaches a smarter truth: cutting Time Delay and Customer Effort, and raising real Delivery Confidence, often multiplies value far more ethically and credibly than exaggerating the headline dream.',
           ],
         },
         {
@@ -576,8 +576,8 @@ export const module09: Module = {
           paragraphs: ['Examine all four levers plus the crucial distinction between appearance and reality:'],
           bullets: [
             'The Value Equation (Practitioner Heuristic): Perceived Value ~ (Desired Outcome × Perceived Likelihood of Achievement) ÷ (Time Delay × Effort & Sacrifice).',
-            '1. Desired Outcome (Numerator): Outcome clarity and emotional/economic significance—what meaningful transformation happens?',
-            '2. Perceived Likelihood of Achievement (Numerator): Proof strength, track record, transparent mechanism, and risk reduction—does the buyer truly believe IT WILL WORK FOR THEM?',
+            '1. Desired Outcome (Numerator): Outcome clarity and emotional/economic significance, what meaningful transformation happens?',
+            '2. Perceived Likelihood of Achievement (Numerator): Proof strength, track record, transparent mechanism, and risk reduction, does the buyer truly believe IT WILL WORK FOR THEM?',
             '3. Time Delay (Denominator): How long between paying and feeling meaningful progress (Time to First Value + total finish time)? Smaller denominator = higher value.',
             '4. Effort & Sacrifice (Denominator): How much chore work, confusion, lifestyle pain, or team disruption the buyer must endure. Smaller denominator = dramatically higher value.',
             'Value Creation vs. Value Communication: Value Creation upgrades actual delivery (templates, concierge setup, faster turnaround); Value Communication expresses that real value clearly without confusing jargon.',
@@ -587,26 +587,26 @@ export const module09: Module = {
         {
           heading: '4. How it works',
           paragraphs: [
-            'Walk through an existing offer lever by lever—starting with the DENOMINATOR first, because that is where competitors are laziest. Ask: "How long does the buyer wait before seeing their very first tangible win (Time Delay)?" Can you shrink a 6-week blank period into a Day-2 milestone? Next ask: "Where does the customer groan, procrastinate, or get stuck doing homework (Effort & Sacrifice)?" Replace a blank spreadsheet with pre-filled templates or a 20-minute done-with-you setup.',
-            'Then upgrade the NUMERATOR honestly: replace vague outcomes with crisp measurable milestones, and lift Perceived Likelihood through verifiable mechanism clarity, live demos, and fair conditional guarantees—never through inflated fake claims.',
+            'Walk through an existing offer lever by lever, starting with the DENOMINATOR first, because that is where competitors are laziest. Ask: "How long does the buyer wait before seeing their very first tangible win (Time Delay)?" Can you shrink a 6-week blank period into a Day-2 milestone? Next ask: "Where does the customer groan, procrastinate, or get stuck doing homework (Effort & Sacrifice)?" Replace a blank spreadsheet with pre-filled templates or a 20-minute done-with-you setup.',
+            'Then upgrade the NUMERATOR honestly: replace vague outcomes with crisp measurable milestones, and lift Perceived Likelihood through verifiable mechanism clarity, live demos, and fair conditional guarantees, never through inflated fake claims.',
           ],
         },
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
             'Notice how each lever of the Value Equation maps back to real empirical psychology you already learned: Time Delay connects to Present Bias and Hyperbolic Discounting; Effort & Sacrifice connects to Cognitive Load, Ability (Fogg), and Psychological Risk; Perceived Likelihood connects to Competence (SDT), Performance Risk, and Evidence.',
-            'That is why the heuristic works so well as a thinking check—and also why pushing Desired Outcome into absurd fantasy backfires: extreme unbelievable claims crash Perceived Likelihood toward zero among smart buyers.',
+            'That is why the heuristic works so well as a thinking check, and also why pushing Desired Outcome into absurd fantasy backfires: extreme unbelievable claims crash Perceived Likelihood toward zero among smart buyers.',
           ],
           callout: {
             label: 'Epistemic Guardrail',
-            body: 'Treat the Value Equation as a structured practitioner heuristic (popularised by Alex Hormozi in $100M Offers), never as an empirical scientific formula. It omits price elasticity, competitive substitutes, brand equity, and gross-margin constraints—all of which we cover in Module 10.',
+            body: 'Treat the Value Equation as a structured practitioner heuristic (popularised by Alex Hormozi in $100M Offers), never as an empirical scientific formula. It omits price elasticity, competitive substitutes, brand equity, and gross-margin constraints, all of which we cover in Module 10.',
             tone: 'warning',
           },
         },
         {
           heading: '6. Frameworks and models',
           paragraphs: [
-            'Use the 4-Lever Upgrade Loop alongside a Reality Check: Desired Outcome (Clear & Believable) + Likelihood (Real Proof & Mechanism) ÷ Time Delay (Fast First Value) ÷ Effort (Low Friction & Done-With-You) — bounded strictly by Gross Margin and Operational Simplicity.',
+            'Use the 4-Lever Upgrade Loop alongside a Reality Check: Desired Outcome (Clear & Believable) + Likelihood (Real Proof & Mechanism) ÷ Time Delay (Fast First Value) ÷ Effort (Low Friction & Done-With-You) ,  bounded strictly by Gross Margin and Operational Simplicity.',
           ],
         },
         {
@@ -645,15 +645,15 @@ export const module09: Module = {
           examples: [
             {
               tier: 'incorrect',
-              label: 'Incorrect Application — Hyperbole & Fake Value Padding',
+              label: 'Incorrect Application ,  Hyperbole & Fake Value Padding',
               context: 'Social media agency offer.',
-              copy: '"GET 100,000 VIRAL LEADS IN 7 DAYS! Includes 19 secret swipe-files valued at $14,997—just 10 minutes of your time!"',
+              copy: '"GET 100,000 VIRAL LEADS IN 7 DAYS! Includes 19 secret swipe-files valued at $14,997, just 10 minutes of your time!"',
               analysis:
                 'Impossible outcome claim destroys Perceived Likelihood; fake $14,997 swipe-file padding looks cheap and scammy.',
             },
             {
               tier: 'average',
-              label: 'Average Application — Better Copy Without Better Delivery',
+              label: 'Average Application ,  Better Copy Without Better Delivery',
               context: 'Social media agency offer.',
               copy: '"We help B2B founders build thought leadership fast with minimal effort! Book our monthly content package."',
               analysis:
@@ -661,7 +661,7 @@ export const module09: Module = {
             },
             {
               tier: 'effective',
-              label: 'Effective Application — Genuine Denominator Compression & Proof',
+              label: 'Effective Application ,  Genuine Denominator Compression & Proof',
               context: 'Executive ghostwriting agency for B2B SaaS founders.',
               copy: '"Publish 12 founder-grade LinkedIn posts/month in just ONE 25-minute monthly voice interview (slashes Effort). First 4 posts go live within 5 business days (cuts Time Delay). Every draft passes a 3-point Technical Accuracy Check with matched SaaS founder examples attached (lifts Likelihood) and zero long-term lock-in."',
               analysis:
@@ -672,16 +672,16 @@ export const module09: Module = {
         {
           heading: '9. Practical application',
           paragraphs: [
-            'Take your main offer and build a "Denominator Surgery" table: list every single chore the customer currently has to do (data gathering, reading manuals, waiting 3 weeks for draft 1, coordinating staff). Eliminate or automate at least two chores this week—real value climbs instantly.',
+            'Take your main offer and build a "Denominator Surgery" table: list every single chore the customer currently has to do (data gathering, reading manuals, waiting 3 weeks for draft 1, coordinating staff). Eliminate or automate at least two chores this week, real value climbs instantly.',
           ],
         },
         {
           heading: '10. Common mistakes',
           paragraphs: ['Avoid these classic Value Equation abuses:'],
           bullets: [
-            'Confusing "Value Communication" with "Value Creation"—polishing sales bullets while keeping slow, painful delivery.',
+            'Confusing "Value Communication" with "Value Creation", polishing sales bullets while keeping slow, painful delivery.',
             'Treating the equation as literal math ("Our value score is 42!") instead of a qualitative lever check.',
-            'Over-promising Effortless Magic ("Zero work needed!") when honest buyer input is actually required—leading to angry refunds later.',
+            'Over-promising Effortless Magic ("Zero work needed!") when honest buyer input is actually required, leading to angry refunds later.',
           ],
         },
         {
@@ -702,7 +702,7 @@ export const module09: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'The Value Equation is a powerful practitioner checklist—not a magic scientific formula. Real offer breakthroughs come from improving actual delivery: clarifying the outcome, proving the mechanism, accelerating first wins, and removing painful customer effort.',
+            'The Value Equation is a powerful practitioner checklist, not a magic scientific formula. Real offer breakthroughs come from improving actual delivery: clarifying the outcome, proving the mechanism, accelerating first wins, and removing painful customer effort.',
           ],
         },
       ],
@@ -713,9 +713,9 @@ export const module09: Module = {
           title: 'The Value Equation (Strategic Practitioner Heuristic)',
           caption: 'Increase real and perceived value by raising outcome clarity and credible likelihood while shrinking time delay and customer effort.',
           textSummary:
-            'Value ~ (Desired Outcome × Perceived Likelihood of Achievement) ÷ (Time Delay × Effort & Sacrifice). Framed explicitly as a strategic heuristic popularised by Alex Hormozi—not a universal scientific law.',
+            'Value ~ (Desired Outcome × Perceived Likelihood of Achievement) ÷ (Time Delay × Effort & Sacrifice). Framed explicitly as a strategic heuristic popularised by Alex Hormozi, not a universal scientific law.',
           expression: 'Perceived Value ≈ (Desired Outcome × Perceived Likelihood) ÷ (Time Delay × Effort & Sacrifice)',
-          attribution: 'Practitioner heuristic popularised by Alex Hormozi ($100M Offers) — strategic lever checklist, not an empirical scientific equation.',
+          attribution: 'Practitioner heuristic popularised by Alex Hormozi ($100M Offers) ,  strategic lever checklist, not an empirical scientific equation.',
           variables: [
             {
               symbol: 'DO',
@@ -749,7 +749,7 @@ export const module09: Module = {
           workedExample: {
             scenario: 'Upgrading a $400 "DIY Tax Prep Video Course" with 40% completion.',
             application:
-              'Keep Desired Outcome ("Stress-free accurate freelancer filing"), lift PL with CPA-checked deduction checklists, cut Time Delay with a 30-min Sunday Receipt Sort sprint, and slash Effort with a pre-built category importer—supporting a $950 guided sprint.',
+              'Keep Desired Outcome ("Stress-free accurate freelancer filing"), lift PL with CPA-checked deduction checklists, cut Time Delay with a 30-min Sunday Receipt Sort sprint, and slash Effort with a pre-built category importer, supporting a $950 guided sprint.',
           },
         },
       ],
@@ -758,7 +758,7 @@ export const module09: Module = {
           id: 'kc-9-3-1',
           question: 'Why must the Value Equation be treated as a practitioner heuristic rather than a universal scientific law?',
           selfCheckHint:
-            'Its four variables are qualitative strategic reminders, not measurable physical units—and the heuristic omits price elasticity, competitive substitutes, brand trust, and gross margin constraints.',
+            'Its four variables are qualitative strategic reminders, not measurable physical units, and the heuristic omits price elasticity, competitive substitutes, brand trust, and gross margin constraints.',
         },
         {
           id: 'kc-9-3-2',
@@ -777,7 +777,7 @@ export const module09: Module = {
         id: 'assign-9-3',
         title: 'Denominator Surgery: Upgrading Real Value Without Discounts',
         instructions:
-          'Take a slow, high-effort service or product (e.g., 6-month website build, self-paced online course, fitness coaching, or B2B software onboarding). Apply all 4 Value Equation levers to create an upgraded Offer Version 2.0—putting special focus on real Value Creation (cutting Time Delay and Effort & Sacrifice without fabricating claims). Explain clearly how you preserve simplicity and delivery profitability.',
+          'Take a slow, high-effort service or product (e.g., 6-month website build, self-paced online course, fitness coaching, or B2B software onboarding). Apply all 4 Value Equation levers to create an upgraded Offer Version 2.0, putting special focus on real Value Creation (cutting Time Delay and Effort & Sacrifice without fabricating claims). Explain clearly how you preserve simplicity and delivery profitability.',
         deliverables: [
           'Current baseline audit across all 4 Value Equation levers.',
           'Offer 2.0 redesign showing concrete reductions in Time Delay and Effort.',

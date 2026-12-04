@@ -5,7 +5,7 @@ export const module06: Module = {
   moduleNumber: 6,
   title: 'Behavioural Economics & Choice Architecture',
   description:
-    'Master all 30 core behavioural economics principles—from Prospect Theory, Loss Aversion, Anchoring, Framing, and Decoy Effects to Hyperbolic Discounting, Mental Accounting, Choice Overload, Zero Price, Peak-End Rule, and Nudge Theory—with clear distinctions between robust empirical evidence, boundary conditions, and pop-marketing myths.',
+    'Master all 30 core behavioural economics principles, from Prospect Theory, Loss Aversion, Anchoring, Framing, and Decoy Effects to Hyperbolic Discounting, Mental Accounting, Choice Overload, Zero Price, Peak-End Rule, and Nudge Theory, with clear distinctions between robust empirical evidence, boundary conditions, and pop-marketing myths.',
   simulation: {
     id: 'sim-m6-choice-architect',
     title: 'The Ethical Choice Architect',
@@ -38,7 +38,7 @@ export const module06: Module = {
         situation:
           'Analytics show 82% of retained customers actually need one of three clear setups: Starter ($39/mo), Growth ($99/mo), or Team ($249/mo).',
         prompt:
-          'Rebuild the pricing page using clean Anchoring/Reference Framing, Mental Accounting (monthly vs annual clarity), and transparent Default selection—without creating manipulative Decoy tricks.',
+          'Rebuild the pricing page using clean Anchoring/Reference Framing, Mental Accounting (monthly vs annual clarity), and transparent Default selection, without creating manipulative Decoy tricks.',
         selfCheckPoints: [
           'Did you consolidate from 6 cluttered tiers down to 3 distinct, clearly labelled tiers?',
           'Did you frame the value against clear operational references rather than inflated fake "crossed-out $999" anchors?',
@@ -77,14 +77,14 @@ export const module06: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Classical economics assumed people evaluate options purely by final wealth or objective utility. Behavioural economics—pioneered by Daniel Kahneman, Amos Tversky, and Richard Thaler—showed that humans actually judge outcomes relative to a reference point, feel potential losses sharply, cling to what they already own or know, and dislike vague uncertainty.',
+            'Classical economics assumed people evaluate options purely by final wealth or objective utility. Behavioural economics, pioneered by Daniel Kahneman, Amos Tversky, and Richard Thaler, showed that humans actually judge outcomes relative to a reference point, feel potential losses sharply, cling to what they already own or know, and dislike vague uncertainty.',
             'This lesson covers 7 foundational behavioural concepts: Prospect Theory, Loss Aversion, Endowment Effect (and ownership psychology), Default Effect, Status Quo Bias, Risk Aversion, and Ambiguity Aversion.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'When you launch a brand-new offer, buyers are not comparing your price to zero—they are comparing switching to you against their comfortable status quo, fearing the risk of losing money or wasting effort, and hesitating whenever terms feel ambiguous. Understanding these forces lets you design safer offers without resorting to coercive fear tactics.',
+            'When you launch a brand-new offer, buyers are not comparing your price to zero, they are comparing switching to you against their comfortable status quo, fearing the risk of losing money or wasting effort, and hesitating whenever terms feel ambiguous. Understanding these forces lets you design safer offers without resorting to coercive fear tactics.',
           ],
         },
         {
@@ -92,9 +92,9 @@ export const module06: Module = {
           paragraphs: ['Each concept below includes Definition, Mechanism, Applications, Limits, and Misconceptions:'],
           bullets: [
             '1. Prospect Theory (Kahneman & Tversky, 1979): Definition: People evaluate gains and losses relative to a neutral reference point rather than total wealth, showing diminishing sensitivity and asymmetric pain for losses. Mechanism: Changes from a baseline register faster than absolute totals. Misconception: Assuming it guarantees irrational chaos everywhere; in well-understood routine trades people behave more consistently. Ethical limit: Never distort the reference point with fabricated baseline prices.',
-            '2. Loss Aversion: Definition: Losses often weigh more heavily than equivalent gains relative to a reference point. Mechanism: Avoiding downside protects survival and status. Marketing/Offer use: Frame what buyers currently lose to inefficiency—or let users experience value via trials before paying. Misconception: Treating "losses hurt 2x as much as gains" as a rigid universal law; later empirical reviews show loss aversion varies strongly by stakes, framing, and emotional context—and disappears for routine small monetary exchanges.',
+            '2. Loss Aversion: Definition: Losses often weigh more heavily than equivalent gains relative to a reference point. Mechanism: Avoiding downside protects survival and status. Marketing/Offer use: Frame what buyers currently lose to inefficiency, or let users experience value via trials before paying. Misconception: Treating "losses hurt 2x as much as gains" as a rigid universal law; later empirical reviews show loss aversion varies strongly by stakes, framing, and emotional context, and disappears for routine small monetary exchanges.',
             '3. Endowment Effect & Ownership Psychology (Thaler): Definition: People often value items higher once they own or feel psychological ownership over them. Mechanism: Parting with an owned item registers as a loss, plus personal attachment builds. Offer use: Personalised onboarding, interactive trial workspaces, custom previews. Misconception: Thinking merely touching a website button creates permanent endowment. Ethical limit: Never trap users’ own exported data behind surprise paywalls.',
-            '4. Default Effect: Definition: People disproportionately stick with pre-selected options. Mechanism: Lower cognitive effort + implied recommendation + status quo inertia. Offer use: Selecting the most common, genuinely helpful plan or billing default clearly—or setting smart safety defaults inside SaaS onboarding. Ethical limit: Pre-checking hidden paid add-ons or auto-renewals buried in fine print is an unethical dark pattern.',
+            '4. Default Effect: Definition: People disproportionately stick with pre-selected options. Mechanism: Lower cognitive effort + implied recommendation + status quo inertia. Offer use: Selecting the most common, genuinely helpful plan or billing default clearly, or setting smart safety defaults inside SaaS onboarding. Ethical limit: Pre-checking hidden paid add-ons or auto-renewals buried in fine print is an unethical dark pattern.',
             '5. Status Quo Bias (Samuelson & Zeckhauser): Definition: Preference for keeping current habits/vendors even when better alternatives exist. Mechanism: Transition costs + loss aversion + regret fear. Offer use: Zero-downtime migration and "keep your existing workflow while adding X" wedges. Misconception: Assuming buyers hate innovation; they hate painful transitions.',
             '6. Risk Aversion: Definition: Preferring a sure moderate outcome over a risky gamble with equal or slightly higher expected average value. Mechanism: Downside protection in uncertain stakes. Offer use: Milestone-based billing, clear deliverables, warranties. Misconception: Confusing risk aversion with stinginess; high-income buyers will still reject risky unverified offers.',
             '7. Ambiguity Aversion (Ellsberg Paradox): Definition: Disliking unknown odds even more than known unfavourable odds ("unknown unknowns feel scarier than clear risks"). Mechanism: Unclear terms signal hidden traps. Offer use: Radical scope, timeline, cancellation, and deliverable transparency. Misconception: Leaving pricing "custom/contact us" creates prestige; often it just triggers ambiguity aversion.',
@@ -109,7 +109,7 @@ export const module06: Module = {
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Be strictly honest about empirical boundaries: Kahneman & Tversky’s Prospect Theory is one of the best-replicated foundations in decision science, yet popular marketing blogs wildly overstate it—claiming any "Don’t lose X!" headline automatically doubles conversion. In practice, heavy loss-framing can backfire by triggering defensive skepticism or anxiety if the offer feels pushy or unverified.',
+            'Be strictly honest about empirical boundaries: Kahneman & Tversky’s Prospect Theory is one of the best-replicated foundations in decision science, yet popular marketing blogs wildly overstate it, claiming any "Don’t lose X!" headline automatically doubles conversion. In practice, heavy loss-framing can backfire by triggering defensive skepticism or anxiety if the offer feels pushy or unverified.',
           ],
         },
         {
@@ -144,7 +144,7 @@ export const module06: Module = {
               context: 'Advanced Professional Example',
               situation: 'A SaaS payroll platform removes Status Quo Bias for 40-person companies.',
               application:
-                'Instead of asking HR to re-enter 40 tax profiles, the vendor defaults to a free parallel "shadow payroll run" for one cycle—letting teams see exact accuracy without risking live paydays.',
+                'Instead of asking HR to re-enter 40 tax profiles, the vendor defaults to a free parallel "shadow payroll run" for one cycle, letting teams see exact accuracy without risking live paydays.',
             },
           ],
         },
@@ -169,7 +169,7 @@ export const module06: Module = {
             {
               tier: 'effective',
               label: 'Effective Application (Ambiguity Elimination + Ethical Ownership)',
-              copy: '"Import your last 30 invoices in 2 minutes—see unbilled hours automatically before you pay a cent. We email you 3 days before any trial ends, and you keep every exported report even if you cancel."',
+              copy: '"Import your last 30 invoices in 2 minutes, see unbilled hours automatically before you pay a cent. We email you 3 days before any trial ends, and you keep every exported report even if you cancel."',
               analysis:
                 'Eliminates ambiguity, creates genuine ownership inside the trial, and removes fear of lock-in.',
             },
@@ -227,7 +227,7 @@ export const module06: Module = {
             {
               dimension: 'Loss Aversion',
               left: 'Context-dependent asymmetry relative to a reference point; disappears in routine low-stakes trades.',
-              right: '"Losses ALWAYS hurt exactly 2x—use fear headlines on every product!"',
+              right: '"Losses ALWAYS hurt exactly 2x, use fear headlines on every product!"',
               takeaway: 'Use honest cost-of-inaction framing where stakes are real, not panic.',
             },
             {
@@ -316,13 +316,13 @@ export const module06: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Because human attention and time are scarce, buyers rely on mental shortcuts—heuristics—and context clues to judge whether an offer is fair, credible, or urgent. This lesson examines 9 heavily cited evaluation shortcuts: Anchoring, Framing Effect, Decoy Effect, Confirmation Bias, Availability Heuristic, Representativeness Heuristic, Halo Effect, Bandwagon Effect, and Scarcity Effect.',
+            'Because human attention and time are scarce, buyers rely on mental shortcuts, heuristics, and context clues to judge whether an offer is fair, credible, or urgent. This lesson examines 9 heavily cited evaluation shortcuts: Anchoring, Framing Effect, Decoy Effect, Confirmation Bias, Availability Heuristic, Representativeness Heuristic, Halo Effect, Bandwagon Effect, and Scarcity Effect.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'These nine concepts are the most abused tools in internet marketing—often reduced to fake "$9,999 value for $27!" stacks and phony countdown timers. Understanding how they genuinely work—and where empirical evidence shows limits or backfire—lets you communicate true value clearly without eroding brand credibility.',
+            'These nine concepts are the most abused tools in internet marketing, often reduced to fake "$9,999 value for $27!" stacks and phony countdown timers. Understanding how they genuinely work, and where empirical evidence shows limits or backfire, lets you communicate true value clearly without eroding brand credibility.',
           ],
         },
         {
@@ -331,10 +331,10 @@ export const module06: Module = {
           bullets: [
             '1. Anchoring: Definition: Initial numerical or qualitative references pull subsequent value judgments toward them. Mechanism: Insufficient adjustment from an initial reference. Offer use: Showing an enterprise tier or true cost of the unsolved problem before presenting your core price. Misconception/Limit: Absurdly inflated fake anchors ("$25,000 value for $19!") fail among informed buyers and destroy trust.',
             '2. Framing Effect: Definition: Equivalent facts produce different choices depending on how they are presented (e.g., "95% success rate" vs "5% failure rate"; "$1.50/day" vs "$548/year"). Mechanism: Salience of positive vs negative attributes. Ethical limit: Never conceal total financial obligations behind daily pennies.',
-            '3. Decoy Effect (Asymmetric Dominance): Definition: Adding an obviously inferior third option (the decoy) makes one target option look comparatively superior. Mechanism: Relative comparison beats isolated evaluation. Misconception/Limit: Often fragile outside side-by-side menus—and if buyers notice a contrived useless tier, it feels manipulative. Better to build genuinely functional tiers.',
+            '3. Decoy Effect (Asymmetric Dominance): Definition: Adding an obviously inferior third option (the decoy) makes one target option look comparatively superior. Mechanism: Relative comparison beats isolated evaluation. Misconception/Limit: Often fragile outside side-by-side menus, and if buyers notice a contrived useless tier, it feels manipulative. Better to build genuinely functional tiers.',
             '4. Confirmation Bias: Definition: Seeking, noticing, and interpreting evidence that supports existing beliefs while discounting contrary facts. Offer use: Align with true customer beliefs first, and use unbiased proof to help buyers test assumptions safely. Misconception: Assuming you can force-argue a buyer out of deeply held identity beliefs.',
             '5. Availability Heuristic: Definition: Judging likelihood or importance by how easily vivid examples come to mind. Offer use: Concrete, memorable real-world case stories beat dry abstract statistics. Misconception: Assuming rare dramatic horror stories persuade rational B2B buyers; vividness without relevance feels sensational.',
-            '6. Representativeness Heuristic: Definition: Judging category fit by surface similarity to a mental prototype ("looks like a serious financial firm"). Mechanism: Pattern-matching over base-rate statistics. Offer use: Match professional polish, vocabulary, and proof format to buyer expectations—while avoiding stereotyping.',
+            '6. Representativeness Heuristic: Definition: Judging category fit by surface similarity to a mental prototype ("looks like a serious financial firm"). Mechanism: Pattern-matching over base-rate statistics. Offer use: Match professional polish, vocabulary, and proof format to buyer expectations, while avoiding stereotyping.',
             '7. Halo Effect: Definition: One strong positive impression (clarity, design craft, credible partner) colours perception of unrelated qualities (reliability, support). Offer use: Sweat onboarding and visual clarity; sloppy typos leak distrust onto product quality. Misconception: Pretty design cannot rescue a broken core offer after Day 1.',
             '8. Bandwagon Effect: Definition: Tendency to adopt behaviours or offers because many visible others are doing so. Offer use: Honest adoption benchmarks and active community momentum. Limit: Fails in exclusivity/luxury segments where crowds dilute status.',
             '9. Scarcity Effect: Definition: Genuine limits in quantity, capacity, or time raise perceived urgency and value. Mechanism: Reactance to losing freedom of choice + signal of demand. Ethical limit: Fake scarcity (resetting timers, imaginary "only 2 spots left" on automated courses) violates consumer protection norms and permanently ruins trust.',
@@ -343,7 +343,7 @@ export const module06: Module = {
         {
           heading: '4. How it works',
           paragraphs: [
-            'Context shapes every evaluation. Buyers rarely know in a vacuum whether "$2,400" is cheap or expensive; they anchor it against the cost of hiring a contractor, the lost monthly revenue from the problem, or your higher-scope tier. Similarly, Availability and Halo Effects operate immediately on first glance—clear typography and one vivid, relevant case story make your entire mechanism easier to believe.',
+            'Context shapes every evaluation. Buyers rarely know in a vacuum whether "$2,400" is cheap or expensive; they anchor it against the cost of hiring a contractor, the lost monthly revenue from the problem, or your higher-scope tier. Similarly, Availability and Halo Effects operate immediately on first glance, clear typography and one vivid, relevant case story make your entire mechanism easier to believe.',
           ],
         },
         {
@@ -366,7 +366,7 @@ export const module06: Module = {
               context: 'Everyday Example',
               situation: 'Checking apartment rent in a new city (Anchoring + Availability).',
               application:
-                'Touring one overpriced $3,200 apartment makes a $2,400 unit look reasonable—and hearing one vivid story from a friend about bad landlords makes checking maintenance reviews top priority.',
+                'Touring one overpriced $3,200 apartment makes a $2,400 unit look reasonable, and hearing one vivid story from a friend about bad landlords makes checking maintenance reviews top priority.',
             },
             {
               context: 'Consumer Example',
@@ -384,7 +384,7 @@ export const module06: Module = {
               context: 'Advanced Professional Example',
               situation: 'A boutique cohort training provider caps intake at 16 teams per quarter (Genuine Scarcity).',
               application:
-                'Because senior instructors review every team’s deliverables live, the 16-seat cap is operationally true—boosting urgency without a single fake timer.',
+                'Because senior instructors review every team’s deliverables live, the 16-seat cap is operationally true, boosting urgency without a single fake timer.',
             },
           ],
         },
@@ -409,7 +409,7 @@ export const module06: Module = {
             {
               tier: 'effective',
               label: 'Effective Application (True Alternative Anchor + Honest Capacity Limit)',
-              copy: '"Hiring a full-time ops analyst costs ~$75k+/yr plus 3 months of onboarding. Our 6-week Revenue Ops Sprint fixes your CRM reporting for a flat $3,800—and we take 4 sprint clients per month so every build gets senior review."',
+              copy: '"Hiring a full-time ops analyst costs ~$75k+/yr plus 3 months of onboarding. Our 6-week Revenue Ops Sprint fixes your CRM reporting for a flat $3,800, and we take 4 sprint clients per month so every build gets senior review."',
               analysis:
                 'Anchors against a real economic substitute, frames clearly, and states a genuine operational cap.',
             },
@@ -448,7 +448,7 @@ export const module06: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Anchoring, framing, vividness, and polish strongly influence how buyers judge value—but they amplify credibility only when backed by real benchmarks, real limits, and genuine substance.',
+            'Anchoring, framing, vividness, and polish strongly influence how buyers judge value, but they amplify credibility only when backed by real benchmarks, real limits, and genuine substance.',
           ],
         },
       ],
@@ -463,7 +463,7 @@ export const module06: Module = {
           context: 'B2B Conversion & Retention Advisory Offer',
           before: {
             label: 'Manipulative Pop-Marketing Frame',
-            content: 'Total Value $14,997 -> Today Only $97! Timer: 00:08:42 remaining — 1 spot left!',
+            content: 'Total Value $14,997 -> Today Only $97! Timer: 00:08:42 remaining ,  1 spot left!',
             notes: [
               'Fabricated bonus values ruin Halo credibility',
               'Resetting timer insults returning visitors',
@@ -561,24 +561,24 @@ export const module06: Module = {
           heading: '3. Core concepts',
           paragraphs: ['Examine all 7 concepts carefully:'],
           bullets: [
-            '1. Sunk Cost Fallacy: Definition: Continuing a failing course of action because of past time, money, or effort already spent—even though those past costs cannot be recovered. Mechanism: Loss aversion + desire not to admit past waste. Offer/Business use: Recognise when YOUR buyers are stuck in a bad rival vendor due to sunk costs (help them reframe future ROI), and never fall for sunk costs yourself when killing a weak offer. Ethical limit: Do not exploit sunk-cost traps to lock unhappy customers into predatory contracts.',
+            '1. Sunk Cost Fallacy: Definition: Continuing a failing course of action because of past time, money, or effort already spent, even though those past costs cannot be recovered. Mechanism: Loss aversion + desire not to admit past waste. Offer/Business use: Recognise when YOUR buyers are stuck in a bad rival vendor due to sunk costs (help them reframe future ROI), and never fall for sunk costs yourself when killing a weak offer. Ethical limit: Do not exploit sunk-cost traps to lock unhappy customers into predatory contracts.',
             '2. Present Bias: Definition: Overweighting immediate costs or immediate rewards relative to future ones. Offer use: Deliver an instant micro-win in Hour 1 and remove Day-1 friction so the future benefit doesn’t lose to today’s hassle.',
             '3. Hyperbolic Discounting & 4. Temporal Discounting: Definition: Temporal discounting means future rewards lose subjective value as delay grows; Hyperbolic Discounting describes steep, inconsistent drops right at the immediate vs delayed boundary (preferring $50 today over $70 next week, yet choosing $70 in 53 weeks over $50 in 52 weeks). Offer use: Shorten Time-to-First-Value; use phased onboarding instead of "wait 90 days to see anything." Ethical limit: High-interest "buy now, pay wildly later" traps exploit present bias.',
             '5. Mental Accounting (Richard Thaler): Definition: People mentally sort money into separate buckets ("groceries," "business growth," "education," "windfall") with different willingness to spend rather than treating all money identically. Offer use: Position a B2B offer inside an existing approved budget bucket (e.g., "compliance protection" vs "discretionary software") or break big projects into familiar operational buckets. Misconception: Assuming buyers have a fixed total ceiling regardless of which mental bucket you occupy.',
-            '6. Zero Price Effect (documented by Shampanier, Mazar & Ariely): Definition: A price of $0 creates a disproportionate emotional pull compared to a tiny positive price (like $0.05 or $1) beyond the simple economic savings. Mechanism: Zero removes transaction friction and downside evaluation pain. Offer use: Free diagnostic tools, free shipping thresholds, or $0 risk audits. Misconception: Thinking "free" always converts to paid—free tiers often attract non-buyers with zero urgency unless bridged carefully to real outcomes.',
+            '6. Zero Price Effect (documented by Shampanier, Mazar & Ariely): Definition: A price of $0 creates a disproportionate emotional pull compared to a tiny positive price (like $0.05 or $1) beyond the simple economic savings. Mechanism: Zero removes transaction friction and downside evaluation pain. Offer use: Free diagnostic tools, free shipping thresholds, or $0 risk audits. Misconception: Thinking "free" always converts to paid, free tiers often attract non-buyers with zero urgency unless bridged carefully to real outcomes.',
             '7. Peak-End Rule (Kahneman, Fredrickson & colleagues): Definition: People judge an overall past experience disproportionately by its most intense emotional peak (good or bad) and its ending, rather than averaging every minute equally. Offer use: Engineer a memorable Day-1 "Aha!" peak AND a gracious, clean ending (even when someone cancels or finishes a project). Misconception: Thinking a great ending excuses a broken core product.',
           ],
         },
         {
           heading: '4. How it works',
           paragraphs: [
-            'Look at how Present Bias and Hyperbolic Discounting sabotage high-value offers: a fitness programme or SaaS platform promises huge benefits in 6 months, yet demands 2 hours of tedious setup tonight. Tonight’s effort sits at t = 0 (maximum present pain), while the reward sits far out on the discounted tail. Moving one small win to t = 0—and shifting the purchase into an eager Mental Account—flips conversion.',
+            'Look at how Present Bias and Hyperbolic Discounting sabotage high-value offers: a fitness programme or SaaS platform promises huge benefits in 6 months, yet demands 2 hours of tedious setup tonight. Tonight’s effort sits at t = 0 (maximum present pain), while the reward sits far out on the discounted tail. Moving one small win to t = 0, and shifting the purchase into an eager Mental Account, flips conversion.',
           ],
         },
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Notice the nuance on Zero Price and Peak-End: Zero Price lifts clicks and trial volume, yet often lowers perceived quality or attracts freebie-seekers in services (where a small qualifying fee or deposit filters commitment). Meanwhile, Peak-End Rule is well-documented for retrospective memory of episodes—so never end a client engagement or cancellation flow with bitter friction.',
+            'Notice the nuance on Zero Price and Peak-End: Zero Price lifts clicks and trial volume, yet often lowers perceived quality or attracts freebie-seekers in services (where a small qualifying fee or deposit filters commitment). Meanwhile, Peak-End Rule is well-documented for retrospective memory of episodes, so never end a client engagement or cancellation flow with bitter friction.',
           ],
         },
         {
@@ -631,14 +631,14 @@ export const module06: Module = {
             {
               tier: 'average',
               label: 'Average Application (Generic Free Trial)',
-              copy: '"Try it free for 14 days—all features unlocked."',
+              copy: '"Try it free for 14 days, all features unlocked."',
               analysis:
                 'Uses Zero Price, yet leaves users facing an empty dashboard with immediate effort and zero early peak.',
             },
             {
               tier: 'effective',
               label: 'Effective Application (Fast Day-1 Peak + Clean Mental Account + Respectful Exit)',
-              copy: '"Connect one data source in 3 minutes for an instant Margin Leak Snapshot (Day-1 win). Billed cleanly under Software/Ops—and one-click pause or export anytime."',
+              copy: '"Connect one data source in 3 minutes for an instant Margin Leak Snapshot (Day-1 win). Billed cleanly under Software/Ops, and one-click pause or export anytime."',
               analysis:
                 'Neutralises present bias, uses Zero Price ethically for the diagnostic, and protects Peak-End goodwill.',
             },
@@ -656,7 +656,7 @@ export const module06: Module = {
           bullets: [
             'Expecting customers to endure 4 weeks of tedious setup for a distant reward.',
             'Using "Free!" on core high-touch services and getting flooded with low-intent leads.',
-            'Ignoring the ending of a customer journey—creating bitter cancellation memories that stop referrals.',
+            'Ignoring the ending of a customer journey, creating bitter cancellation memories that stop referrals.',
           ],
         },
         {
@@ -789,43 +789,43 @@ export const module06: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'In our final lesson of Module 6, we bring behavioural economics into the environment where decisions happen: Choice Architecture. You will master Choice Overload, the Paradox of Choice, Reciprocity, Commitment and Consistency, Choice Architecture, and Nudge Theory—completing all 30 concepts from Module Category H.',
+            'In our final lesson of Module 6, we bring behavioural economics into the environment where decisions happen: Choice Architecture. You will master Choice Overload, the Paradox of Choice, Reciprocity, Commitment and Consistency, Choice Architecture, and Nudge Theory, completing all 30 concepts from Module Category H.',
             'Crucially, you will learn where popular claims oversimplify the science and how to draw a sharp ethical line between helping buyers choose cleanly and manipulating them.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Offering 14 packages, 9 add-ons, and 30 payment variations feels generous to the business owner—yet often paralyses the customer. Meanwhile, manipulative "nudges" and forced micro-commitments have triggered widespread buyer backlash and stricter consumer regulations. Good choice architecture wins conversions by making the right fit effortless to spot.',
+            'Offering 14 packages, 9 add-ons, and 30 payment variations feels generous to the business owner, yet often paralyses the customer. Meanwhile, manipulative "nudges" and forced micro-commitments have triggered widespread buyer backlash and stricter consumer regulations. Good choice architecture wins conversions by making the right fit effortless to spot.',
           ],
         },
         {
           heading: '3. Core concepts',
           paragraphs: ['Review the final 6 concepts with full depth and empirical caveats:'],
           bullets: [
-            '1. Choice Overload & 2. Paradox of Choice (Iyengar & Lepper; Barry Schwartz): Definition: Too many unorganised options can raise decision effort, anxiety, deferral, and post-purchase regret. Empirical nuance & Misconception: Meta-analyses (such as Scheibehenne, Greifeneder & Todd, 2010; Chernev et al., 2015) show Choice Overload is NOT universal—it appears most strongly when options are complex/hard to compare, buyers lack clear prior preferences, or time/effort constraints are high. Experts who know what they want still like deep selection if well-categorised! Offer use: Group options into 3 clear "who this is for" paths rather than dumping 12 raw SKUs.',
+            '1. Choice Overload & 2. Paradox of Choice (Iyengar & Lepper; Barry Schwartz): Definition: Too many unorganised options can raise decision effort, anxiety, deferral, and post-purchase regret. Empirical nuance & Misconception: Meta-analyses (such as Scheibehenne, Greifeneder & Todd, 2010; Chernev et al., 2015) show Choice Overload is NOT universal, it appears most strongly when options are complex/hard to compare, buyers lack clear prior preferences, or time/effort constraints are high. Experts who know what they want still like deep selection if well-categorised! Offer use: Group options into 3 clear "who this is for" paths rather than dumping 12 raw SKUs.',
             '3. Reciprocity: Definition: People often feel inclined to return goodwill or value when given something genuinely useful first without strings attached. Offer use: Free, truly helpful calculators, diagnostic audits, or practical guides that demonstrate skill. Misconception/Ethical limit: Cheap low-value PDFs labeled "$997 Free Gift!" or pushy guilt-tripping ("I gave you a free call, now you owe me a yes") backfire.',
             '4. Commitment & Consistency: Definition: Once people make a small voluntary, active stance or choice, they tend to align later behaviour with that identity/commitment. Offer use: Interactive self-assessments, goal-setting onboarding, or clear micro-agreements ("Which bottleneck do you want to fix first?"). Ethical limit: Foot-in-the-door tricks that lock people into unwanted billing violate autonomy.',
-            '5. Choice Architecture (Thaler & Sunstein): Definition: Every way options are ordered, named, defaulted, and compared shapes decisions—there is no neutral layout. Offer use: Name tiers by buyer identity ("Solo," "Agency," "Enterprise"), highlight key differences, and place recommendations clearly.',
+            '5. Choice Architecture (Thaler & Sunstein): Definition: Every way options are ordered, named, defaulted, and compared shapes decisions, there is no neutral layout. Offer use: Name tiers by buyer identity ("Solo," "Agency," "Enterprise"), highlight key differences, and place recommendations clearly.',
             '6. Nudge Theory (Thaler & Sunstein): Definition: Designing choice architecture to steer behaviour predictably WITHOUT forbidding any options or dramatically changing economic incentives (e.g., clear reminders, simple defaults, salient nutrition labels). Misconception & Limit: Nudges are not magic mind-control; effect sizes are often modest outside structural defaults, and "sludge" (making good choices/cancellations artificially hard) is unethical.',
           ],
         },
         {
           heading: '4. How it works',
           paragraphs: [
-            'Good Choice Architecture follows four principles (often summarised in frameworks like EAST—Easy, Attractive, Social, Timely): (1) Make the best-fit path Easy to identify by limiting top-level tiers to 3–4; (2) Label options by Customer Situation rather than internal SKU codes; (3) Provide generous, genuine value upfront (Reciprocity) and let buyers articulate their own goal (Voluntary Commitment); (4) Keep alternatives and exits 100% accessible.',
+            'Good Choice Architecture follows four principles (often summarised in frameworks like EAST, Easy, Attractive, Social, Timely): (1) Make the best-fit path Easy to identify by limiting top-level tiers to 3–4; (2) Label options by Customer Situation rather than internal SKU codes; (3) Provide generous, genuine value upfront (Reciprocity) and let buyers articulate their own goal (Voluntary Commitment); (4) Keep alternatives and exits 100% accessible.',
           ],
         },
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Notice how Choice Overload depends on Categorisation and Expertise: Amazon offers millions of products without freezing buyers because search filters, reviews, and categories reduce comparison load. Your job as an offer strategist is never to blindly delete choices—it is to organise choices around clear buyer goals so comparison takes seconds, not twenty minutes.',
+            'Notice how Choice Overload depends on Categorisation and Expertise: Amazon offers millions of products without freezing buyers because search filters, reviews, and categories reduce comparison load. Your job as an offer strategist is never to blindly delete choices, it is to organise choices around clear buyer goals so comparison takes seconds, not twenty minutes.',
           ],
         },
         {
           heading: '6. Frameworks and models',
           paragraphs: [
-            'The Ethical Nudge vs Dark-Pattern Litmus Test: Ask three questions—(1) Transparency: Would the customer still approve if I explained why this layout is designed this way? (2) Autonomy: Can they easily pick another option or say no? (3) Welfare: Does this choice genuinely help the buyer, not just our short-term margin?',
+            'The Ethical Nudge vs Dark-Pattern Litmus Test: Ask three questions, (1) Transparency: Would the customer still approve if I explained why this layout is designed this way? (2) Autonomy: Can they easily pick another option or say no? (3) Welfare: Does this choice genuinely help the buyer, not just our short-term margin?',
           ],
         },
         {
@@ -848,13 +848,13 @@ export const module06: Module = {
               context: 'Business Example',
               situation: 'A B2B legal-ops consultant starts sales calls with a free 10-minute Contract Bottleneck Scorecard (Reciprocity + Voluntary Commitment).',
               application:
-                'Prospects self-diagnose their #1 gap in their own words—making the follow-up proposal feel tailored and earned, not pushed.',
+                'Prospects self-diagnose their #1 gap in their own words, making the follow-up proposal feel tailored and earned, not pushed.',
             },
             {
               context: 'Advanced Professional Example',
               situation: 'An HR benefits platform redesigns employee retirement enrollment.',
               application:
-                'Clean Choice Architecture pairs transparent auto-enrollment (with one-click opt-out), 3 risk-labelled portfolio paths, and plain-English fee summaries—lifting participation without hiding costs.',
+                'Clean Choice Architecture pairs transparent auto-enrollment (with one-click opt-out), 3 risk-labelled portfolio paths, and plain-English fee summaries, lifting participation without hiding costs.',
             },
           ],
         },
@@ -867,19 +867,19 @@ export const module06: Module = {
               label: 'Incorrect Application (Sludge & Guilt Reciprocity)',
               copy: '"I spent 40 minutes building this free audit so you really should sign up today. Opt out of our $99 VIP pass by clicking tiny grey text: No thanks, I hate growing my business."',
               analysis:
-                'Combines confirm-shaming, guilt-tripping reciprocity, and deceptive opt-out friction—classic dark patterns.',
+                'Combines confirm-shaming, guilt-tripping reciprocity, and deceptive opt-out friction, classic dark patterns.',
             },
             {
               tier: 'average',
               label: 'Average Application (Unstructured Options)',
-              copy: '"Pick any of our 9 coaching modules individually or in 6 different custom bundles—email us to calculate."',
+              copy: '"Pick any of our 9 coaching modules individually or in 6 different custom bundles, email us to calculate."',
               analysis:
                 'Overwhelms buyers without prior preferences and adds calculation friction.',
             },
             {
               tier: 'effective',
               label: 'Effective Application (Categorised Architecture + Honest Reciprocity)',
-              copy: '"Not sure where to start? Take our 2-minute Offer Clarity Check—you’ll get a tailored 1-page action brief free with zero obligation. Ready to implement? Choose Starter (Self-Guided), Cohort (Feedback), or Advisory (Done-With-You)."',
+              copy: '"Not sure where to start? Take our 2-minute Offer Clarity Check, you’ll get a tailored 1-page action brief free with zero obligation. Ready to implement? Choose Starter (Self-Guided), Cohort (Feedback), or Advisory (Done-With-You)."',
               analysis:
                 'Delivers real upfront value, organises tiers cleanly around buyer readiness, and respects full autonomy.',
             },
@@ -895,7 +895,7 @@ export const module06: Module = {
           heading: '10. Common mistakes',
           paragraphs: ['Avoid these traps:'],
           bullets: [
-            'Claiming "3 options is a universal rule" even for expert buyers who want configurable specs—categorisation solves overload as well as fewer SKUs.',
+            'Claiming "3 options is a universal rule" even for expert buyers who want configurable specs, categorisation solves overload as well as fewer SKUs.',
             'Confusing "sludge" (friction blocking exits/refunds) with Nudge Theory.',
             'Giving away hollow clickbait and expecting Reciprocity to drive high-ticket sales.',
           ],
@@ -940,13 +940,13 @@ export const module06: Module = {
               children: [
                 {
                   id: 'ca1a',
-                  condition: 'Yes — hidden fee, confirm-shaming, or hard cancel',
+                  condition: 'Yes ,  hidden fee, confirm-shaming, or hard cancel',
                   outcome: 'Unethical Sludge / Dark Pattern',
                   recommendation: 'Remove immediately; replace with transparent opt-in and clear terms.',
                 },
                 {
                   id: 'ca1b',
-                  condition: 'No — fully transparent, helpful, and one-click reversible',
+                  condition: 'No ,  fully transparent, helpful, and one-click reversible',
                   outcome: 'Ethical Choice Architecture',
                   recommendation: 'Test clarity with 5 unfamiliar buyers and measure completion.',
                 },
@@ -963,7 +963,7 @@ export const module06: Module = {
       knowledgeCheck: [
         {
           id: 'kc-6-4-1',
-          question: 'Under what conditions is Choice Overload most likely to occur—and when can deep choice actually help?',
+          question: 'Under what conditions is Choice Overload most likely to occur, and when can deep choice actually help?',
           selfCheckHint: 'Consider buyer expertise, option comparability, and clear categorisation.',
         },
         {

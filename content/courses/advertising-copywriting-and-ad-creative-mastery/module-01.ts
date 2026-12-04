@@ -66,7 +66,7 @@ export const module01: Module = {
           heading: '1. What is it?',
           paragraphs: [
             'Advertising is paid persuasion placed in front of a defined audience to shift attention, perception, or buying behaviour at scale.',
-            'Unlike organic content, where you earn reach slowly over time, paid advertising rents immediate distribution—which means every weak word costs real money.',
+            'Unlike organic content, where you earn reach slowly over time, paid advertising rents immediate distribution, which means every weak word costs real money.',
           ],
           bullets: [
             'Brand awareness advertising builds long-term mental availability so buyers recognise and trust you later.',
@@ -77,7 +77,7 @@ export const module01: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Most failing ad accounts suffer from a mismatch between goal and copy style. A small business with a strict acquisition budget often copies the vague, poetic slogans of global consumer giants—and burns cash waiting for "brand lift" it cannot afford.',
+            'Most failing ad accounts suffer from a mismatch between goal and copy style. A small business with a strict acquisition budget often copies the vague, poetic slogans of global consumer giants, and burns cash waiting for "brand lift" it cannot afford.',
             'When you understand what each mode is built to achieve, you stop writing clever slogans where direct response is needed, and stop expecting instant sales from pure awareness creatives.',
           ],
         },
@@ -91,7 +91,7 @@ export const module01: Module = {
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'People open social feeds, search engines, and video apps to solve an immediate question or escape boredom—not to read advertisements. Attention is scarce and guarded by habit.',
+            'People open social feeds, search engines, and video apps to solve an immediate question or escape boredom, not to read advertisements. Attention is scarce and guarded by habit.',
             'Brand ads lean on repeated exposure and emotional association (familiarity bias over time). Direct-response ads rely on immediate relevance, perceived utility, and reducing the friction of taking action right now.',
           ],
         },
@@ -129,7 +129,7 @@ export const module01: Module = {
               tier: 'good',
               label: 'Good Example (Focused Direct-Response)',
               context: 'Paid social feed ad with a trial-box objective',
-              copy: 'Tired of deciding what to cook at 6:30 PM after a full workday? Get 5 chef-prepped family dinners delivered chilled—ready in 8 minutes, zero chopping. Try your first week with 40% off and skip anytime.',
+              copy: 'Tired of deciding what to cook at 6:30 PM after a full workday? Get 5 chef-prepped family dinners delivered chilled, ready in 8 minutes, zero chopping. Try your first week with 40% off and skip anytime.',
               analysis:
                 'Immediately names a familiar 6:30 PM pain, quantifies the mechanism (8 minutes, zero chopping), and lowers risk with a concrete trial offer and flexible cancellation.',
             },
@@ -299,7 +299,7 @@ export const module01: Module = {
         {
           heading: '1. What is it?',
           paragraphs: [
-            'Ad anatomy is the structural breakdown of every component inside an advertisement—visual creative, opening hook, primary text, headline, description, and call to action—working as one coordinated unit.',
+            'Ad anatomy is the structural breakdown of every component inside an advertisement, visual creative, opening hook, primary text, headline, description, and call to action, working as one coordinated unit.',
             'Customer awareness stages (popularised by Eugene Schwartz in Breakthrough Advertising) describe how much your prospect already knows about their problem, available solutions, and your specific product.',
           ],
         },
@@ -307,7 +307,7 @@ export const module01: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'If you pitch a 20% discount to someone who does not yet realise they have a problem, the discount feels irrelevant. If you spend 150 words explaining a basic problem to someone already comparing brands, you bore them.',
-            'Mapping ad anatomy to the prospect’s awareness stage keeps every element—from creative to headline—aligned with the exact mental conversation already happening in their head.',
+            'Mapping ad anatomy to the prospect’s awareness stage keeps every element, from creative to headline, aligned with the exact mental conversation already happening in their head.',
           ],
         },
         {
@@ -321,7 +321,7 @@ export const module01: Module = {
           heading: '4. Psychology behind it',
           paragraphs: [
             'Prospects filter information using relevance heuristics. When an opening line matches their current level of awareness, cognitive friction drops and they grant you the next five seconds.',
-            'Jumping too far ahead—asking for a commitment before establishing problem relevance or solution credibility—triggers immediate skepticism and scroll-away behaviour.',
+            'Jumping too far ahead, asking for a commitment before establishing problem relevance or solution credibility, triggers immediate skepticism and scroll-away behaviour.',
           ],
         },
         {
@@ -330,7 +330,7 @@ export const module01: Module = {
             'Pair the 5 Awareness Stages directly with your opening strategy:',
           ],
           bullets: [
-            'Unaware: Lead with a surprising story, observation, or hidden symptom—never the product.',
+            'Unaware: Lead with a surprising story, observation, or hidden symptom, never the product.',
             'Problem-Aware: Name the exact pain or frustration clearly so they feel understood.',
             'Solution-Aware: Lead with the desired outcome and why your mechanism works better than old alternatives.',
             'Product-Aware: Address proof, differentiation, and lingering objections.',
@@ -353,7 +353,7 @@ export const module01: Module = {
             {
               tier: 'good',
               label: 'Good Example (Matched to Problem-Aware)',
-              copy: 'Finished client work on Friday and still haven’t sent the invoice by Wednesday? LedgerFlow turns tracked project hours into ready-to-send invoices in one click—with polite automated reminders so you get paid without awkward follow-ups.',
+              copy: 'Finished client work on Friday and still haven’t sent the invoice by Wednesday? LedgerFlow turns tracked project hours into ready-to-send invoices in one click, with polite automated reminders so you get paid without awkward follow-ups.',
               analysis:
                 'Hooks the exact real-world procrastination habit, bridges smoothly into a simple mechanism, and ends with an emotionally resonant benefit.',
             },
@@ -375,7 +375,7 @@ export const module01: Module = {
             {
               context: 'Retargeting Traffic (Product-Aware Visitors)',
               situation:
-                'Headline reads "Deploy in 15 minutes—no agents required" paired with a short customer quote.',
+                'Headline reads "Deploy in 15 minutes, no agents required" paired with a short customer quote.',
               application:
                 'Skips problem explanation and attacks the #1 implementation objection directly.',
             },
@@ -396,7 +396,7 @@ export const module01: Module = {
         {
           heading: '9. Practical assignment',
           paragraphs: [
-            'Select one product and map out two complete ad anatomies—one built for Problem-Aware cold prospects and one built for Product-Aware prospects comparing options.',
+            'Select one product and map out two complete ad anatomies, one built for Problem-Aware cold prospects and one built for Product-Aware prospects comparing options.',
           ],
         },
       ],
@@ -465,7 +465,7 @@ export const module01: Module = {
             },
             {
               id: 'seg-body',
-              text: 'Sync your bank accounts in 90 seconds to see real-time cash runway, upcoming tax liabilities, and burn alerts—before surprises hit.',
+              text: 'Sync your bank accounts in 90 seconds to see real-time cash runway, upcoming tax liabilities, and burn alerts, before surprises hit.',
               annotationLabel: 'Primary Body Copy',
               explanation: 'Pairs fast setup speed with 3 tangible outcomes.',
             },

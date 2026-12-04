@@ -24,7 +24,7 @@ export const module10: Module = {
         situation:
           'Senior drafters spend 12 hours fixing city permit rejections and unlimited client layout tweaks for free or at low hourly rates, while homeowners compare $85/hour against cheap overseas freelancers.',
         prompt:
-          'Diagnose why cost-based hourly pricing destroys LineCraft’s margins and positioning—identifying reference-price traps, contribution margin swings, and value-vs-price misalignment relative to a $200k remodel.',
+          'Diagnose why cost-based hourly pricing destroys LineCraft’s margins and positioning, identifying reference-price traps, contribution margin swings, and value-vs-price misalignment relative to a $200k remodel.',
         selfCheckPoints: [
           'Did you note how hourly billing penalises speed/expertise and invites timesheet haggling?',
           'Did you calculate value-based context (avoiding a 6-week permit delay or contractor rework on a $200k build)?',
@@ -58,7 +58,7 @@ export const module10: Module = {
           'Is urgency tied strictly to real studio drafting-slot capacity and permit queue calendars?',
         ],
         debriefNote:
-          'Guaranteeing "Free unlimited revisions for any city building-code comment until approved—provided floorplan footprint stays unchanged" removes buyer fear without inviting free layout redesigns. Monthly drafting-slot caps ("4 new full sets per month") reflect real capacity.',
+          'Guaranteeing "Free unlimited revisions for any city building-code comment until approved, provided floorplan footprint stays unchanged" removes buyer fear without inviting free layout redesigns. Monthly drafting-slot caps ("4 new full sets per month") reflect real capacity.',
       },
     ],
   },
@@ -77,23 +77,23 @@ export const module10: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Pricing is the fastest lever in business—and one of the most misunderstood. Many entrepreneurs either copy whatever their closest competitor charges, add 25% onto costs without asking what the outcome is worth, or underprice so severely that every new sale pushes them closer to burnout and bankruptcy.',
+            'Pricing is the fastest lever in business, and one of the most misunderstood. Many entrepreneurs either copy whatever their closest competitor charges, add 25% onto costs without asking what the outcome is worth, or underprice so severely that every new sale pushes them closer to burnout and bankruptcy.',
             'In this lesson, you will learn the full landscape of pricing models and how to run clear Contribution Margin and Unit-Economics arithmetic so every price you set makes sound commercial sense.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'You can fix weak marketing faster than you can fix broken pricing math. A 10% price improvement on a healthy-margin offer flows straight to operating profit, whereas a careless 20% discount can wipe out 60% or more of your net margin—forcing you to sell double or triple the volume just to break even.',
+            'You can fix weak marketing faster than you can fix broken pricing math. A 10% price improvement on a healthy-margin offer flows straight to operating profit, whereas a careless 20% discount can wipe out 60% or more of your net margin, forcing you to sell double or triple the volume just to break even.',
           ],
         },
         {
           heading: '3. Core concepts',
           paragraphs: ['Master the strategic pricing toolkit and commercial math:'],
           bullets: [
-            'Cost-Based Pricing: Cost + markup. Simple floor check, yet ignores buyer value and caps upside—never price solely cost-up without checking value ceiling.',
+            'Cost-Based Pricing: Cost + markup. Simple floor check, yet ignores buyer value and caps upside, never price solely cost-up without checking value ceiling.',
             'Competitor-Based Pricing: Setting price relative to market rivals. Useful guardrail in mature commodities, dangerous when rivals are losing money or offering weaker outcomes.',
-            'Value-Based Pricing: Pricing according to economic, time, or emotional value created relative to the customer’s next-best alternative—the gold standard when differentiation is clear.',
+            'Value-Based Pricing: Pricing according to economic, time, or emotional value created relative to the customer’s next-best alternative, the gold standard when differentiation is clear.',
             'Penetration vs. Premium vs. Skimming: Penetration enters low to win rapid adoption/scale; Premium prices high alongside superior craft/status; Skimming starts high for eager early adopters before stepping down over time.',
             'Freemium, Subscription, Tiered, Bundled & Usage-Based: Freemium uses free tier for viral distribution (works ONLY when free users cost pennies and upgrade triggers are natural); Usage-Based scales price with consumption (API calls, seats, revenue); Dynamic adjusts with real-time demand/capacity (airlines, hotels).',
             'Profit Margin vs. Contribution Margin: Gross/Contribution Margin = (Price − Direct Variable Cost of Delivering 1 Unit) ÷ Price. Must leave enough room to pay fixed overhead AND Customer Acquisition Cost (CAC).',
@@ -104,7 +104,7 @@ export const module10: Module = {
           heading: '4. How it works',
           paragraphs: [
             'Smart pricing always sets TWO boundaries first: a Hard Economic Floor (direct variable delivery cost + CAC + target margin) and a Credible Value Ceiling (what the outcome saves, earns, or prevents relative to the buyer’s next-best alternative). Your sustainable price lives cleanly inside that band.',
-            'Next, pick a Value Metric—the unit your price scales with (per seat, per active location, per project sprint, per monthly outcome tier). Good value metrics rise naturally as the customer gets more value AND match your underlying delivery cost so heavy power users never turn unprofitable.',
+            'Next, pick a Value Metric, the unit your price scales with (per seat, per active location, per project sprint, per monthly outcome tier). Good value metrics rise naturally as the customer gets more value AND match your underlying delivery cost so heavy power users never turn unprofitable.',
           ],
         },
         {
@@ -139,13 +139,13 @@ export const module10: Module = {
               context: 'Business example',
               situation: 'An AI transcription SaaS switching from flat "$15/mo unlimited" to Usage-Based tiers.',
               application:
-                'Heavy podcast studios uploading 400 hours/month cost $38/mo in GPU inference—flat $15 lost cash on top users! Hour-based tiers align compute cost with customer value.',
+                'Heavy podcast studios uploading 400 hours/month cost $38/mo in GPU inference, flat $15 lost cash on top users! Hour-based tiers align compute cost with customer value.',
             },
             {
               context: 'Advanced professional example',
               situation: 'A B2B enterprise workflow vendor selling at $40k ACV with $14k CAC (sales team + implementation).',
               application:
-                'At 80% gross margin ($32k annual contribution), CAC payback sits near 5.2 months—healthy for enterprise SaaS provided annual net churn stays low.',
+                'At 80% gross margin ($32k annual contribution), CAC payback sits near 5.2 months, healthy for enterprise SaaS provided annual net churn stays low.',
             },
           ],
         },
@@ -155,15 +155,15 @@ export const module10: Module = {
           examples: [
             {
               tier: 'incorrect',
-              label: 'Incorrect Application — Below-Cost "Growth Hack"',
+              label: 'Incorrect Application ,  Below-Cost "Growth Hack"',
               context: 'New manual concierge analytics service.',
               copy: '"Let us charge $29/month unlimited custom reports to grab market share fast! Each report takes 3 analyst hours ($90 cost), we will figure out profit later."',
               analysis:
-                'Negative contribution margin on every customer—growth burns cash exponentially.',
+                'Negative contribution margin on every customer, growth burns cash exponentially.',
             },
             {
               tier: 'average',
-              label: 'Average Application — Blind Competitor Copying',
+              label: 'Average Application ,  Blind Competitor Copying',
               context: 'B2B analytics service.',
               copy: '"Competitor X charges $99/month, so let us charge $89/month to be slightly cheaper."',
               analysis:
@@ -171,7 +171,7 @@ export const module10: Module = {
             },
             {
               tier: 'effective',
-              label: 'Effective Application — Value-Metric & Margin-Grounded Pricing',
+              label: 'Effective Application ,  Value-Metric & Margin-Grounded Pricing',
               context: 'B2B analytics service for multi-location clinics.',
               copy: '"Variable delivery cost = $65/clinic/mo after template automation; paid ad + outbound CAC = $450. Priced per active clinic location ($249/mo core, $199/mo per extra site). Contribution margin ~74% ($184/mo), yielding ~2.5-month CAC payback while saving clinic directors 10 hours/month."',
               analysis:
@@ -189,7 +189,7 @@ export const module10: Module = {
           heading: '10. Common mistakes',
           paragraphs: ['Avoid these commercial pricing errors:'],
           bullets: [
-            'Forgetting founder or senior-staff delivery hours inside Variable Cost ("My time is free!"—it is not scalable).',
+            'Forgetting founder or senior-staff delivery hours inside Variable Cost ("My time is free!", it is not scalable).',
             'Launching Freemium when free users consume expensive human support or heavy AI compute.',
             'Picking a flat unlimited price when customer cost varies 100x between small and heavy users.',
           ],
@@ -221,7 +221,7 @@ export const module10: Module = {
           id: 'vb-10-1-floor-ceiling',
           type: 'process-diagram',
           title: 'Setting Viable Price Between Economic Floor & Value Ceiling',
-          caption: 'Sustainable pricing never relies on guessing—it sits cleanly above delivery + CAC costs and below credible buyer value.',
+          caption: 'Sustainable pricing never relies on guessing, it sits cleanly above delivery + CAC costs and below credible buyer value.',
           textSummary:
             'Stage 1: Calculate Variable Delivery Cost + CAC Payback (Economic Floor); Stage 2: Quantify Alternative Cost & Outcome Value (Value Ceiling); Stage 3: Select Value Metric; Stage 4: Structure Price Tier within the viable corridor.',
           stages: [
@@ -269,7 +269,7 @@ export const module10: Module = {
           id: 'kc-10-1-3',
           question: 'Suppose a subscription earns $100/mo with $30/mo direct compute/support cost, and CAC is $350. How many months to pay back CAC?',
           selfCheckHint:
-            'Contribution margin is $70/month ($100 − $30), so $350 ÷ $70 = 5 months to break even on acquisition cost—meaning Month-2 churn loses money.',
+            'Contribution margin is $70/month ($100 − $30), so $350 ÷ $70 = 5 months to break even on acquisition cost, meaning Month-2 churn loses money.',
         },
       ],
       assignment: {
@@ -316,7 +316,7 @@ export const module10: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Two identical $900 offers can feel wildly different depending on context: next to a $2,800 flagship package, $900 feels accessible; standing alone next to a $150 DIY template, $900 feels steep. Buyers rarely hold an exact internal calculator for what a service "should" cost—they rely heavily on Reference Prices, tier comparisons, and perceived quality cues.',
+            'Two identical $900 offers can feel wildly different depending on context: next to a $2,800 flagship package, $900 feels accessible; standing alone next to a $150 DIY template, $900 feels steep. Buyers rarely hold an exact internal calculator for what a service "should" cost, they rely heavily on Reference Prices, tier comparisons, and perceived quality cues.',
             'In this lesson, you will master psychological pricing, Good-Better-Best tier design, price elasticity, premium positioning, smart vs. destructive discounting, and safe real-world price testing.',
           ],
         },
@@ -331,18 +331,18 @@ export const module10: Module = {
           paragraphs: ['Master the behavioural and economic dynamics of price perception:'],
           bullets: [
             'Reference Prices & Price Anchoring: Buyers compare your tag against past prices paid, category norms, cost of the problem, or higher/lower tiers shown beside it.',
-            'Good-Better-Best (Tiered Architecture): Offering 3 meaningfully distinct levels—Essential (accessible entry), Recommended Core (highest value-per-dollar for ICP), and Premium/VIP (speed, hands-free support, priority access).',
+            'Good-Better-Best (Tiered Architecture): Offering 3 meaningfully distinct levels, Essential (accessible entry), Recommended Core (highest value-per-dollar for ICP), and Premium/VIP (speed, hands-free support, priority access).',
             'Price Sensitivity & Price Elasticity: How steeply demand drops when price rises. Elastic commodities (generic water bottles) lose volume fast on hikes; Inelastic differentiated solutions (urgent specialist medical/compliance fixes) hold steady or even gain perceived quality.',
             'Premium Positioning & Price-Quality Signal: When buyers cannot inspect invisible expertise beforehand (consulting, skincare, advisory), suspiciously cheap pricing signals low competence.',
             'Discount Strategy vs. Promotional Abuse: Frequent blanket discounts erode Reference Price and train buyers to wait; strategic seasonal, annual-prepay, or bundle bonuses preserve base price integrity.',
-            'Price Testing: Measuring real conversion × contribution profit across different price points (cohort-by-cohort or clean split tests—avoiding showing two people the exact same identical offer at different random prices simultaneously where resentment occurs).',
+            'Price Testing: Measuring real conversion × contribution profit across different price points (cohort-by-cohort or clean split tests, avoiding showing two people the exact same identical offer at different random prices simultaneously where resentment occurs).',
           ],
         },
         {
           heading: '4. How it works',
           paragraphs: [
-            'Design Good-Better-Best tiers using genuine differentiation—never hollow fillers. Space prices clearly (for example, 1x / 2x / 3.5x or clear value steps) so the middle tier delivers obvious breadth for the core segment while the top tier adds high-margin convenience, speed, or custom access for the 15–20% who value time over money.',
-            'To test prices ethically without alienating existing buyers: test higher prices on NEW incoming cohorts or newly upgraded V2 packages rather than silently charging two identical checkout visitors different fees on the same page. Track total Contribution Profit (Conversions × Margin), NOT just conversion rate—a slightly lower conversion rate at a 40% higher price often produces much higher net profit and happier clients!',
+            'Design Good-Better-Best tiers using genuine differentiation, never hollow fillers. Space prices clearly (for example, 1x / 2x / 3.5x or clear value steps) so the middle tier delivers obvious breadth for the core segment while the top tier adds high-margin convenience, speed, or custom access for the 15–20% who value time over money.',
+            'To test prices ethically without alienating existing buyers: test higher prices on NEW incoming cohorts or newly upgraded V2 packages rather than silently charging two identical checkout visitors different fees on the same page. Track total Contribution Profit (Conversions × Margin), NOT just conversion rate, a slightly lower conversion rate at a 40% higher price often produces much higher net profit and happier clients!',
           ],
         },
         {
@@ -377,7 +377,7 @@ export const module10: Module = {
               context: 'Business example',
               situation: 'A fractional operations consultant moves from one $2,500 option to 3 tiers ($1,500 DIY Audit / $3,500 Guided Sprint / $7,500 Done-With-Team).',
               application:
-                'Budget buyers still enter at $1,500, core clients pick $3,500 comfortably, and 20% choose $7,500—raising average deal size sharply.',
+                'Budget buyers still enter at $1,500, core clients pick $3,500 comfortably, and 20% choose $7,500, raising average deal size sharply.',
             },
             {
               context: 'Advanced professional example',
@@ -393,7 +393,7 @@ export const module10: Module = {
           examples: [
             {
               tier: 'incorrect',
-              label: 'Incorrect Application — Constant Flash-Sale Training',
+              label: 'Incorrect Application ,  Constant Flash-Sale Training',
               context: 'Online education brand.',
               copy: 'Runs "50% OFF LAST CHANCE" every two weeks year-round.',
               analysis:
@@ -401,17 +401,17 @@ export const module10: Module = {
             },
             {
               tier: 'average',
-              label: 'Average Application — Arbitrarily Guessing ".99" Charm Pricing',
+              label: 'Average Application ,  Arbitrarily Guessing ".99" Charm Pricing',
               context: 'High-ticket B2B consulting.',
               copy: '"Enterprise Security Audit: $14,999.99!"',
               analysis:
-                'Charm ".99" endings signal retail bargain bins—clashing with premium B2B authority where clean rounded numbers ($15,000) signal confidence.',
+                'Charm ".99" endings signal retail bargain bins, clashing with premium B2B authority where clean rounded numbers ($15,000) signal confidence.',
             },
             {
               tier: 'effective',
-              label: 'Effective Application — Clean 3-Tier Anchoring + Value-Preserving Incentives',
+              label: 'Effective Application ,  Clean 3-Tier Anchoring + Value-Preserving Incentives',
               context: 'B2B productised design & research studio.',
-              copy: '"Three clear options: Audit ($2,200), Full Redesign Sprint ($5,500 — Core), Priority Embedded Sprint ($9,800). Need faster launch? Prepay annual quarterly cadence to include usability testing bonus rather than slashing base rates."',
+              copy: '"Three clear options: Audit ($2,200), Full Redesign Sprint ($5,500 ,  Core), Priority Embedded Sprint ($9,800). Need faster launch? Prepay annual quarterly cadence to include usability testing bonus rather than slashing base rates."',
               analysis:
                 'Uses honest tier anchoring, clean prestige pricing, and bonus-based incentives that protect reference price.',
             },
@@ -428,7 +428,7 @@ export const module10: Module = {
           paragraphs: ['Avoid these pricing-psychology errors:'],
           bullets: [
             'Using bargain-bin ".99" endings on high-trust luxury or B2B advisory offers.',
-            'Running A/B price tests simultaneously on the exact same audience page—when buyers compare screenshots, trust collapses.',
+            'Running A/B price tests simultaneously on the exact same audience page, when buyers compare screenshots, trust collapses.',
             'Evaluating price changes by conversion rate alone instead of Contribution Profit per visitor.',
           ],
         },
@@ -450,7 +450,7 @@ export const module10: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Price communicates quality, anchors comparisons, and protects profit. Structure clear Good-Better-Best tiers, avoid destroying your reference price with constant discounts, and always test price changes by total contribution profit—not raw conversion rate alone.',
+            'Price communicates quality, anchors comparisons, and protects profit. Structure clear Good-Better-Best tiers, avoid destroying your reference price with constant discounts, and always test price changes by total contribution profit, not raw conversion rate alone.',
           ],
         },
       ],
@@ -466,18 +466,18 @@ export const module10: Module = {
           rightLabel: 'Strategic & Margin Role',
           rows: [
             {
-              dimension: 'GOOD — Essential ($1x)',
+              dimension: 'GOOD ,  Essential ($1x)',
               left: 'Budget-conscious or cautious newcomers wanting core DIY/diagnostic outcome.',
               right: 'Lowers entry barrier without discounting core brand; captures price-elastic segment.',
             },
             {
-              dimension: 'BETTER — Core Target (~2x–2.5x)',
+              dimension: 'BETTER ,  Core Target (~2x–2.5x)',
               left: 'Primary ICP wanting full guided outcome, key templates, and clear proof.',
               right: 'Highest volume & clearest value-per-dollar anchor; drives primary profit engine.',
               takeaway: 'Design around your core ICP first.',
             },
             {
-              dimension: 'BEST — Premium (~3.5x–5x)',
+              dimension: 'BEST ,  Premium (~3.5x–5x)',
               left: 'Time-starved or high-stakes buyers wanting speed, priority access, or Done-For-You.',
               right: 'High-margin upside capture + lifts reference anchor making Better look fair.',
             },
@@ -549,7 +549,7 @@ export const module10: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Even when a buyer loves your offer and understands the price, two silent brakes still hold their hand off the checkout button: fear of making a costly mistake ("What if this fails?") and lazy procrastination ("I will deal with this next month"). Guarantees and bonuses release the first brake; honest scarcity and urgency release the second.',
-            'Yet done dishonestly—fake timers, impossible promises, inflated bonus junk—these exact mechanisms turn customers cynical fast. In this lesson, you will learn when guarantees, bonuses, scarcity, and urgency elevate trust AND when they backfire.',
+            'Yet done dishonestly, fake timers, impossible promises, inflated bonus junk, these exact mechanisms turn customers cynical fast. In this lesson, you will learn when guarantees, bonuses, scarcity, and urgency elevate trust AND when they backfire.',
           ],
         },
         {
@@ -566,7 +566,7 @@ export const module10: Module = {
             'Conditional Guarantees: Refund or free extra work applies ONLY if the buyer completes clearly stated effort milestones ("Attend all 4 labs and submit your draft"). Protects against lazy non-implementers while reassuring serious buyers!',
             'Performance & Service Guarantees: Tied to measurable deliverables or SLA ("Draft delivered in 10 business days or 25% fee waived"; "Fix any city code comment free"). Note: never guarantee financial revenue outcomes you cannot control independently.',
             'Guarantee Economics & Abuse Prevention: Verify Net Impact = (Lift in Gross Profit from Extra Sales) − (Refund/Redo Delivery Cost). Exclude custom sunk third-party expenses (ad spend, printing) cleanly.',
-            'Bonus Selection, Stacking & Relevance: Bonuses must solve concrete adjacent friction and remain believable—never inflate fake retail tags.',
+            'Bonus Selection, Stacking & Relevance: Bonuses must solve concrete adjacent friction and remain believable, never inflate fake retail tags.',
             'Real Scarcity vs. False Scarcity: Real = actual finite cohort seats, physical batch inventory, or team hours; False = fake "only 3 left" on unlimited PDFs.',
             'Genuine Urgency vs. False Urgency: Genuine = cohort start date, seasonal tax deadline, or scheduled annual price rise; False = evergreen timers resetting on page refresh.',
           ],
@@ -596,7 +596,7 @@ export const module10: Module = {
           scenarios: [
             {
               context: 'Everyday example',
-              situation: 'A local tyre shop promising "Free flat repair & rotation for the life of the tread—provided you keep 6-month pressure checks."',
+              situation: 'A local tyre shop promising "Free flat repair & rotation for the life of the tread, provided you keep 6-month pressure checks."',
               application:
                 'Conditional service guarantee builds huge neighbourhood loyalty while preventing abuse from neglected bald tyres.',
             },
@@ -616,7 +616,7 @@ export const module10: Module = {
               context: 'Advanced professional example',
               situation: 'A SaaS enterprise implementation partner.',
               application:
-                'Service Guarantee: "Go-live in 30 days or our team works additional configuration weeks at $0 fee—conditional on your IT lead supplying sandbox credentials by Day 3."',
+                'Service Guarantee: "Go-live in 30 days or our team works additional configuration weeks at $0 fee, conditional on your IT lead supplying sandbox credentials by Day 3."',
             },
           ],
         },
@@ -626,15 +626,15 @@ export const module10: Module = {
           examples: [
             {
               tier: 'incorrect',
-              label: 'Incorrect Application — Fake Scarcity + Uncontrolled Revenue Promise',
+              label: 'Incorrect Application ,  Fake Scarcity + Uncontrolled Revenue Promise',
               context: 'B2B lead-gen agency pitch.',
-              copy: '"GUARANTEED $100K IN 60 DAYS OR FULL REFUND! HURRY: Only 1 spot left—timer ends in 12 minutes!"',
+              copy: '"GUARANTEED $100K IN 60 DAYS OR FULL REFUND! HURRY: Only 1 spot left, timer ends in 12 minutes!"',
               analysis:
                 'Promises sales revenue the agency does not fully control (client sales team/product quality), uses fake urgency, and attracts predatory refund-chasers.',
             },
             {
               tier: 'average',
-              label: 'Average Application — Generic Unconditional Refund on Heavy Labour',
+              label: 'Average Application ,  Generic Unconditional Refund on Heavy Labour',
               context: 'Custom branding studio.',
               copy: '"100% money-back guarantee if you are not satisfied at the end of our 6-week brand build."',
               analysis:
@@ -642,9 +642,9 @@ export const module10: Module = {
             },
             {
               tier: 'effective',
-              label: 'Effective Application — Conditional/Milestone Guarantee + Honest Cohort Cap',
+              label: 'Effective Application ,  Conditional/Milestone Guarantee + Honest Cohort Cap',
               context: '6-week B2B Financial Forecasting Cohort ($890).',
-              copy: '"Work-With-Us Guarantee: Attend the first 2 weekly live labs and build your draft P&L template; if you do not find the framework immediately practical, email before Week 3 for a full 100% refund. Cohort capped at 18 founders so every spreadsheet gets live instructor feedback—enrollment closes Thursday 6pm before Monday kickoff."',
+              copy: '"Work-With-Us Guarantee: Attend the first 2 weekly live labs and build your draft P&L template; if you do not find the framework immediately practical, email before Week 3 for a full 100% refund. Cohort capped at 18 founders so every spreadsheet gets live instructor feedback, enrollment closes Thursday 6pm before Monday kickoff."',
               analysis:
                 'Zero ambiguity, rewards serious action, blocks lazy freeloaders, and grounds urgency in real coaching bandwidth.',
             },
@@ -661,8 +661,8 @@ export const module10: Module = {
           paragraphs: ['Avoid these trust and margin killers:'],
           bullets: [
             'Guaranteeing outcomes you cannot control (like guaranteeing client revenue when their product or close rate stinks).',
-            'Writing 800-word legalese refund exclusions that feel like a trap—keep conditions short, plain, and fair.',
-            'Using fake urgency once—customers remember betrayal far longer than any temporary sales lift.',
+            'Writing 800-word legalese refund exclusions that feel like a trap, keep conditions short, plain, and fair.',
+            'Using fake urgency once, customers remember betrayal far longer than any temporary sales lift.',
           ],
         },
         {
@@ -683,7 +683,7 @@ export const module10: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Guarantees, relevant bonuses, and genuine urgency close the gap between trust and action—when built on real operational limits, fair shared responsibility, and sound unit economics.',
+            'Guarantees, relevant bonuses, and genuine urgency close the gap between trust and action, when built on real operational limits, fair shared responsibility, and sound unit economics.',
           ],
         },
       ],

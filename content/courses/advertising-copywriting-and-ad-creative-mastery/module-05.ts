@@ -46,7 +46,7 @@ export const module05: Module = {
           'Is the objection handled naturally before the CTA?',
         ],
         debriefNote:
-          'Long-form copy does not mean wordy copy—it means earning extra reading time by answering every real buyer question in logical order.',
+          'Long-form copy does not mean wordy copy, it means earning extra reading time by answering every real buyer question in logical order.',
       },
     ],
   },
@@ -277,8 +277,8 @@ export const module05: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Listing raw features forces the prospect to do mental homework ("Okay, it has dual-band Wi-Fi—so what does that fix for me?"). Most buyers simply scroll away rather than figure it out.',
-            'Without a clear USP, your ad merely educates the market on the category—and prospects end up buying from a cheaper or better-known competitor.',
+            'Listing raw features forces the prospect to do mental homework ("Okay, it has dual-band Wi-Fi, so what does that fix for me?"). Most buyers simply scroll away rather than figure it out.',
+            'Without a clear USP, your ad merely educates the market on the category, and prospects end up buying from a cheaper or better-known competitor.',
           ],
         },
         {
@@ -336,7 +336,7 @@ export const module05: Module = {
             {
               context: 'Global Remote Hiring Payroll Ad',
               situation:
-                'Every competitor claims "Easy global payroll." The ad anchors on one clear USP: "Pay contractors in 120 currencies from one invoice—with local tax forms generated automatically before payday."',
+                'Every competitor claims "Easy global payroll." The ad anchors on one clear USP: "Pay contractors in 120 currencies from one invoice, with local tax forms generated automatically before payday."',
               application:
                 'Pairs the concrete mechanism (one consolidated invoice + automated local forms) directly with the finance lead’s biggest fear (compliance errors).',
             },
@@ -395,7 +395,7 @@ export const module05: Module = {
               name: 'Distinct Mechanism',
               role: 'term',
               meaning: 'The specific feature, process, or constraint that makes it work.',
-              leverHint: 'Be concrete—name how it works, not vague magic.',
+              leverHint: 'Be concrete, name how it works, not vague magic.',
             },
             {
               symbol: 'O',
@@ -462,13 +462,13 @@ export const module05: Module = {
       objectives: [
         'Handle top purchase objections directly inside ad copy without sounding defensive.',
         'Write conversion-focused CTAs that clarify the next step and lower action friction.',
-        'Decide when short-form punchy copy beats long-form story/explanation copy—and vice versa.',
+        'Decide when short-form punchy copy beats long-form story/explanation copy, and vice versa.',
       ],
       sections: [
         {
           heading: '1. What is it?',
           paragraphs: [
-            'Objection handling in ad copy neutralises the biggest doubts—price, setup effort, time, or skepticism—before the prospect clicks away.',
+            'Objection handling in ad copy neutralises the biggest doubts, price, setup effort, time, or skepticism, before the prospect clicks away.',
             'A Call to Action (CTA) tells the reader exactly what to do next and what they get on the other side of the click. Short-form vs. long-form copy is the strategic choice between 20–50 words of fast punch and 120–300+ words of deeper persuasion.',
           ],
         },
@@ -476,13 +476,13 @@ export const module05: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Even when a prospect wants your outcome, one unanswered question ("Do I have to enter a card?" or "Will this work on Mac?") silently kills the click.',
-            'Meanwhile, weak CTAs like "Click here" or "Learn more" ask for effort without reinforcing value—and picking the wrong copy length wastes either attention (too long for impulse buys) or trust (too short for high-ticket offers).',
+            'Meanwhile, weak CTAs like "Click here" or "Learn more" ask for effort without reinforcing value, and picking the wrong copy length wastes either attention (too long for impulse buys) or trust (too short for high-ticket offers).',
           ],
         },
         {
           heading: '3. How does it work?',
           paragraphs: [
-            'Handle objections in one of three ways: parenthetical reassurance ("Setup takes 4 minutes—no coding"), direct contrast ("Less than $1/day"), or risk reversal ("30-day full refund").',
+            'Handle objections in one of three ways: parenthetical reassurance ("Setup takes 4 minutes, no coding"), direct contrast ("Less than $1/day"), or risk reversal ("30-day full refund").',
             'Choose copy length based on **price, complexity, and awareness**: low-cost impulse items or warm retargeting respond well to short-form; unfamiliar mechanisms, B2B services, and higher-ticket offers often reward long-form explanation.',
           ],
         },
@@ -499,7 +499,7 @@ export const module05: Module = {
             'Use the 3-Part Conversion CTA + Length Rule:',
           ],
           bullets: [
-            'Value-First CTA Formula: [Action Verb] + [Specific Deliverable] + [Friction Reducer] — e.g., "Start Your 14-Day Free Trial (No Card Needed)."',
+            'Value-First CTA Formula: [Action Verb] + [Specific Deliverable] + [Friction Reducer] ,  e.g., "Start Your 14-Day Free Trial (No Card Needed)."',
             'Short-Form Rule (Under 50 words): Low ticket, visually obvious product, or warm retargeting.',
             'Long-Form Rule (120–250+ words): High ticket, unfamiliar mechanism, B2B buying committees, or cold skepticism.',
           ],
@@ -520,7 +520,7 @@ export const module05: Module = {
             {
               tier: 'good',
               label: 'Good Example (Longer Clarity + Objection Pre-Emption + Specific CTA)',
-              copy: 'Most SaaS blogs publish 12 generic articles a month and wonder why pipeline stays flat. We interview your sales team, build bottom-of-funnel comparison and use-case pages, and ship 4 revenue-focused assets a month on a rolling 30-day plan—no 12-month lock-in. See 3 live client teardown samples before booking a call.',
+              copy: 'Most SaaS blogs publish 12 generic articles a month and wonder why pipeline stays flat. We interview your sales team, build bottom-of-funnel comparison and use-case pages, and ship 4 revenue-focused assets a month on a rolling 30-day plan, no 12-month lock-in. See 3 live client teardown samples before booking a call.',
               analysis:
                 'Diagnoses why past agencies failed, clarifies deliverables, kills the long-contract objection, and uses a zero-pressure "See 3 samples" CTA.',
             },
@@ -535,7 +535,7 @@ export const module05: Module = {
             {
               context: 'Cold Novel Serum vs. Warm Cart Abandoner',
               situation:
-                'On cold traffic, a 160-word educational ad explains why niacinamide + zinc calms redness without stripping moisture. On warm retargeting, a 22-word ad says: "Still thinking it over? Try our Barrier Serum risk-free for 45 days—free shipping on your first bottle."',
+                'On cold traffic, a 160-word educational ad explains why niacinamide + zinc calms redness without stripping moisture. On warm retargeting, a 22-word ad says: "Still thinking it over? Try our Barrier Serum risk-free for 45 days, free shipping on your first bottle."',
               application:
                 'Length expands when education is needed and compresses once the buyer already knows the product.',
             },
@@ -556,7 +556,7 @@ export const module05: Module = {
         {
           heading: '9. Practical assignment',
           paragraphs: [
-            'Write both a short-form and long-form ad for a chosen offer—explicitly matching copy length, objection handling, and CTA friction to two different price/awareness situations.',
+            'Write both a short-form and long-form ad for a chosen offer, explicitly matching copy length, objection handling, and CTA friction to two different price/awareness situations.',
           ],
         },
       ],
@@ -612,7 +612,7 @@ export const module05: Module = {
               stepNumber: 3,
               title: 'Attach a Friction Reducer',
               action: 'Remove card, call, or commitment anxiety in 3–5 words.',
-              example: 'After: "Get Your Free 2-Minute Speed Audit—No Login Required"',
+              example: 'After: "Get Your Free 2-Minute Speed Audit, No Login Required"',
             },
           ],
         },

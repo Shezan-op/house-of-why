@@ -11,7 +11,7 @@ export const module08: Module = {
     title: 'The Skeptical Customer',
     personaRole: 'Advisory & Conversion Strategist',
     scenarioBrief:
-      'You are advising a boutique B2B AI automation consultancy pitching a $6,500 "Customer Support Triage & Knowledge-Base System" to Elena, VP of Operations at a 60-person healthcare-adjacent logistics firm. Elena has been burned twice before by overpromising agencies. She says: "Sounds interesting, we just don’t have the budget right now—maybe circle back next year."',
+      'You are advising a boutique B2B AI automation consultancy pitching a $6,500 "Customer Support Triage & Knowledge-Base System" to Elena, VP of Operations at a 60-person healthcare-adjacent logistics firm. Elena has been burned twice before by overpromising agencies. She says: "Sounds interesting, we just don’t have the budget right now, maybe circle back next year."',
     constraints: [
       'Do NOT push harder or offer a desperate discount.',
       'Diagnose which of the 5 Perceived Risk dimensions drive Elena’s polite "no budget" deflection.',
@@ -22,7 +22,7 @@ export const module08: Module = {
         id: 'sim-m8-stage-1',
         stageTitle: 'Stage 1: Diagnosing Hidden Risk Behind the Polite Excuse',
         situation:
-          'Elena’s company actually spends $14,000/month on overtime support contractors—so "no budget" is almost certainly a polite shield. Clues: her firm handles sensitive client shipping/patient-adjacent records, and her previous vendor vanished mid-project leaving broken scripts.',
+          'Elena’s company actually spends $14,000/month on overtime support contractors, so "no budget" is almost certainly a polite shield. Clues: her firm handles sensitive client shipping/patient-adjacent records, and her previous vendor vanished mid-project leaving broken scripts.',
         prompt:
           'Diagnose Elena’s hidden resistance across all 5 Perceived Risk types (Financial, Performance, Social, Psychological, Privacy) and name the top 2 blockers driving her hesitation.',
         selfCheckPoints: [
@@ -38,7 +38,7 @@ export const module08: Module = {
         situation:
           'Your sales deck currently says: "10x faster support! Trusted by top innovators! 100% accuracy guaranteed!"',
         prompt:
-          'Replace those empty claims with specific, verifiable Trust Signals, Demonstrations, Case-Study structure, and Transparency—including openly stating what your system will NOT automate.',
+          'Replace those empty claims with specific, verifiable Trust Signals, Demonstrations, Case-Study structure, and Transparency, including openly stating what your system will NOT automate.',
         selfCheckPoints: [
           'Did you strip out exaggerated "100% accuracy" claims in favour of verifiable live sandbox demos and realistic scope boundaries?',
           'Did you include explicit data-privacy and human-escalation safeguards?',
@@ -77,20 +77,20 @@ export const module08: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Every commercial transaction requires a bridge of trust. In modern markets flooded with exaggerated promises and AI-generated hype, buyers assume claims are inflated until proven otherwise. In this lesson, you will learn how trust actually forms—and how to replace adjectives ("best, fastest, revolutionary") with concrete proof.',
+            'Every commercial transaction requires a bridge of trust. In modern markets flooded with exaggerated promises and AI-generated hype, buyers assume claims are inflated until proven otherwise. In this lesson, you will learn how trust actually forms, and how to replace adjectives ("best, fastest, revolutionary") with concrete proof.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'When trust is low, buyers demand steep discounts, stall indefinitely, or walk away—no matter how smart your offer structure looks. Conversely, high-trust brands command healthy margins and faster decisions because buyers feel safe.',
+            'When trust is low, buyers demand steep discounts, stall indefinitely, or walk away, no matter how smart your offer structure looks. Conversely, high-trust brands command healthy margins and faster decisions because buyers feel safe.',
           ],
         },
         {
           heading: '3. Core concepts',
           paragraphs: ['Understand the architecture of credibility and evidence:'],
           bullets: [
-            'Trust Formation: Built on three pillars—Ability/Competence (can you actually deliver?), Integrity/Honesty (do you tell the whole truth, including limits?), and Benevolence/Alignment (do you care about the buyer’s outcome, not just your commission?).',
+            'Trust Formation: Built on three pillars, Ability/Competence (can you actually deliver?), Integrity/Honesty (do you tell the whole truth, including limits?), and Benevolence/Alignment (do you care about the buyer’s outcome, not just your commission?).',
             'Authority vs Expertise: Authority is recognised standing or credentials; Expertise is demonstrated mastery of the real problem and edge cases. Explaining trade-offs clearly proves expertise faster than bragging.',
             'Testimonials vs Case Studies: Testimonials capture authentic customer voice and sentiment; Case Studies document Starting State -> Obstacle -> Specific Mechanism Applied -> Verified Result + Context.',
             'Demonstrations & Evidence: Showing the mechanism working live (video walkthrough, sample audit, transparent benchmark, third-party certification) beats telling.',
@@ -100,19 +100,19 @@ export const module08: Module = {
         {
           heading: '4. How it works',
           paragraphs: [
-            'Follow the "Show, Bound, Verify" Trust Loop: (1) Show the mechanism in action (don’t hide behind vague abstractions); (2) Bound your promise honestly (explain where it works and where it doesn’t—honest limits boost believability); (3) Verify with specific, contextualised evidence from buyers resembling your prospect.',
+            'Follow the "Show, Bound, Verify" Trust Loop: (1) Show the mechanism in action (don’t hide behind vague abstractions); (2) Bound your promise honestly (explain where it works and where it doesn’t, honest limits boost believability); (3) Verify with specific, contextualised evidence from buyers resembling your prospect.',
           ],
         },
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Why does admitting a small flaw or limitation increase trust? Because buyers know nothing is 100% effortless for everyone. When an offer admits "This is NOT a fit if your team does under 20 orders a week," prospects immediately trust the remaining claims far more—recognising an honest advisor rather than a hype merchant.',
+            'Why does admitting a small flaw or limitation increase trust? Because buyers know nothing is 100% effortless for everyone. When an offer admits "This is NOT a fit if your team does under 20 orders a week," prospects immediately trust the remaining claims far more, recognising an honest advisor rather than a hype merchant.',
           ],
         },
         {
           heading: '6. Frameworks and models',
           paragraphs: [
-            'The Evidence Hierarchy (Weakest to Strongest): 1. Empty Adjective Claim ("Best in class!") -> 2. Unattributed Quote ("Loved it! — S.K.") -> 3. Specific Contextual Testimonial -> 4. Before/After Documented Case Study -> 5. Live Demonstration / Sample Deliverable -> 6. Independent Third-Party Verification or Audit.',
+            'The Evidence Hierarchy (Weakest to Strongest): 1. Empty Adjective Claim ("Best in class!") -> 2. Unattributed Quote ("Loved it! ,  S.K.") -> 3. Specific Contextual Testimonial -> 4. Before/After Documented Case Study -> 5. Live Demonstration / Sample Deliverable -> 6. Independent Third-Party Verification or Audit.',
           ],
         },
         {
@@ -152,7 +152,7 @@ export const module08: Module = {
             {
               tier: 'incorrect',
               label: 'Incorrect Application (Inflated Claims & Fake Proof)',
-              copy: '"Guaranteed 10x ROI in 14 days for ANY business! As featured on Forbes (bought contributor badge). — John D., CEO."',
+              copy: '"Guaranteed 10x ROI in 14 days for ANY business! As featured on Forbes (bought contributor badge). ,  John D., CEO."',
               analysis:
                 'Unbounded exaggeration plus misleading badge flexing destroys trust with experienced buyers.',
             },
@@ -166,7 +166,7 @@ export const module08: Module = {
             {
               tier: 'effective',
               label: 'Effective Application (Mechanism Demo + Bounded Case Proof)',
-              copy: '"See a 4-minute unedited teardown of how we cut onboarding drop-off from 48% to 21% for a 22-person B2B logistics tool—and read our 3 readiness requirements before booking."',
+              copy: '"See a 4-minute unedited teardown of how we cut onboarding drop-off from 48% to 21% for a 22-person B2B logistics tool, and read our 3 readiness requirements before booking."',
               analysis:
                 'Combines live demonstration, specific contextual proof, and honest qualification boundaries.',
             },
@@ -205,7 +205,7 @@ export const module08: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Trust is not claimed—it is demonstrated through visible competence, verified contextual evidence, and the honesty to state clear boundaries.',
+            'Trust is not claimed, it is demonstrated through visible competence, verified contextual evidence, and the honesty to state clear boundaries.',
           ],
         },
       ],
@@ -323,13 +323,13 @@ export const module08: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'When a prospect hesitates, they rarely say, "I am experiencing severe psychological and social performance anxiety." Instead, they say, "Let me think about it," or "We don’t have budget right now."',
-            'In this lesson, you will learn the five distinct types of Perceived Risk buyers carry into a purchase—and how to diagnose and resolve the real hidden objection rather than arguing with surface excuses.',
+            'In this lesson, you will learn the five distinct types of Perceived Risk buyers carry into a purchase, and how to diagnose and resolve the real hidden objection rather than arguing with surface excuses.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Offering a 20% discount to someone suffering from Social Risk ("What if my boss hates this?") or Privacy Risk ("Is my client data safe?") does nothing—it only cuts your margin while leaving their real fear untouched. Accurate objection diagnosis saves deals, improves offers upstream, and removes pushy sales pressure.',
+            'Offering a 20% discount to someone suffering from Social Risk ("What if my boss hates this?") or Privacy Risk ("Is my client data safe?") does nothing, it only cuts your margin while leaving their real fear untouched. Accurate objection diagnosis saves deals, improves offers upstream, and removes pushy sales pressure.',
           ],
         },
         {
@@ -355,7 +355,7 @@ export const module08: Module = {
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Many buyers hide Social and Psychological risks because admitting "I’m worried I’ll look bad in front of my board" or "I’m intimidated by complex tech" feels vulnerable. "Price" and "Timing" are socially acceptable masks. Respecting that dignity—and proactively resolving unvoiced fears—builds immediate safety.',
+            'Many buyers hide Social and Psychological risks because admitting "I’m worried I’ll look bad in front of my board" or "I’m intimidated by complex tech" feels vulnerable. "Price" and "Timing" are socially acceptable masks. Respecting that dignity, and proactively resolving unvoiced fears, builds immediate safety.',
           ],
         },
         {
@@ -372,7 +372,7 @@ export const module08: Module = {
               context: 'Everyday Example',
               situation: 'Hesitating to try a new local barber before a wedding.',
               application:
-                'Zero financial risk ($30)—huge Social and Psychological risk ("What if I hate my haircut in every wedding photo?").',
+                'Zero financial risk ($30), huge Social and Psychological risk ("What if I hate my haircut in every wedding photo?").',
             },
             {
               context: 'Consumer Example',
@@ -415,7 +415,7 @@ export const module08: Module = {
             {
               tier: 'effective',
               label: 'Effective Application (Calm Diagnosis + Targeted Risk Relief)',
-              copy: '"Totally fair—usually when teams pause here, it’s either worry about pulling staff off Q3 projects during setup (Performance/Effort), or needing clear security & ROI numbers for finance (Privacy/Social). Which feels closer for your team?"',
+              copy: '"Totally fair, usually when teams pause here, it’s either worry about pulling staff off Q3 projects during setup (Performance/Effort), or needing clear security & ROI numbers for finance (Privacy/Social). Which feels closer for your team?"',
               analysis:
                 'Gives dignified permission to share the real barrier and unlocks exact resolution.',
             },
@@ -424,7 +424,7 @@ export const module08: Module = {
         {
           heading: '9. Practical application',
           paragraphs: [
-            'Build a 5-Risk Inventory for your main offer right now: write one honest bullet under Financial, Performance, Social, Psychological, and Privacy risk. If you think "Privacy doesn’t apply to us," check again—even email newsletters, coaching forms, or payment links trigger privacy hesitation.',
+            'Build a 5-Risk Inventory for your main offer right now: write one honest bullet under Financial, Performance, Social, Psychological, and Privacy risk. If you think "Privacy doesn’t apply to us," check again, even email newsletters, coaching forms, or payment links trigger privacy hesitation.',
           ],
         },
         {
@@ -444,7 +444,7 @@ export const module08: Module = {
             '2. Pre-empt the top 2 risks inside offer structure (pilot, terms, privacy, onboarding support).',
             '3. When an objection arises, validate without defensiveness.',
             '4. Ask a calm either/or diagnostic question to isolate the real risk layer.',
-            '5. Match the exact risk layer with evidence or structural protection—not blanket discounts.',
+            '5. Match the exact risk layer with evidence or structural protection, not blanket discounts.',
           ],
         },
         {
@@ -454,7 +454,7 @@ export const module08: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Objections are rarely walls—they are unaddressed risk signals. When you diagnose which of the five risk dimensions is actually firing and engineer real safety into your offer, resistance dissolves naturally.',
+            'Objections are rarely walls, they are unaddressed risk signals. When you diagnose which of the five risk dimensions is actually firing and engineer real safety into your offer, resistance dissolves naturally.',
           ],
         },
       ],
@@ -521,7 +521,7 @@ export const module08: Module = {
         {
           id: 'kc-8-2-2',
           question: 'Give an example of Social Risk and an offer mechanism that lowers it.',
-          selfCheckHint: 'Think about a manager pitching a vendor internally—what protects their reputation?',
+          selfCheckHint: 'Think about a manager pitching a vendor internally, what protects their reputation?',
         },
         {
           id: 'kc-8-2-3',

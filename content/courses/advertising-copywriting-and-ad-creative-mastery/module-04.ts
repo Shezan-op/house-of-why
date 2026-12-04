@@ -13,7 +13,7 @@ export const module04: Module = {
     scenarioBrief:
       'TaskPulse is a $19/seat/month project tracker competing against massive incumbents. Right now, every ad in the account says "Manage Projects Faster with TaskPulse" and performance has stalled. Your goal is to unlock fresh creative territory.',
     constraints: [
-      'Create 4 genuinely different angles—not 4 rewordings of "save time".',
+      'Create 4 genuinely different angles, not 4 rewordings of "save time".',
       'Include at least one proof/logic angle and one pattern-interrupt angle.',
       'Explain which buyer motivation each angle targets.',
     ],
@@ -45,7 +45,7 @@ export const module04: Module = {
           'Does each visual reinforce the exact angle rather than showing generic UI screenshots?',
         ],
         debriefNote:
-          'True creative testing tests distinct angles paired with matching visuals—not minor punctuation tweaks.',
+          'True creative testing tests distinct angles paired with matching visuals, not minor punctuation tweaks.',
       },
     ],
   },
@@ -64,13 +64,13 @@ export const module04: Module = {
         {
           heading: '1. What is it?',
           paragraphs: [
-            'An advertising angle is the central persuasive premise—the specific lens, entry point, or reason why a particular buyer should care about your product right now.',
+            'An advertising angle is the central persuasive premise, the specific lens, entry point, or reason why a particular buyer should care about your product right now.',
             'Whereas a hook is the opening line and a format is the wrapper (static image, video, carousel), the angle is the core argument underneath.',
           ],
           bullets: [
             'Problem-based angle: Leads with a sharp, recognizable frustration the prospect wants gone.',
             'Benefit-based angle: Leads with the tangible positive outcome or gain the buyer wants.',
-            'Emotional angle: Leads with how the situation feels—relief, pride, calm, confidence, or freedom.',
+            'Emotional angle: Leads with how the situation feels, relief, pride, calm, confidence, or freedom.',
             'Offer-led angle: Leads with an irresistible deal structure, guarantee, bundle, or entry mechanism.',
           ],
         },
@@ -85,7 +85,7 @@ export const module04: Module = {
           heading: '3. How does it work?',
           paragraphs: [
             'Start with one product and list its core triggers: What hurts? What improves? What does it feel like? What makes trying it feel safe? Each answer forms a separate creative lane.',
-            'Once you pick an angle, every part of the ad—visual, hook, body, and CTA—commits 100% to that single argument instead of cramming four competing angles into one messy paragraph.',
+            'Once you pick an angle, every part of the ad, visual, hook, body, and CTA, commits 100% to that single argument instead of cramming four competing angles into one messy paragraph.',
           ],
         },
         {
@@ -123,7 +123,7 @@ export const module04: Module = {
             {
               tier: 'good',
               label: 'Good Example (Committed Problem Angle)',
-              copy: 'Trying to take a client call from a loud café shouldn’t sound like you’re standing inside a blender. CalmBuds isolate your voice cleanly from background chatter—so you sound like you’re in a quiet office anywhere.',
+              copy: 'Trying to take a client call from a loud café shouldn’t sound like you’re standing inside a blender. CalmBuds isolate your voice cleanly from background chatter, so you sound like you’re in a quiet office anywhere.',
               analysis:
                 'Commits cleanly to one vivid commuter/café frustration and resolves it with a concrete auditory outcome.',
             },
@@ -138,7 +138,7 @@ export const module04: Module = {
             {
               context: 'Same Mattress, Two Distinct Angles',
               situation:
-                'Ad A runs a Problem angle for couples ("Waking up every time your partner rolls over?"), while Ad B runs an Offer-Led angle ("Sleep on it for 100 nights—if your back isn’t happier, we pick it up free").',
+                'Ad A runs a Problem angle for couples ("Waking up every time your partner rolls over?"), while Ad B runs an Offer-Led angle ("Sleep on it for 100 nights, if your back isn’t happier, we pick it up free").',
               application:
                 'Ad A wins light sleepers experiencing partner disturbance; Ad B wins cautious buyers comparing brands who fear buying the wrong firmness online.',
             },
@@ -159,7 +159,7 @@ export const module04: Module = {
         {
           heading: '9. Practical assignment',
           paragraphs: [
-            'Take one everyday consumer product and write four focused mini-ads—one Problem, one Benefit, one Emotional, and one Offer-Led—each committed strictly to its own lane.',
+            'Take one everyday consumer product and write four focused mini-ads, one Problem, one Benefit, one Emotional, and one Offer-Led, each committed strictly to its own lane.',
           ],
         },
       ],
@@ -249,7 +249,7 @@ export const module04: Module = {
         id: 'assign-ad-4-1',
         title: 'Four Foundational Angles for One Product',
         instructions:
-          'Choose a language-tutoring platform, ergonomic office chair, or meal-prep service. Write 4 distinct 2–3 sentence ad concepts—one Problem-based, one Benefit-based, one Emotional, and one Offer-led. Each concept must stay strictly loyal to its own angle without blending the others.',
+          'Choose a language-tutoring platform, ergonomic office chair, or meal-prep service. Write 4 distinct 2–3 sentence ad concepts, one Problem-based, one Benefit-based, one Emotional, and one Offer-led. Each concept must stay strictly loyal to its own angle without blending the others.',
         deliverables: [
           'Product and target audience summary',
           'Problem-based ad concept (2–3 sentences)',
@@ -321,7 +321,7 @@ export const module04: Module = {
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'Visual and concrete proof lowers performance risk—the fear that "this looks good in an ad, but won’t work in real life."',
+            'Visual and concrete proof lowers performance risk, the fear that "this looks good in an ad, but won’t work in real life."',
             'Meanwhile, educational framing triggers reciprocity and builds earned authority before an offer is even presented.',
           ],
         },
@@ -353,7 +353,7 @@ export const module04: Module = {
             {
               tier: 'good',
               label: 'Good Example (Demonstration + Comparison Angle)',
-              copy: 'Stop tossing white canvas shoes into the washing machine and warping the soles. Watch 15 seconds of dry foam lift three-month-old coffee and mud stains—zero soaking, ready to wear in 10 minutes.',
+              copy: 'Stop tossing white canvas shoes into the washing machine and warping the soles. Watch 15 seconds of dry foam lift three-month-old coffee and mud stains, zero soaking, ready to wear in 10 minutes.',
               analysis:
                 'Contrasts against a common destructive habit (washing machine) and sets up an undeniable visual demonstration.',
             },
@@ -368,7 +368,7 @@ export const module04: Module = {
             {
               context: 'Educational Angle for a Sunscreen Brand',
               situation:
-                'Instead of saying "Buy our SPF 50," the ad explains why people skip reapplying thick white-cast sunscreens—and how UV protection drops when you apply half the recommended amount.',
+                'Instead of saying "Buy our SPF 50," the ad explains why people skip reapplying thick white-cast sunscreens, and how UV protection drops when you apply half the recommended amount.',
               application:
                 'Teaching the "two-finger rule" problem naturally positions a lightweight, zero-cast formula as the practical fix.',
             },
@@ -464,7 +464,7 @@ export const module04: Module = {
               id: 't3',
               text: '"Two weeks in, I’m catching myself sitting tall before the reminder even goes off."',
               annotationLabel: 'Realistic Outcome',
-              explanation: 'Specific, modest, and believable—not an overnight miracle claim.',
+              explanation: 'Specific, modest, and believable, not an overnight miracle claim.',
               highlight: true,
             },
           ],
@@ -524,7 +524,7 @@ export const module04: Module = {
           ],
           bullets: [
             'Contrarian angle: Challenges an accepted industry belief or "common wisdom" with a grounded counter-argument.',
-            'Story-based angle: Uses a brief narrative arc—a relatable mistake, moment of discovery, or founder/customer journey—to carry the sales point.',
+            'Story-based angle: Uses a brief narrative arc, a relatable mistake, moment of discovery, or founder/customer journey, to carry the sales point.',
           ],
         },
         {
@@ -537,7 +537,7 @@ export const module04: Module = {
         {
           heading: '3. How does it work?',
           paragraphs: [
-            'For a contrarian angle, find a sacred cow in your niche—an expensive habit, bloated software norm, or bad advice everyone repeats—and explain calmly why it fails buyers, then position your product as the alternative.',
+            'For a contrarian angle, find a sacred cow in your niche, an expensive habit, bloated software norm, or bad advice everyone repeats, and explain calmly why it fails buyers, then position your product as the alternative.',
             'For a story angle, start *in media res* (right inside a tense or awkward moment), keep backstory under two lines, reveal the turning point, and link straight to the offer.',
           ],
         },
@@ -574,7 +574,7 @@ export const module04: Module = {
             {
               tier: 'good',
               label: 'Good Example (Grounded Contrarian Differentiation)',
-              copy: 'Layering six active serums before bed is often why sensitive skin stays irritated—not a lack of products. BareBarrier replaces four cluttered bottles with three calm, fragrance-free barrier ingredients.',
+              copy: 'Layering six active serums before bed is often why sensitive skin stays irritated, not a lack of products. BareBarrier replaces four cluttered bottles with three calm, fragrance-free barrier ingredients.',
               analysis:
                 'Challenges over-complex routines rationally, gives a believable mechanism, and clearly differentiates the brand.',
             },
@@ -591,7 +591,7 @@ export const module04: Module = {
               situation:
                 'Competitors promise "50 AI blog posts a month for $499." The founder writes a story ad about auditing a prospect’s site with 200 unread, generic posts that generated zero sales calls.',
               application:
-                'Angle: "Why we refuse to publish 20 posts a month—and write 4 buyer-interviewed pages instead." Differentiates instantly on conviction and craft.',
+                'Angle: "Why we refuse to publish 20 posts a month, and write 4 buyer-interviewed pages instead." Differentiates instantly on conviction and craft.',
             },
           ],
         },
@@ -657,7 +657,7 @@ export const module04: Module = {
           },
           after: {
             label: 'Contrarian Differentiated Copy',
-            content: 'Colour-coding 47 tasks every Sunday doesn’t make you productive—it just makes procrastination look organised. SimpleDay limits you to 3 non-negotiable priorities per day so important work actually ships.',
+            content: 'Colour-coding 47 tasks every Sunday doesn’t make you productive, it just makes procrastination look organised. SimpleDay limits you to 3 non-negotiable priorities per day so important work actually ships.',
             notes: ['Calls out a guilty, relatable habit', 'Turns a limitation (only 3 tasks) into a sharp differentiator'],
           },
         },
@@ -666,7 +666,7 @@ export const module04: Module = {
         id: 'assign-ad-4-3',
         title: 'Contrarian & Micro-Story Differentiation Drill',
         instructions:
-          'Pick a crowded niche (such as coffee brands, CRM tools, fitness coaching, or web design). Write: (1) a Contrarian ad that challenges one lazy industry norm fairly and introduces a distinct mechanism, and (2) a realistic Micro-Story ad (no fabricated statistics—frame clearly as a realistic customer/founder scenario) that opens in the middle of a relatable conflict and bridges cleanly to the CTA.',
+          'Pick a crowded niche (such as coffee brands, CRM tools, fitness coaching, or web design). Write: (1) a Contrarian ad that challenges one lazy industry norm fairly and introduces a distinct mechanism, and (2) a realistic Micro-Story ad (no fabricated statistics, frame clearly as a realistic customer/founder scenario) that opens in the middle of a relatable conflict and bridges cleanly to the CTA.',
         deliverables: [
           'Niche and common industry cliché being challenged',
           'Contrarian ad (Hook + argument + CTA)',

@@ -11,7 +11,7 @@ export const module07: Module = {
     title: 'The Journey & Switching Diagnostician',
     personaRole: 'Customer Journey & JTBD Strategist',
     scenarioBrief:
-      'A mid-market corporate wellness platform ("PulseBridge", $18/employee/month) notices strong initial interest from HR Directors at 100–400 person companies, yet 65% of qualified prospects ghost right after receiving the proposal—and among those who buy, employee participation collapses by Month 2.',
+      'A mid-market corporate wellness platform ("PulseBridge", $18/employee/month) notices strong initial interest from HR Directors at 100–400 person companies, yet 65% of qualified prospects ghost right after receiving the proposal, and among those who buy, employee participation collapses by Month 2.',
     constraints: [
       'Map the customer awareness stage and high-involvement B2B decision journey separately.',
       'Identify Functional, Emotional, and Social jobs for the HR Director AND the Employee.',
@@ -26,11 +26,11 @@ export const module07: Module = {
         prompt:
           'Diagnose the awareness stage, involvement level, and buying friction causing the 65% proposal ghosting.',
         selfCheckPoints: [
-          'Did you note that this is a high-involvement, extended B2B decision—not an impulse buy?',
+          'Did you note that this is a high-involvement, extended B2B decision, not an impulse buy?',
           'Did you identify the HR Director’s past failure embarrassment (Social/Emotional risk) and Finance scrutiny?',
         ],
         debriefNote:
-          'Pitching features ("120 videos!") speaks to a low-involvement B2C shopper, not a burned HR Director facing extended B2B scrutiny. Her real block isn’t video count—it is fear of repeating another low-adoption embarrassment.',
+          'Pitching features ("120 videos!") speaks to a low-involvement B2C shopper, not a burned HR Director facing extended B2B scrutiny. Her real block isn’t video count, it is fear of repeating another low-adoption embarrassment.',
       },
       {
         id: 'sim-m7-stage-2',
@@ -38,7 +38,7 @@ export const module07: Module = {
         situation:
           'Interviews with 6 recent buyers reveal employees stopped using old apps because logging steps felt cheesy and required another password.',
         prompt:
-          'Write a crisp Job Statement plus Functional, Emotional, and Social jobs for the HR Director—and map all four Forces of Progress (Push of current pain, Pull of new solution, Anxiety of switching, Habit of current status quo).',
+          'Write a crisp Job Statement plus Functional, Emotional, and Social jobs for the HR Director, and map all four Forces of Progress (Push of current pain, Pull of new solution, Anxiety of switching, Habit of current status quo).',
         selfCheckPoints: [
           'Did you separate Functional (reduce sick/burnout friction, measurable adoption), Emotional (peace of mind at budget review), and Social (looking credible to CEO & staff) jobs?',
           'Did you see how Habit (doing nothing / simple stipend) + Anxiety ("nobody will log in") overpower generic Pull?',
@@ -77,14 +77,14 @@ export const module07: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Buyers rarely jump from seeing an offer for the first time to handing over money in one leap. Instead, they move through distinct mental stages—from first realising something is off, to searching for options, comparing alternatives, deciding, and second-guessing after they pay.',
+            'Buyers rarely jump from seeing an offer for the first time to handing over money in one leap. Instead, they move through distinct mental stages, from first realising something is off, to searching for options, comparing alternatives, deciding, and second-guessing after they pay.',
             'In this lesson, you will map the five-stage buying decision journey, the five levels of customer awareness, and how purchase involvement changes everything about how an offer must be built and communicated.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Presenting a "Buy Now — $4,000 Retainer" pitch to a Problem-Aware visitor who hasn’t even chosen a solution category yet fails almost every time. Conversely, lecturing a Most-Aware buyer on basic beginner definitions wastes their patience. Matching your offer entry point to the buyer’s exact stage eliminates massive friction.',
+            'Presenting a "Buy Now ,  $4,000 Retainer" pitch to a Problem-Aware visitor who hasn’t even chosen a solution category yet fails almost every time. Conversely, lecturing a Most-Aware buyer on basic beginner definitions wastes their patience. Matching your offer entry point to the buyer’s exact stage eliminates massive friction.',
           ],
         },
         {
@@ -132,7 +132,7 @@ export const module07: Module = {
               context: 'Consumer Example',
               situation: 'A parent notices their teen’s posture worsening during exam prep (Need Recognition -> Solution-Aware).',
               application:
-                'Searches "ergonomic desk chair vs posture coaching vs physio"—comparing entire solution categories before comparing specific brands.',
+                'Searches "ergonomic desk chair vs posture coaching vs physio", comparing entire solution categories before comparing specific brands.',
             },
             {
               context: 'Business Example',
@@ -144,7 +144,7 @@ export const module07: Module = {
               context: 'Advanced Professional Example',
               situation: 'Enterprise ERP replacement across 6 regional warehouses (High-Involvement B2B).',
               application:
-                '9-month extended decision-making with formal RFP, IT security review, finance payback signoff, and phased pilot—requiring multi-stage proof packs tailored to each awareness milestone.',
+                '9-month extended decision-making with formal RFP, IT security review, finance payback signoff, and phased pilot, requiring multi-stage proof packs tailored to each awareness milestone.',
             },
           ],
         },
@@ -187,7 +187,7 @@ export const module07: Module = {
           bullets: [
             'Forcing a single CTA ("Buy Now") across every awareness stage.',
             'Treating B2B committee decisions like solo B2C impulse buys.',
-            'Ignoring Alternative Evaluation—pretending buyers aren’t comparing you to doing nothing or cheaper substitutes.',
+            'Ignoring Alternative Evaluation, pretending buyers aren’t comparing you to doing nothing or cheaper substitutes.',
           ],
         },
         {
@@ -208,7 +208,7 @@ export const module07: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Great offers meet buyers at their actual awareness level and involvement stakes—guiding them cleanly from problem recognition through confident evaluation instead of demanding an impulse leap on a high-risk decision.',
+            'Great offers meet buyers at their actual awareness level and involvement stakes, guiding them cleanly from problem recognition through confident evaluation instead of demanding an impulse leap on a high-risk decision.',
           ],
         },
       ],
@@ -225,7 +225,7 @@ export const module07: Module = {
             {
               id: 'j1',
               stageName: '1. Need Recognition',
-              customerThought: '"Something is costing us time or revenue—can we keep ignoring it?"',
+              customerThought: '"Something is costing us time or revenue, can we keep ignoring it?"',
               emotion: 'Frustrated / Mildly Alert',
               frictionPoint: 'Status quo inertia says "deal with it next quarter"',
               opportunity: 'Quantify silent cost of inaction cleanly',
@@ -261,7 +261,7 @@ export const module07: Module = {
             {
               id: 'j5',
               stageName: '5. Post-Purchase',
-              customerThought: '"Did I make the right call—is this actually working?"',
+              customerThought: '"Did I make the right call, is this actually working?"',
               emotion: 'Sensitive to regret / Hopeful',
               frictionPoint: 'Silence after payment or steep setup wall',
               opportunity: 'Immediate confirmation + fast Day-1/Week-1 win',
@@ -295,7 +295,7 @@ export const module07: Module = {
         deliverables: [
           '1) Complete 5-stage journey table (Thoughts, Emotions, Friction Points, Touchpoints).',
           '2) Clear contrast of how your messaging changes across Problem-Aware vs Solution-Aware vs Product-Aware prospects.',
-          '3) Identification of the #1 stage where buyers currently drop off—and a targeted bridge fix.',
+          '3) Identification of the #1 stage where buyers currently drop off, and a targeted bridge fix.',
         ],
         minWords: 310,
         rubric: [
@@ -336,13 +336,13 @@ export const module07: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Winning a buyer’s interest does not win the sale—and winning the sale does not secure the relationship. Between "I like this" and "I paid" sit friction, hesitation, and decision fatigue. And right after paying sits a dangerous window: post-purchase cognitive dissonance (buyer’s remorse).',
+            'Winning a buyer’s interest does not win the sale, and winning the sale does not secure the relationship. Between "I like this" and "I paid" sit friction, hesitation, and decision fatigue. And right after paying sits a dangerous window: post-purchase cognitive dissonance (buyer’s remorse).',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Most businesses leak 30%–60% of warm demand right at the finish line—not because people hate the core product, but because tiny unaddressed frictions accumulate until decision fatigue says "I’ll do this later" (which usually means never). Meanwhile, ignoring post-purchase dissonance fuels refunds, chargebacks, and silent churn.',
+            'Most businesses leak 30%–60% of warm demand right at the finish line, not because people hate the core product, but because tiny unaddressed frictions accumulate until decision fatigue says "I’ll do this later" (which usually means never). Meanwhile, ignoring post-purchase dissonance fuels refunds, chargebacks, and silent churn.',
           ],
         },
         {
@@ -360,7 +360,7 @@ export const module07: Module = {
         {
           heading: '4. How it works',
           paragraphs: [
-            'Every extra micro-friction compounds multiplicatively: if a buyer starts with mild purchase anxiety, then hits a surprise $18 fee, then is forced to create a complex password, then sees 4 confusing upsell popups—decision fatigue tips them into abandoning the cart.',
+            'Every extra micro-friction compounds multiplicatively: if a buyer starts with mild purchase anxiety, then hits a surprise $18 fee, then is forced to create a complex password, then sees 4 confusing upsell popups, decision fatigue tips them into abandoning the cart.',
             'After checkout, cognitive dissonance peaks in the silent gap between paying and experiencing value. If all they receive is a cold automated invoice receipt, regret festers. Immediate confirmation + clarity on what happens next + a fast Day-1 win dissolves dissonance fast.',
           ],
         },
@@ -402,7 +402,7 @@ export const module07: Module = {
               context: 'Advanced Professional Example',
               situation: 'A $12,000 B2B implementation partner eliminates Month-1 client cold feet.',
               application:
-                'Within 2 hours of contract signature, the client receives a personalised 3-minute welcome Loom from their actual lead strategist + exact calendar milestones—crushing post-purchase cognitive dissonance.',
+                'Within 2 hours of contract signature, the client receives a personalised 3-minute welcome Loom from their actual lead strategist + exact calendar milestones, crushing post-purchase cognitive dissonance.',
             },
           ],
         },
@@ -569,25 +569,25 @@ export const module07: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'People do not buy quarter-inch drill bits because they love metal cylinders—and they do not hire accountants solely for spreadsheets. As Clayton Christensen, Bob Moesta, and Anthony Ulwick popularised through Jobs to Be Done (JTBD), customers "hire" products and services to make specific progress in a struggling situation.',
+            'People do not buy quarter-inch drill bits because they love metal cylinders, and they do not hire accountants solely for spreadsheets. As Clayton Christensen, Bob Moesta, and Anthony Ulwick popularised through Jobs to Be Done (JTBD), customers "hire" products and services to make specific progress in a struggling situation.',
             'In this lesson, you will master Functional, Emotional, and Social jobs, Forces of Progress (what pushes and pulls people to switch), and the Value Proposition Canvas.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'When you only study product categories ("we compete against other agencies"), you miss your true competition—which might be an intern, a template pack, or procrastinating for six months. JTBD reveals what progress buyers are truly hiring you for, what emotional/social anxieties hold them back, and what switching trigger finally tips them into action.',
+            'When you only study product categories ("we compete against other agencies"), you miss your true competition, which might be an intern, a template pack, or procrastinating for six months. JTBD reveals what progress buyers are truly hiring you for, what emotional/social anxieties hold them back, and what switching trigger finally tips them into action.',
           ],
         },
         {
           heading: '3. Core concepts',
           paragraphs: ['Master the full JTBD and Value Proposition architecture:'],
           bullets: [
-            'Three Job Dimensions: Functional Job (practical task/outcome to accomplish), Emotional Job (how they want to feel—calm, confident, in control), and Social Job (how they want peers, clients, or family to perceive them).',
-            'Job Statements: Structured phrasing—"When [struggling situation/trigger], I want to [progress/functional action], so I can [desired outcome & emotional/social payoff]."',
+            'Three Job Dimensions: Functional Job (practical task/outcome to accomplish), Emotional Job (how they want to feel, calm, confident, in control), and Social Job (how they want peers, clients, or family to perceive them).',
+            'Job Statements: Structured phrasing, "When [struggling situation/trigger], I want to [progress/functional action], so I can [desired outcome & emotional/social payoff]."',
             'Workarounds & Existing Solutions: What clumsy patchwork customers currently "hire" before switching to you.',
             'Switching Triggers: Specific life or business events ("hired 5th employee," "lost big client," "failed audit") that suddenly turn latent pain into active search.',
-            'Forces of Progress (Bob Moesta & Chris Spiek): Four competing forces during switching—Push of the current situation + Pull of the new solution MUST overpower Anxiety of the new + Habit/Allegiance to the current way.',
+            'Forces of Progress (Bob Moesta & Chris Spiek): Four competing forces during switching, Push of the current situation + Pull of the new solution MUST overpower Anxiety of the new + Habit/Allegiance to the current way.',
             'Outcome-Driven Innovation (Anthony Ulwick): Breaking a job into measurable desired outcome metrics (speed, accuracy, predictability) to spot underserved steps.',
             'JTBD Switch Interviews: Reconstructing the real timeline ("first thought -> passive looking -> active comparing -> purchase trigger") of recent buyers.',
             'Value Proposition Canvas (Alexander Osterwalder): Matching Customer Profile (Customer Jobs, Pains, Gains) tightly against your Value Map (Products & Services, Pain Relievers, Gain Creators).',
@@ -610,7 +610,7 @@ export const module07: Module = {
           heading: '6. Frameworks and models',
           paragraphs: [
             '1) Forces of Progress Formula (Conceptual): Switch happens when (Push + Pull) > (Anxiety + Habit).',
-            '2) Value Proposition Canvas Fit Check: Every Pain Reliever must map directly to a real Customer Pain; every Gain Creator must map directly to a real Customer Gain—never build orphaned features nobody asked for.',
+            '2) Value Proposition Canvas Fit Check: Every Pain Reliever must map directly to a real Customer Pain; every Gain Creator must map directly to a real Customer Gain, never build orphaned features nobody asked for.',
           ],
         },
         {
@@ -664,7 +664,7 @@ export const module07: Module = {
             {
               tier: 'effective',
               label: 'Effective Application (Full 3-Layer JTBD + Forces Map)',
-              copy: '"Job Statement: When an agency grows past 8 people and client deadlines start slipping (Trigger/Push), the founder hires us to spot bottlenecks early (Functional) so they stop babysitting Slack at 9 PM (Emotional) and deliver reliably like a mature firm (Social)—without forcing staff to learn a 40-hour tool (Anxiety cure)."',
+              copy: '"Job Statement: When an agency grows past 8 people and client deadlines start slipping (Trigger/Push), the founder hires us to spot bottlenecks early (Functional) so they stop babysitting Slack at 9 PM (Emotional) and deliver reliably like a mature firm (Social), without forcing staff to learn a 40-hour tool (Anxiety cure)."',
               analysis:
                 'Integrates trigger, functional/emotional/social layers, and anxiety reduction seamlessly.',
             },
@@ -681,7 +681,7 @@ export const module07: Module = {
           paragraphs: ['Avoid these JTBD traps:'],
           bullets: [
             'Writing fake JTBD statements that just reword your product ("When I want to buy CRM software, I hire a CRM").',
-            'Ignoring Emotional and Social jobs in B2B markets—B2B buyers are humans protecting careers and reputations.',
+            'Ignoring Emotional and Social jobs in B2B markets, B2B buyers are humans protecting careers and reputations.',
             'Trying to overcome huge Anxiety + Habit solely by shouting louder Pull promises.',
           ],
         },
@@ -703,7 +703,7 @@ export const module07: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Customers do not want your product—they want progress in a stressful situation across functional, emotional, and social dimensions. Switching happens only when Push and Pull clearly outmuscle Habit and Anxiety.',
+            'Customers do not want your product, they want progress in a stressful situation across functional, emotional, and social dimensions. Switching happens only when Push and Pull clearly outmuscle Habit and Anxiety.',
           ],
         },
       ],

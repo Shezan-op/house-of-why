@@ -5,7 +5,7 @@ export const module03: Module = {
   moduleNumber: 3,
   title: 'Advertising Psychology',
   description:
-    'Apply attention mechanics, curiosity gaps, emotional triggers, loss aversion, social proof, authority, anchoring, scarcity, and trust-building—grounded in ethical persuasion without hype.',
+    'Apply attention mechanics, curiosity gaps, emotional triggers, loss aversion, social proof, authority, anchoring, scarcity, and trust-building, grounded in ethical persuasion without hype.',
   simulation: {
     id: 'sim-ad-m03',
     title: 'Replacing Fake Hype with High-Trust Persuasion',
@@ -46,7 +46,7 @@ export const module03: Module = {
           'Does the tone feel calm, credible, and empathetic?',
         ],
         debriefNote:
-          'Ethical persuasion is stronger than hype because sophisticated buyers recognize honesty—and honest expectations convert into higher retention and referrals.',
+          'Ethical persuasion is stronger than hype because sophisticated buyers recognize honesty, and honest expectations convert into higher retention and referrals.',
       },
     ],
   },
@@ -58,14 +58,14 @@ export const module03: Module = {
       estimatedMinutes: 30,
       objectives: [
         'Use pattern interrupts and open curiosity loops without sliding into clickbait.',
-        'Trigger primary buying emotions—relief, pride, safety, and momentum—through concrete situations.',
+        'Trigger primary buying emotions, relief, pride, safety, and momentum, through concrete situations.',
         'Apply loss aversion ethically by highlighting real costs of inaction.',
       ],
       sections: [
         {
           heading: '1. What is it?',
           paragraphs: [
-            'Attention and curiosity mechanics earn the first pause in a crowded feed. Emotional triggers connect your product to what the buyer genuinely feels—frustration, stress, pride, relief, or ambition.',
+            'Attention and curiosity mechanics earn the first pause in a crowded feed. Emotional triggers connect your product to what the buyer genuinely feels, frustration, stress, pride, relief, or ambition.',
             'Loss aversion (documented in Kahneman and Tversky’s Prospect Theory) is the empirical finding that people generally weigh potential losses more heavily than equivalent gains.',
           ],
         },
@@ -73,20 +73,20 @@ export const module03: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Purely logical ads rarely stop a thumb mid-scroll. People justify purchases with logic, but attention and urgency are almost always sparked emotionally.',
-            'Understanding how curiosity and loss aversion actually work prevents you from writing flat product descriptions—and stops you from abusing cheap fear-mongering.',
+            'Understanding how curiosity and loss aversion actually work prevents you from writing flat product descriptions, and stops you from abusing cheap fear-mongering.',
           ],
         },
         {
           heading: '3. How does it work?',
           paragraphs: [
             'Curiosity works via an information gap: you show an unexpected contrast or counterintuitive detail that the reader wants closed ("Why your 8-hour sleep still leaves you foggy").',
-            'Loss aversion works best when you surface a quiet, ongoing leak the prospect already feels—wasted hours, missed leads, recurring headaches—rather than inventing catastrophic threats.',
+            'Loss aversion works best when you surface a quiet, ongoing leak the prospect already feels, wasted hours, missed leads, recurring headaches, rather than inventing catastrophic threats.',
           ],
         },
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'Empirical behavioural research shows humans process familiar patterns on autopilot until a prediction error—something slightly unexpected yet personally relevant—forces conscious attention.',
+            'Empirical behavioural research shows humans process familiar patterns on autopilot until a prediction error, something slightly unexpected yet personally relevant, forces conscious attention.',
             'George Loewenstein’s information-gap perspective explains curiosity as mild discomfort from noticing a gap between what we know and want to know; closing that gap with relevant payoff builds trust, whereas bait-and-switch destroys it.',
           ],
         },
@@ -117,7 +117,7 @@ export const module03: Module = {
             {
               tier: 'good',
               label: 'Good Example (Grounded Loss Aversion + Curiosity)',
-              copy: 'When a client’s checkout page goes down on a Saturday morning, who finds out first—your team or your client? PingGuard checks your critical pages every 30 seconds and texts you before an angry email lands.',
+              copy: 'When a client’s checkout page goes down on a Saturday morning, who finds out first, your team or your client? PingGuard checks your critical pages every 30 seconds and texts you before an angry email lands.',
               analysis:
                 'Triggers a real agency nightmare (client catching an outage first) and resolves it with a calm, specific safeguard.',
             },
@@ -202,12 +202,12 @@ export const module03: Module = {
               id: 'a1',
               text: 'Every missed follow-up after a sales demo quietly wastes the ad spend that booked it.',
               annotationLabel: 'Grounded Loss Frame',
-              explanation: 'Links inaction directly to money already spent—painful and true.',
+              explanation: 'Links inaction directly to money already spent, painful and true.',
               highlight: true,
             },
             {
               id: 'a2',
-              text: 'Most reps don’t forget because they’re careless—they forget because CRM notes take 15 minutes per call.',
+              text: 'Most reps don’t forget because they’re careless, they forget because CRM notes take 15 minutes per call.',
               annotationLabel: 'Blame Removal',
               explanation: 'Avoids shaming the buyer; diagnoses a structural friction instead.',
             },
@@ -272,7 +272,7 @@ export const module03: Module = {
           heading: '1. What is it?',
           paragraphs: [
             'Social proof, authority, and scarcity are core persuasion levers documented in social psychology (notably Robert Cialdini’s research on influence), while anchoring (Tversky & Kahneman) describes how an initial reference number shapes how people judge subsequent numbers.',
-            'Together with trust and risk reduction, these tools answer the buyer’s silent question: "Why should I believe you—and why act now?"',
+            'Together with trust and risk reduction, these tools answer the buyer’s silent question: "Why should I believe you, and why act now?"',
           ],
         },
         {
@@ -285,7 +285,7 @@ export const module03: Module = {
         {
           heading: '3. How does it work?',
           paragraphs: [
-            'Social proof works best when the person cited resembles the reader ("1,400+ solo architects" beats "thousands of happy users"). Authority works when expertise is demonstrated—by showing real methodology, certifications, or sharp diagnosis—not just bragged about.',
+            'Social proof works best when the person cited resembles the reader ("1,400+ solo architects" beats "thousands of happy users"). Authority works when expertise is demonstrated, by showing real methodology, certifications, or sharp diagnosis, not just bragged about.',
             'Anchoring sets context before price appears (comparing an annual software cost to one hour of manual admin). Scarcity and urgency only convert sustainably when the limit is genuine (cohort cap, seasonal stock, expiring launch bonus).',
           ],
         },
@@ -293,7 +293,7 @@ export const module03: Module = {
           heading: '4. Psychology behind it',
           paragraphs: [
             'Under uncertainty, buyers look to peer behaviour (social proof) and domain competence (authority) to reduce the risk of making a costly mistake.',
-            'Meanwhile, perceived risk has multiple sides—financial, time-wasting, social embarrassment, and performance risk. Ethical persuasion addresses those real risks openly rather than papering over them with fake timers.',
+            'Meanwhile, perceived risk has multiple sides, financial, time-wasting, social embarrassment, and performance risk. Ethical persuasion addresses those real risks openly rather than papering over them with fake timers.',
           ],
         },
         {
@@ -317,14 +317,14 @@ export const module03: Module = {
             {
               tier: 'bad',
               label: 'Bad Example (Empty Proof & Fake Scarcity)',
-              copy: 'Rated #1 by experts worldwide! 99.9% customer satisfaction! HURRY—timer resets in 12 minutes!',
+              copy: 'Rated #1 by experts worldwide! 99.9% customer satisfaction! HURRY, timer resets in 12 minutes!',
               analysis:
                 'Unverifiable "#1" claims, implausible 99.9% stats, and an evergreen fake timer train buyers not to trust anything else on the page.',
             },
             {
               tier: 'good',
               label: 'Good Example (Specific Proof & Fair Anchor)',
-              copy: 'Designed with physical therapists to bring your screen to eye level in 3 seconds. Built from solid anodised aluminium—costs less than one chiropractor visit and backed by a 60-day desk trial.',
+              copy: 'Designed with physical therapists to bring your screen to eye level in 3 seconds. Built from solid anodised aluminium, costs less than one chiropractor visit and backed by a 60-day desk trial.',
               analysis:
                 'Demonstrates relevant expertise, anchors $149 reasonably against a chiropractor visit, and lowers purchase risk with a 60-day trial.',
             },
@@ -341,7 +341,7 @@ export const module03: Module = {
               situation:
                 'Because the instructor reviews every participant’s portfolio live on video, seats genuinely cap at 20 per cohort.',
               application:
-                'The ad states the reason explicitly: "Capped at 20 designers so everyone gets a 15-minute live portfolio review—7 seats left for Thursday’s cohort." Explaining *why* makes scarcity credible.',
+                'The ad states the reason explicitly: "Capped at 20 designers so everyone gets a 15-minute live portfolio review, 7 seats left for Thursday’s cohort." Explaining *why* makes scarcity credible.',
             },
           ],
         },
@@ -437,7 +437,7 @@ export const module03: Module = {
         id: 'assign-ad-3-2',
         title: 'Rebuild an Ad with High-Trust Persuasion',
         instructions:
-          'Write a 5–6 sentence direct-response ad for a $299 annual online course teaching Excel & SQL for operations managers (or a $79 durable commuter backpack). Include: (1) specific peer-matched social proof (no invented statistics—frame qualitatively or mark verifiable placeholder structure cleanly), (2) a realistic price/value anchor, (3) an honest urgency reason, and (4) explicit risk reversal.',
+          'Write a 5–6 sentence direct-response ad for a $299 annual online course teaching Excel & SQL for operations managers (or a $79 durable commuter backpack). Include: (1) specific peer-matched social proof (no invented statistics, frame qualitatively or mark verifiable placeholder structure cleanly), (2) a realistic price/value anchor, (3) an honest urgency reason, and (4) explicit risk reversal.',
         deliverables: [
           'Product, price, and target buyer',
           'Complete 5–6 sentence ad incorporating all 4 persuasion levers',
