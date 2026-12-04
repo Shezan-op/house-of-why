@@ -3,6 +3,7 @@ import { Link } from '@tanstack/react-router';
 import { BookOpen, LayoutDashboard, LogOut, Menu, Search, User, X } from 'lucide-react';
 import { useAuth } from '@/features/auth/AuthContext';
 import { CommandPalette } from '@/components/ui/CommandPalette';
+import { Footer } from '@/components/layout/Footer';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const { user, profile, signOut } = useAuth();
@@ -150,6 +151,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <main id="main-content" className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
         {children}
       </main>
+      <Footer />
       <CommandPalette />
     </div>
   );
