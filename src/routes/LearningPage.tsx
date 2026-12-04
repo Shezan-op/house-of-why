@@ -50,6 +50,8 @@ export function LearningPage() {
   }
 
   const isCompleted = submissions[lesson.slug]?.status === 'submitted';
+  const nextLesson = lessonIndex < allLessons.length - 1 ? allLessons[lessonIndex + 1] : null;
+  const isNextUnlocked = nextLesson ? isCompleted : false;
 
   const sidebarContent = (
     <div className="space-y-5">
@@ -179,6 +181,28 @@ export function LearningPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
+          {prevLesson ? (
+            <Link
+              to="/courses/$courseSlug/lessons/$lessonSlug"
+              params={{ courseSlug: course.slug, lessonSlug: prevLesson.slug }}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-[12px] border border-[var(--how-border)] px-4 py-2 text-[13px] font-semibold text-[var(--how-text-muted)] hover:border-[var(--how-border-strong)] hover:text-[var(--how-text)]"
+            >
+              ← Previous: {prevLesson.title}
+            </Link>
+          ) : (
+            <span />
+          )}
+          {nextLesson && isNextUnlocked && (
+            <Link
+              to="/courses/$courseSlug/lessons/$lessonSlug"
+              params={{ courseSlug: course.slug, lessonSlug: nextLesson.slug }}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-[12px] border border-[var(--how-accent)]/50 px-4 py-2 text-[13px] font-semibold text-[var(--how-accent)] hover:bg-[var(--how-bg-elevated)]"
+            >
+              Next: {nextLesson.title} →
+            </Link>
+          )}
         </div>
       </div>
     </div>
