@@ -9,7 +9,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen bg-[var(--how-bg)] text-[var(--how-text)] flex flex-col">
-      <header className="sticky top-0 z-30 border-b border-[var(--how-border)] bg-[var(--how-bg)]/95 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-[var(--how-border)] bg-[var(--how-bg)]">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
           <Link to="/" className="flex items-center gap-3">
             <img

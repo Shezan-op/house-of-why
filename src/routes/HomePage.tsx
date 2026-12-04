@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from '@tanstack/react-router';
-import { ArrowRight, BookOpen, CheckCircle2, Compass, Layers } from 'lucide-react';
+import { ArrowRight, BookOpen } from 'lucide-react';
 import { ALL_COURSES } from '@content/index';
 import { useAuth } from '@/features/auth/AuthContext';
 
@@ -11,11 +11,9 @@ export function HomePage() {
     <div className="space-y-20 py-4 sm:py-10">
       {/* Hero Section */}
       <section className="mx-auto max-w-3xl text-center space-y-6">
-        <div className="inline-flex items-center gap-2 rounded-full border border-[var(--how-border)] bg-[var(--how-bg-elevated)] px-4 py-1.5 font-mono-num text-[12px] text-[var(--how-accent)]">
-          <span>HOUSE OF WHY</span>
-          <span className="text-[var(--how-text-subtle)]">·</span>
-          <span>NEVER STOP ASKING WHY</span>
-        </div>
+        <p className="font-mono-num text-[12px] uppercase tracking-[0.12em] text-[var(--how-accent)]">
+          Never stop asking why
+        </p>
 
         <h1 className="text-[40px] sm:text-[64px] font-extrabold leading-[1.08] tracking-[-0.03em] text-[var(--how-text)]">
           Master the craft of clear thinking and persuasive writing.
@@ -45,27 +43,27 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Core Pillars */}
-      <section className="grid gap-5 md:grid-cols-3">
-        <div className="rounded-[20px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-2.5">
-          <Compass className="h-5 w-5 text-[var(--how-accent)]" />
-          <h2 className="text-[18px] font-bold text-[var(--how-text)]">First-Principles Depth</h2>
+      {/* Editorial Method Strip */}
+      <section className="grid gap-8 border-y border-[var(--how-border)] py-8 md:grid-cols-3">
+        <div className="space-y-1.5">
+          <span className="font-mono-num text-[12px] text-[var(--how-accent)]">01 · FIRST PRINCIPLES</span>
+          <h2 className="text-[17px] font-bold text-[var(--how-text)]">Understand the why</h2>
           <p className="text-[14px] leading-[1.6] text-[var(--how-text-muted)]">
-            Every lesson explains what a concept is, why it matters, how it works, and where it fails in practice.
+            Every lesson breaks down what a concept is, why it works, and where it fails in practice.
           </p>
         </div>
-        <div className="rounded-[20px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-2.5">
-          <Layers className="h-5 w-5 text-[var(--how-accent)]" />
-          <h2 className="text-[18px] font-bold text-[var(--how-text)]">Visual Clarity</h2>
+        <div className="space-y-1.5">
+          <span className="font-mono-num text-[12px] text-[var(--how-accent)]">02 · VISUAL MODELS</span>
+          <h2 className="text-[17px] font-bold text-[var(--how-text)]">See the structure</h2>
           <p className="text-[14px] leading-[1.6] text-[var(--how-text-muted)]">
-            Interactive diagrams, decision trees, and before-and-after breakdowns turn abstract frameworks into clear mental models.
+            Interactive diagrams and before-and-after examples turn abstract frameworks into clear mental models.
           </p>
         </div>
-        <div className="rounded-[20px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-2.5">
-          <CheckCircle2 className="h-5 w-5 text-[var(--how-accent)]" />
-          <h2 className="text-[18px] font-bold text-[var(--how-text)]">Gated Progression</h2>
+        <div className="space-y-1.5">
+          <span className="font-mono-num text-[12px] text-[var(--how-accent)]">03 · GATED PRACTICE</span>
+          <h2 className="text-[17px] font-bold text-[var(--how-text)]">Apply before advancing</h2>
           <p className="text-[14px] leading-[1.6] text-[var(--how-text-muted)]">
-            Every lesson ends with a required assignment. Complete it to unlock the next stage—with up to two recorded revisions.
+            Complete each lesson’s required assignment to unlock the next stage, with up to two recorded revisions.
           </p>
         </div>
       </section>
