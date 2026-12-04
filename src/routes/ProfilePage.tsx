@@ -3,6 +3,7 @@ import { useNavigate } from '@tanstack/react-router';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/features/auth/AuthContext';
 import { useLearningData } from '@/features/learning/useCourseData';
+import { toast } from '@/components/ui/Toast';
 
 export function ProfilePage() {
   const { user, profile, refreshProfile, signOut } = useAuth();
@@ -11,6 +12,8 @@ export function ProfilePage() {
 
   const [fullName, setFullName] = useState(profile?.full_name || '');
   const [newEmail, setNewEmail] = useState(user?.email || '');
+  const [newPassword, setNewPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
   const [selectedCourse, setSelectedCourse] = useState(courses[0]?.slug || '');
   const [confirmResetCourse, setConfirmResetCourse] = useState(false);
   const [confirmResetAll, setConfirmResetAll] = useState(false);
@@ -49,6 +52,29 @@ export function ProfilePage() {
     const { error } = await supabase.auth.updateUser({ email: newEmail.trim() });
     if (error) setErrorMsg(error.message);
     else setStatusMsg('Confirmation link sent to your new email address.');
+  };
+
+  const handleUpdatePassword = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setErrorMsg('');
+    setStatusMsg('');
+    if (newPassword.length < 6) {
+      setErrorMsg('New password must be at least 6 characters.');
+      return;
+    }
+    if (newPassword !== confirmPassword) {
+      setErrorMsg('Passwords do not match.');
+      return;
+    }
+    const { error } = await supabase.auth.updateUser({ password: newPassword });
+    if (error) {
+      setErrorMsg(error.message);
+    } else {
+      setNewPassword('');
+      setConfirmPassword('');
+      setStatusMsg('Password updated.');
+      toast({ title: 'Password updated', variant: 'success' });
+    }
   };
 
   const handleResetCourse = async () => {
@@ -142,6 +168,39 @@ export function ProfilePage() {
         </div>
         <button type="submit" className="rounded-[16px] border border-[var(--how-border)] px-5 py-2 text-[14px] font-bold text-[var(--how-text)]">
           Update Email
+        </button>
+      </form>
+
+      <form onSubmit={handleUpdatePassword} className="rounded-[16px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-4">
+        <h2 className="text-[18px] font-bold">Security — Change Password</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label htmlFor="sec-new-pw" className="block text-[13px] font-medium">New Password</label>
+            <input
+              id="sec-new-pw"
+              type="password"
+              minLength={6}
+              value={newPassword}
+              onChange={(e) => setNewPassword(e.target.value)}
+              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px]"
+              placeholder="At least 6 characters"
+            />
+          </div>
+          <div>
+            <label htmlFor="sec-confirm-pw" className="block text-[13px] font-medium">Confirm Password</label>
+            <input
+              id="sec-confirm-pw"
+              type="password"
+              minLength={6}
+              value={confirmPassword}
+              onChange={(e) => setConfirmPassword(e.target.value)}
+              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px]"
+              placeholder="Repeat new password"
+            />
+          </div>
+        </div>
+        <button type="submit" className="min-h-[44px] rounded-[16px] border border-[var(--how-border)] px-5 py-2 text-[14px] font-bold text-[var(--how-text)]">
+          Update Password
         </button>
       </form>
 
