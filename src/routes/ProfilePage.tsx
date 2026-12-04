@@ -4,6 +4,8 @@ import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/features/auth/AuthContext';
 import { useLearningData } from '@/features/learning/useCourseData';
 import { toast } from '@/components/ui/Toast';
+import { Badge } from '@/components/ui/Badge';
+import { ConfirmationDialog } from '@/components/ui/ConfirmationDialog';
 
 export function ProfilePage() {
   const { user, profile, refreshProfile, signOut } = useAuth();
@@ -17,6 +19,8 @@ export function ProfilePage() {
   const [selectedCourse, setSelectedCourse] = useState(courses[0]?.slug || '');
   const [confirmResetCourse, setConfirmResetCourse] = useState(false);
   const [confirmResetAll, setConfirmResetAll] = useState(false);
+  const [confirmSignOutOthers, setConfirmSignOutOthers] = useState(false);
+  const [revokingOthers, setRevokingOthers] = useState(false);
   const [deleteConfirm, setDeleteConfirm] = useState('');
   const [statusMsg, setStatusMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
@@ -74,6 +78,18 @@ export function ProfilePage() {
       setConfirmPassword('');
       setStatusMsg('Password updated.');
       toast({ title: 'Password updated', variant: 'success' });
+    }
+  };
+
+  const handleSignOutOthers = async () => {
+    setRevokingOthers(true);
+    const { error } = await supabase.auth.signOut({ scope: 'others' });
+    setRevokingOthers(false);
+    setConfirmSignOutOthers(false);
+    if (error) {
+      setErrorMsg(error.message);
+    } else {
+      toast({ title: 'Signed out of all other sessions', variant: 'success' });
     }
   };
 
@@ -203,6 +219,48 @@ export function ProfilePage() {
           Update Password
         </button>
       </form>
+
+      <div className="rounded-[16px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="text-[18px] font-bold">Active Sessions</h2>
+            <p className="text-[13px] text-[var(--how-text-muted)]">
+              Manage your current session and sign out of other devices.
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setConfirmSignOutOthers(true)}
+            className="min-h-[44px] rounded-[12px] border border-[var(--how-border)] px-4 py-2 text-[13px] font-bold text-[var(--how-text)] hover:border-[var(--how-border-strong)]"
+          >
+            Sign out all other devices
+          </button>
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-[12px] border border-[var(--how-border)] bg-[#203B35] p-4">
+          <div className="space-y-1">
+            <div className="flex items-center gap-2">
+              <span className="text-[14px] font-semibold text-[var(--how-text)]">
+                Current Browser Session
+              </span>
+              <Badge variant="accent">Current session</Badge>
+            </div>
+            <p className="font-mono-num text-[12px] text-[var(--how-text-subtle)]">
+              {typeof navigator !== 'undefined' ? navigator.platform : 'Web'} · Active now
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <ConfirmationDialog
+        open={confirmSignOutOthers}
+        onCancel={() => setConfirmSignOutOthers(false)}
+        onConfirm={handleSignOutOthers}
+        title="Sign out of all other sessions?"
+        description="This will revoke access on all other browsers and devices while keeping your current session active."
+        confirmLabel="Sign out other devices"
+        busy={revokingOthers}
+      />
 
       <div className="rounded-[16px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-4">
         <h2 className="text-[18px] font-bold">Reset Learning Progress</h2>
