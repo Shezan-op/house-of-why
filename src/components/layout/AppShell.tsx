@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useRouterState } from '@tanstack/react-router';
-import { BookOpen, LayoutDashboard, LogOut, Menu, Search, User, X } from 'lucide-react';
+import { BookOpen, LayoutDashboard, LogOut, Menu, Moon, Search, Sun, User, X } from 'lucide-react';
 import { useAuth } from '@/features/auth/AuthContext';
 import { CommandPalette } from '@/components/ui/CommandPalette';
 import { ShortcutsHelpModal } from '@/components/ui/ShortcutsHelpModal';
@@ -10,6 +10,17 @@ import { Footer } from '@/components/layout/Footer';
 export function AppShell({ children }: { children: React.ReactNode }) {
   const { user, profile, signOut } = useAuth();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [dark, setDark] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    const saved = localStorage.getItem('how-theme');
+    if (saved) return saved === 'dark';
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  });
+
+  React.useEffect(() => {
+    document.documentElement.classList.toggle('dark', dark);
+    localStorage.setItem('how-theme', dark ? 'dark' : 'light');
+  }, [dark]);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
 
   return (
@@ -32,6 +43,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               House of Why
             </span>
           </Link>
+
+          <div className="flex items-center gap-2 sm:gap-3">
+            <button
+              type="button"
+              onClick={() => setDark((d) => !d)}
+              aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}
+              className="inline-flex min-h-[40px] min-w-[40px] items-center justify-center rounded-full border border-[var(--how-border)] bg-[var(--how-bg-elevated)] text-[var(--how-text-muted)] hover:text-[var(--how-text)] transition-colors"
+            >
+              {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            </button>
 
           {!user && (
             <nav className="flex items-center gap-3 sm:gap-5 text-[14px] font-medium">
@@ -113,6 +134,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </button>
             </>
           )}
+          </div>
         </div>
 
         <Drawer

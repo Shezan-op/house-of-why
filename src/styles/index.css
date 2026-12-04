@@ -21,6 +21,19 @@
   --how-duration-base: 0.2s;
 }
 
+html.dark {
+  --how-bg: #000000;
+  --how-bg-elevated: #0a0a0a;
+  --how-bg-subtle: #171717;
+  --how-border: #262626;
+  --how-border-strong: #404040;
+  --how-accent: #1f9d55;
+  --how-accent-hover: #24b362;
+  --how-text: #ffffff;
+  --how-text-muted: #a1a1a1;
+  --how-text-subtle: #737373;
+}
+
 @layer base {
   html, body {
     font-family: var(--how-font-body);
