@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { BookOpen, LayoutDashboard, LogOut, Menu, User, X } from 'lucide-react';
+import { BookOpen, LayoutDashboard, LogOut, Menu, Search, User, X } from 'lucide-react';
 import { useAuth } from '@/features/auth/AuthContext';
 import { CommandPalette } from '@/components/ui/CommandPalette';
 
@@ -54,7 +54,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
           {user && (
             <>
-              <nav className="hidden md:flex items-center gap-6 text-[14px] font-medium">
+              <nav className="hidden md:flex items-center gap-5 text-[14px] font-medium">
+                <button
+                  type="button"
+                  onClick={() => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'k', metaKey: true, ctrlKey: true }))}
+                  className="inline-flex min-h-[36px] items-center gap-2 rounded-[10px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] px-3 py-1.5 text-[13px] text-[var(--how-text-muted)] hover:border-[var(--how-border-strong)] hover:text-[var(--how-text)] transition-colors"
+                >
+                  <Search className="h-3.5 w-3.5" />
+                  <span>Search...</span>
+                  <kbd className="font-mono-num text-[11px] text-[var(--how-text-subtle)]">⌘K</kbd>
+                </button>
                 <Link
                   to="/dashboard"
                   className="flex items-center gap-2 text-[var(--how-text-muted)] hover:text-[var(--how-accent)] transition-colors"
