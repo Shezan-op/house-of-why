@@ -137,7 +137,7 @@ export function AssignmentPage() {
           </div>
         )}
         {successMsg && (
-          <div className="rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3 text-[13px] text-[var(--how-accent)]">
+          <div role="status" aria-live="polite" className="rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3 text-[13px] text-[var(--how-accent)]">
             {successMsg}
           </div>
         )}

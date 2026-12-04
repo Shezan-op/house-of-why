@@ -36,8 +36,19 @@ export function DashboardPage() {
       </section>
 
       {loading ? (
-        <div className="rounded-[16px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 text-[14px] text-[var(--how-text-muted)]">
-          Loading your courses...
+        <div className="grid gap-5 md:grid-cols-2" aria-busy="true" aria-label="Loading your courses">
+          {[0, 1].map((i) => (
+            <div
+              key={i}
+              className="rounded-[20px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-4 animate-pulse"
+            >
+              <div className="h-3 w-24 rounded bg-[#203B35]" />
+              <div className="h-6 w-3/4 rounded bg-[#203B35]" />
+              <div className="h-4 w-full rounded bg-[#203B35]" />
+              <div className="h-2 w-full rounded-full bg-[#203B35] mt-6" />
+              <div className="h-10 w-full rounded-[16px] bg-[#203B35]" />
+            </div>
+          ))}
         </div>
       ) : (
         <>
