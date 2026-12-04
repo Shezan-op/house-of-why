@@ -13,8 +13,8 @@ import { module10 } from './module-10.ts';
 export const offerCreationCourse: Course = {
   slug: 'strategic-thinking-offer-creation-consumer-psychology',
   sortOrder: 3,
-  title: 'Strategic Thinking, Brainstorming, Offer Creation and Consumer Psychology Mastery',
-  shortTitle: 'Offer & Consumer Psychology',
+  title: 'Offers & Buyer Psychology',
+  shortTitle: 'Offers & Psychology',
   description:
     'Develop deep strategic thinking, structured brainstorming, buyer psychology literacy, and high-converting offer engineering, positioning, and pricing.',
   intendedLevel: 'Intermediate to advanced builders, strategists, and founders',

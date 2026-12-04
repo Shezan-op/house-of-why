@@ -13,8 +13,8 @@ import { module10 } from './module-10.ts';
 export const contentCopywritingCourse: Course = {
   slug: 'content-writing-and-copywriting-mastery',
   sortOrder: 2,
-  title: 'Content Writing and Copywriting Mastery',
-  shortTitle: 'Content & Copywriting',
+  title: 'Content & Copywriting',
+  shortTitle: 'Content & Copy',
   description:
     'Master writing fundamentals, content formats, copywriting frameworks, storytelling, editing, and independent persuasive writing ability.',
   intendedLevel: 'Practitioners building independent content and conversion writing skill',

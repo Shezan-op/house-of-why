@@ -15,7 +15,7 @@ import { module12 } from './module-12.ts';
 export const adCopyCourse: Course = {
   slug: 'advertising-copywriting-and-ad-creative-mastery',
   sortOrder: 4,
-  title: 'Advertising Copywriting and Ad Creative Mastery',
+  title: 'Ad Copy & Creative',
   shortTitle: 'Ad Copy & Creative',
   description:
     'An intensive, practical 12-module training programme that builds independent advertising copywriting and creative strategy instincts—from audience research, psychology, and creative angles to platform-native copy, video scripts, performance diagnosis, and full-funnel campaign execution without relying on AI.',

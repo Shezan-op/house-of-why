@@ -13,8 +13,8 @@ import { module10 } from './module-10.ts';
 export const dmEmailCourse: Course = {
   slug: 'dm-and-email-writing-mastery',
   sortOrder: 1,
-  title: 'DM and Email Writing Mastery',
-  shortTitle: 'DM & Email Mastery',
+  title: 'Outreach & Email',
+  shortTitle: 'Outreach & Email',
   description:
     'Rebuild your independent writing brain from first principles—mastering clear sentences, human psychology, customer research, persuasive messaging, natural DMs, cold email campaigns, lifecycle marketing, objection handling, and executive communication without relying on AI.',
   intendedLevel: 'Practitioners rebuilding fundamentals to professional-level execution',
