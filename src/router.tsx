@@ -8,6 +8,7 @@ import {
 } from '@tanstack/react-router';
 import { AppShell } from '@/components/layout/AppShell';
 import { useAuth } from '@/features/auth/AuthContext';
+import { HomePage } from '@/routes/HomePage';
 import {
   ForgotPasswordPage,
   LoginPage,
@@ -49,11 +50,7 @@ const rootRoute = createRootRoute({
 const indexRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: '/',
-  component: () => {
-    const { user, loading } = useAuth();
-    if (loading) return null;
-    return <Navigate to={user ? '/dashboard' : '/login'} />;
-  },
+  component: HomePage,
 });
 
 const loginRoute = createRoute({ getParentRoute: () => rootRoute, path: '/login', component: LoginPage });
@@ -74,21 +71,13 @@ const dashboardRoute = createRoute({
 const catalogRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: '/catalog',
-  component: () => (
-    <ProtectedRoute>
-      <CatalogPage />
-    </ProtectedRoute>
-  ),
+  component: CatalogPage,
 });
 
 const courseOverviewRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: '/courses/$courseSlug',
-  component: () => (
-    <ProtectedRoute>
-      <CourseOverviewPage />
-    </ProtectedRoute>
-  ),
+  component: CourseOverviewPage,
 });
 
 const lessonRoute = createRoute({

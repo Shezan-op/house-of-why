@@ -11,7 +11,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen bg-[var(--how-bg)] text-[var(--how-text)] flex flex-col">
       <header className="sticky top-0 z-30 border-b border-[var(--how-border)] bg-[var(--how-bg)]/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-          <Link to={user ? '/dashboard' : '/login'} className="flex items-center gap-3">
+          <Link to="/" className="flex items-center gap-3">
             <img
               src="/logo.png"
               alt="House of Why"
@@ -21,6 +21,29 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               House of Why
             </span>
           </Link>
+
+          {!user && (
+            <nav className="flex items-center gap-3 sm:gap-5 text-[14px] font-medium">
+              <Link
+                to="/catalog"
+                className="text-[var(--how-text-muted)] hover:text-[var(--how-accent)] transition-colors px-2 py-2"
+              >
+                Courses
+              </Link>
+              <Link
+                to="/login"
+                className="text-[var(--how-text-muted)] hover:text-[var(--how-text)] transition-colors px-2 py-2"
+              >
+                Sign in
+              </Link>
+              <Link
+                to="/signup"
+                className="inline-flex min-h-[40px] items-center rounded-[12px] bg-[var(--how-accent)] px-4 py-2 text-[13px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] transition-colors"
+              >
+                Start Learning
+              </Link>
+            </nav>
+          )}
 
           {user && (
             <>
