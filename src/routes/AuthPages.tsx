@@ -283,6 +283,151 @@ export function ForgotPasswordPage() {
   );
 }
 
+export function EmailVerificationPage() {
+  const navigate = useNavigate();
+  const params = new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '');
+  const email = params.get('email') || '';
+  const [digits, setDigits] = useState<string[]>(['', '', '', '', '', '']);
+  const [cooldown, setCooldown] = useState(60);
+  const [verifying, setVerifying] = useState(false);
+  const [error, setError] = useState('');
+  const [status, setStatus] = useState('');
+  const inputRefs = React.useRef<Array<HTMLInputElement | null>>([]);
+
+  React.useEffect(() => {
+    if (cooldown <= 0) return;
+    const timer = window.setInterval(() => {
+      setCooldown((c) => Math.max(0, c - 1));
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, [cooldown]);
+
+  const handleDigitChange = (idx: number, val: string) => {
+    const clean = val.replace(/\D/g, '');
+    if (!clean) {
+      const next = [...digits];
+      next[idx] = '';
+      setDigits(next);
+      return;
+    }
+    if (clean.length > 1) {
+      const next = [...digits];
+      clean.slice(0, 6).split('').forEach((ch, i) => {
+        if (idx + i < 6) next[idx + i] = ch;
+      });
+      setDigits(next);
+      const focusIdx = Math.min(5, idx + clean.length);
+      inputRefs.current[focusIdx]?.focus();
+      return;
+    }
+    const next = [...digits];
+    next[idx] = clean;
+    setDigits(next);
+    if (idx < 5) inputRefs.current[idx + 1]?.focus();
+  };
+
+  const handleKeyDown = (idx: number, e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === 'Backspace' && !digits[idx] && idx > 0) {
+      inputRefs.current[idx - 1]?.focus();
+    }
+  };
+
+  const handleVerify = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const token = digits.join('');
+    if (token.length < 6) {
+      setError('Please enter all 6 digits.');
+      return;
+    }
+    setError('');
+    setVerifying(true);
+    const { error: err } = await supabase.auth.verifyOtp({ email, token, type: 'signup' });
+    setVerifying(false);
+    if (err) setError(err.message);
+    else navigate({ to: '/dashboard' });
+  };
+
+  const handleResend = async () => {
+    if (cooldown > 0 || !email) return;
+    setError('');
+    const { error: err } = await supabase.auth.resend({ type: 'signup', email });
+    if (err) setError(err.message);
+    else {
+      setCooldown(60);
+      setStatus('A new verification code has been sent.');
+    }
+  };
+
+  return (
+    <div className="mx-auto max-w-md py-12">
+      <div className="rounded-[20px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 sm:p-8 space-y-5">
+        <div>
+          <h1 className="text-[28px] font-bold text-[var(--how-text)]">Verify your email</h1>
+          <p className="mt-1 text-[14px] text-[var(--how-text-muted)]">
+            We sent a verification link and 6-digit code to{' '}
+            <strong className="text-[var(--how-text)]">{email || 'your email'}</strong>.
+          </p>
+        </div>
+
+        {error && (
+          <div role="alert" className="rounded-[12px] border border-red-400/40 bg-red-950/40 p-3 text-[13px] text-red-200">
+            {error}
+          </div>
+        )}
+        {status && (
+          <div role="status" aria-live="polite" className="rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3 text-[13px] text-[var(--how-accent)]">
+            {status}
+          </div>
+        )}
+
+        <form onSubmit={handleVerify} className="space-y-5">
+          <div className="grid grid-cols-6 gap-2">
+            {digits.map((d, idx) => (
+              <input
+                key={idx}
+                ref={(el) => {
+                  inputRefs.current[idx] = el;
+                }}
+                type="text"
+                inputMode="numeric"
+                autoComplete={idx === 0 ? 'one-time-code' : 'off'}
+                maxLength={6}
+                aria-label={`Digit ${idx + 1} of 6`}
+                value={d}
+                onChange={(e) => handleDigitChange(idx, e.target.value)}
+                onKeyDown={(e) => handleKeyDown(idx, e)}
+                className="h-12 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] text-center font-mono-num text-[18px] font-bold text-[var(--how-text)] focus:border-[var(--how-accent)]"
+              />
+            ))}
+          </div>
+
+          <button
+            type="submit"
+            disabled={verifying}
+            className="min-h-[44px] w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60"
+          >
+            {verifying ? 'Verifying...' : 'Verify Email'}
+          </button>
+        </form>
+
+        <div className="flex items-center justify-between text-[13px] text-[var(--how-text-muted)]">
+          <button
+            type="button"
+            disabled={cooldown > 0}
+            onClick={handleResend}
+            className="font-medium text-[var(--how-accent)] disabled:opacity-50"
+          >
+            {cooldown > 0 ? `Resend in ${cooldown}s` : 'Resend code'}
+          </button>
+          <Link to="/signup" className="hover:text-[var(--how-text)]">
+            Use a different email
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function AuthCallbackPage() {
   const navigate = useNavigate();
   const [error, setError] = useState('');

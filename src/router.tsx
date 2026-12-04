@@ -11,6 +11,7 @@ import { useAuth } from '@/features/auth/AuthContext';
 import { HomePage } from '@/routes/HomePage';
 import {
   AuthCallbackPage,
+  EmailVerificationPage,
   ForgotPasswordPage,
   LoginPage,
   ResetPasswordPage,
@@ -59,6 +60,7 @@ const signupRoute = createRoute({ getParentRoute: () => rootRoute, path: '/signu
 const forgotRoute = createRoute({ getParentRoute: () => rootRoute, path: '/forgot-password', component: ForgotPasswordPage });
 const resetRoute = createRoute({ getParentRoute: () => rootRoute, path: '/reset-password', component: ResetPasswordPage });
 const authCallbackRoute = createRoute({ getParentRoute: () => rootRoute, path: '/auth/callback', component: AuthCallbackPage });
+const verifyEmailRoute = createRoute({ getParentRoute: () => rootRoute, path: '/verify-email', component: EmailVerificationPage });
 
 const dashboardRoute = createRoute({
   getParentRoute: () => rootRoute,
@@ -119,6 +121,7 @@ const routeTree = rootRoute.addChildren([
   forgotRoute,
   resetRoute,
   authCallbackRoute,
+  verifyEmailRoute,
   dashboardRoute,
   catalogRoute,
   courseOverviewRoute,
