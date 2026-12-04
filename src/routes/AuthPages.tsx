@@ -227,57 +227,97 @@ export function SignupPage() {
 
 export function ForgotPasswordPage() {
   const [email, setEmail] = useState('');
-  const [message, setMessage] = useState('');
+  const [sent, setSent] = useState(false);
+  const [cooldown, setCooldown] = useState(0);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
+  React.useEffect(() => {
+    if (cooldown <= 0) return;
+    const timer = window.setInterval(() => setCooldown((c) => Math.max(0, c - 1)), 1000);
+    return () => window.clearInterval(timer);
+  }, [cooldown]);
+
+  const sendReset = async () => {
+    const normalized = email.trim().toLowerCase();
+    if (!normalized || !normalized.includes('@')) {
+      setError('Please enter a valid email address.');
+      return;
+    }
     setError('');
-    setMessage('');
     setLoading(true);
-    const { error: err } = await supabase.auth.resetPasswordForEmail(email, {
+    const { error: err } = await supabase.auth.resetPasswordForEmail(normalized, {
       redirectTo: `${window.location.origin}/reset-password`,
     });
     setLoading(false);
-    if (err) setError(err.message);
-    else setMessage('If an account exists for that email, a password reset link has been sent.');
+    if (err) {
+      setError(err.message);
+      return;
+    }
+    setSent(true);
+    setCooldown(60);
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    await sendReset();
   };
 
   return (
     <div className="mx-auto max-w-md py-12">
       <div className="rounded-[20px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 sm:p-8">
-        <h1 className="text-[28px] font-bold text-[var(--how-text)]">Reset password</h1>
-        <p className="mt-1 text-[14px] text-[var(--how-text-muted)]">
-          Enter your email to receive a recovery link.
-        </p>
-        {error && <div role="alert" className="mt-4 rounded-[12px] border border-red-400/40 bg-red-950/40 p-3 text-[13px] text-red-200">{error}</div>}
-        {message && <div className="mt-4 rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3 text-[13px] text-[var(--how-accent)]">{message}</div>}
-        <form onSubmit={handleSubmit} className="mt-6 space-y-4">
-          <div>
-            <label htmlFor="reset-email" className="block text-[13px] font-medium text-[var(--how-text)]">
-              Email address
-            </label>
-            <input
-              id="reset-email"
-              type="email"
-              required
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
-            />
+        {sent ? (
+          <div className="space-y-4" role="status" aria-live="polite">
+            <h1 className="text-[28px] font-bold text-[var(--how-text)]">Check your email</h1>
+            <p className="text-[14px] leading-[1.6] text-[var(--how-text-muted)]">
+              If an account exists for <strong className="text-[var(--how-text)]">{email.trim().toLowerCase()}</strong>, a password reset link has been sent.
+            </p>
+            <button
+              type="button"
+              disabled={cooldown > 0 || loading}
+              onClick={sendReset}
+              className="min-h-[44px] w-full rounded-[16px] border border-[var(--how-border)] px-6 py-3 text-[14px] font-bold text-[var(--how-text)] disabled:opacity-50"
+            >
+              {cooldown > 0 ? `Resend in ${cooldown}s` : 'Resend reset link'}
+            </button>
+            <p className="pt-2 text-center text-[13px]">
+              <Link to="/login" className="text-[var(--how-accent)] hover:underline">Back to Sign In</Link>
+            </p>
           </div>
-          <button
-            type="submit"
-            disabled={loading}
-            className="w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)]"
-          >
-            {loading ? 'Sending...' : 'Send reset link'}
-          </button>
-        </form>
-        <p className="mt-6 text-center text-[13px]">
-          <Link to="/login" className="text-[var(--how-accent)] hover:underline">Back to sign in</Link>
-        </p>
+        ) : (
+          <>
+            <h1 className="text-[28px] font-bold text-[var(--how-text)]">Reset password</h1>
+            <p className="mt-1 text-[14px] text-[var(--how-text-muted)]">
+              Enter your email to receive a recovery link.
+            </p>
+            {error && <div role="alert" className="mt-4 rounded-[12px] border border-red-400/40 bg-red-950/40 p-3 text-[13px] text-red-200">{error}</div>}
+            <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+              <div>
+                <label htmlFor="reset-email" className="block text-[13px] font-medium text-[var(--how-text)]">
+                  Email address
+                </label>
+                <input
+                  id="reset-email"
+                  type="email"
+                  required
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[16px] text-[var(--how-text)]"
+                />
+              </div>
+              <button
+                type="submit"
+                disabled={loading}
+                className="min-h-[44px] w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60"
+              >
+                {loading ? 'Sending...' : 'Send reset link'}
+              </button>
+            </form>
+            <p className="mt-6 text-center text-[13px]">
+              <Link to="/login" className="text-[var(--how-accent)] hover:underline">Back to Sign In</Link>
+            </p>
+          </>
+        )}
       </div>
     </div>
   );
