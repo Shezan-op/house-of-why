@@ -9,11 +9,11 @@ export const module01: Module = {
   simulation: {
     id: 'sim-dm-m1',
     title: 'Rescuing a Cluttered, Robotic Outreach Draft',
-    personaRole: 'Nadia Patel — Operations Director at a 45-person logistics software company',
+    personaRole: 'Nadia Patel ,  Operations Director at a 45-person logistics software company',
     scenarioBrief:
       'You want to start a conversation with Nadia about a messy spreadsheet handoff problem you noticed in a recent operations job post her team published. Before hitting send, you notice your first draft sounds bloated, passive, and AI-generated. You must rebuild the message cleanly from scratch across three progressive steps.',
     constraints: [
-      'Use plain, everyday English — zero corporate buzzwords (no "synergy", "leverage", "circle back", or "streamline").',
+      'Use plain, everyday English ,  zero corporate buzzwords (no "synergy", "leverage", "circle back", or "streamline").',
       'Keep every sentence anchored in clear Subject-Verb-Object order.',
       'Do not pitch a full call in the first line; earn attention through clarity.',
     ],
@@ -46,7 +46,7 @@ export const module01: Module = {
           'Does it end with one light, easy-to-answer observation or question?',
         ],
         debriefNote:
-          'Email tolerates a brief context line plus a clear question; a DM is a chat thread. If a DM looks like a pasted email — formal greeting, three paragraphs, signature block — the recipient immediately tags it as automated spam.',
+          'Email tolerates a brief context line plus a clear question; a DM is a chat thread. If a DM looks like a pasted email ,  formal greeting, three paragraphs, signature block ,  the recipient immediately tags it as automated spam.',
       },
       {
         id: 'sim-dm-m1-s3',
@@ -74,13 +74,13 @@ export const module01: Module = {
       objectives: [
         'Build crisp Subject-Verb-Object (SVO) sentences that readers understand in a single glance.',
         'Replace passive, buried, and abstract phrasing with concrete actors and verbs.',
-        'Use punctuation — periods, commas, colons, and em dashes — to control reading speed and emphasis.',
+        'Use punctuation ,  periods, commas, colons, and em dashes ,  to control reading speed and emphasis.',
       ],
       sections: [
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Every message you send — whether a two-line LinkedIn DM or a cold email to a CEO — is built out of individual sentences. When a sentence is messy, the reader has to stop, reread, and guess what you mean. Most readers will not do that work; they simply close the message.',
+            'Every message you send ,  whether a two-line LinkedIn DM or a cold email to a CEO ,  is built out of individual sentences. When a sentence is messy, the reader has to stop, reread, and guess what you mean. Most readers will not do that work; they simply close the message.',
             'In this lesson, we rebuild the single most reliable engine of clear English: Subject-Verb-Object (SVO) sentence construction, paired with purposeful punctuation that guides the reader’s eye smoothly from the first word to the last.',
           ],
         },
@@ -94,7 +94,7 @@ export const module01: Module = {
         {
           heading: '3. The psychology behind it',
           paragraphs: [
-            'Human working memory can only hold a small number of unfinished ideas at once. When you delay the subject or verb — for example, starting a sentence with a 15-word qualifying clause — the reader has to hold all those words in suspense while waiting to learn who did what.',
+            'Human working memory can only hold a small number of unfinished ideas at once. When you delay the subject or verb ,  for example, starting a sentence with a 15-word qualifying clause ,  the reader has to hold all those words in suspense while waiting to learn who did what.',
             'Research in psycholinguistics on processing fluency shows that sentences with simpler, predictable word order feel more effortless to read, and people routinely mistake ease of reading for truthfulness and credibility. Clear grammar is not about sounding academic; it is about lowering mental friction so your idea lands cleanly.',
           ],
           callout: {
@@ -109,10 +109,10 @@ export const module01: Module = {
             'Think of a strong sentence like a train track with three clear cars: the Subject (who is acting), the Verb (the physical or concrete action), and the Object (who or what receives the action).',
           ],
           bullets: [
-            'Step 1 — Name the real actor early: Put "I", "we", "your team", or the customer at the start instead of hiding behind "there is" or "it was".',
-            'Step 2 — Pick a muscle verb: Replace weak helper combos ("made an improvement to", "conducted an analysis of") with direct verbs ("improved", "analysed").',
-            'Step 3 — Keep modifiers close to what they describe: Put extra details after the core SVO pair or in a separate short sentence.',
-            'Step 4 — Use punctuation as breathing marks: Periods create certainty; commas separate a brief lead-in; colons introduce a list or payoff; em dashes spotlight a sharp aside (use sparingly, at most once per short message).',
+            'Step 1 ,  Name the real actor early: Put "I", "we", "your team", or the customer at the start instead of hiding behind "there is" or "it was".',
+            'Step 2 ,  Pick a muscle verb: Replace weak helper combos ("made an improvement to", "conducted an analysis of") with direct verbs ("improved", "analysed").',
+            'Step 3 ,  Keep modifiers close to what they describe: Put extra details after the core SVO pair or in a separate short sentence.',
+            'Step 4 ,  Use punctuation as breathing marks: Periods create certainty; commas separate a brief lead-in; colons introduce a list or payoff; em dashes spotlight a sharp aside (use sparingly, at most once per short message).',
           ],
         },
         {
@@ -123,7 +123,7 @@ export const module01: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Buried subject, passive voice, run-on clauses',
+              label: 'Bad ,  Buried subject, passive voice, run-on clauses',
               context: 'Cold email opening to an e-commerce founder',
               copy: 'In light of the recent growth that has been experienced by your skincare store, it was felt by me that reaching out regarding the optimisation of abandoned cart recovery rates could be beneficial for your revenue.',
               analysis:
@@ -131,7 +131,7 @@ export const module01: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Grammatical, but wordy and stiff',
+              label: 'Average ,  Grammatical, but wordy and stiff',
               context: 'Cold email opening to an e-commerce founder',
               copy: 'Because your skincare store has been growing quickly recently, I am reaching out to share how we help brands improve their abandoned cart recovery rates and increase revenue.',
               analysis:
@@ -139,7 +139,7 @@ export const module01: Module = {
             },
             {
               tier: 'good',
-              label: 'Good — Clean SVO structure, active verbs',
+              label: 'Good ,  Clean SVO structure, active verbs',
               context: 'Cold email opening to an e-commerce founder',
               copy: 'I noticed your skincare store added three new bundles this month. We help growing DTC brands recover more abandoned carts using plain-text follow-up emails.',
               analysis:
@@ -147,9 +147,9 @@ export const module01: Module = {
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Crisp SVO, rhythmic punctuation, zero filler',
+              label: 'Excellent ,  Crisp SVO, rhythmic punctuation, zero filler',
               context: 'Cold email opening to an e-commerce founder',
-              copy: 'I tested your checkout flow after seeing your new serum bundle—your cart reminder arrived 14 hours later and landed in Promotions. We rewrite abandoned-cart sequences so they land in Primary and convert silent browsers into repeat buyers.',
+              copy: 'I tested your checkout flow after seeing your new serum bundle, your cart reminder arrived 14 hours later and landed in Promotions. We rewrite abandoned-cart sequences so they land in Primary and convert silent browsers into repeat buyers.',
               analysis:
                 'Every clause follows SVO order ("I tested", "your cart reminder arrived", "We rewrite"). The em dash creates a clean beat before the specific observation, and every verb carries visible meaning.',
             },
@@ -163,7 +163,7 @@ export const module01: Module = {
               context: 'Cold outreach',
               situation: 'Pitching a B2B SaaS VP of Sales after seeing open SDR job listings.',
               application:
-                'Instead of "Given your current hiring expansion...", write: "You are hiring four SDRs in Austin this quarter. New reps usually take weeks to ramp—our onboarding playbook cuts manual call prep so they book meetings sooner."',
+                'Instead of "Given your current hiring expansion...", write: "You are hiring four SDRs in Austin this quarter. New reps usually take weeks to ramp, our onboarding playbook cuts manual call prep so they book meetings sooner."',
             },
             {
               context: 'Business communication',
@@ -194,10 +194,10 @@ export const module01: Module = {
           heading: '8. Practical framework',
           paragraphs: ['Run the 4-Step SVO Check before you send any important DM or email:'],
           checklist: [
-            'Circle the grammatical subject and main verb of every sentence—are they within the first 6 words?',
+            'Circle the grammatical subject and main verb of every sentence, are they within the first 6 words?',
             'Convert every passive verb ("was sent", "is handled") into an active verb unless you intentionally want to soften blame.',
             'Replace any "verb + noun" pair ("give assistance", "reach a conclusion") with one crisp verb ("help", "conclude").',
-            'Break any sentence longer than 22 words into two sentences—or trim one clause completely.',
+            'Break any sentence longer than 22 words into two sentences, or trim one clause completely.',
             'Check punctuation: one idea per sentence, one em dash max per short message, zero comma splices.',
           ],
         },
@@ -208,7 +208,7 @@ export const module01: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'Strong messaging starts at the sentence level. When you put the real actor first, choose a concrete verb, and use punctuation to control rhythm, your reader grasps your point effortlessly—and effortlessly clear writing instantly separates you from automated noise.',
+            'Strong messaging starts at the sentence level. When you put the real actor first, choose a concrete verb, and use punctuation to control rhythm, your reader grasps your point effortlessly, and effortlessly clear writing instantly separates you from automated noise.',
           ],
         },
       ],
@@ -234,7 +234,7 @@ export const module01: Module = {
           after: {
             label: 'After (Clean SVO)',
             content:
-              'Your team published twelve strong guides last quarter. Right now, those posts attract steady readers—yet none of them invite visitors onto your email list.',
+              'Your team published twelve strong guides last quarter. Right now, those posts attract steady readers, yet none of them invite visitors onto your email list.',
             notes: [
               'Concrete actors ("Your team", "those posts") start every sentence.',
               'Active verbs ("published", "attract", "invite") create momentum.',
@@ -320,21 +320,21 @@ export const module01: Module = {
       estimatedMinutes: 35,
       objectives: [
         'Spot and delete throat-clearing openers, filler adverbs, and redundant word pairs.',
-        'Distinguish between being brief and being vague—cutting fat without cutting meaning.',
+        'Distinguish between being brief and being vague, cutting fat without cutting meaning.',
         'Build a sharper message vocabulary where specific concrete words replace bloated phrases.',
       ],
       sections: [
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Concise writing does not mean writing tiny, robotic fragments. It means making every single word earn its seat in the message. If a word adds no new information, emotion, or clarity, it is clutter—and clutter slows the reader down.',
-            'Today you will learn how to strip away "throat-clearing" sentences, bloated filler phrases, and vague adjectives while keeping—and actually sharpening—your message’s personality and warmth.',
+            'Concise writing does not mean writing tiny, robotic fragments. It means making every single word earn its seat in the message. If a word adds no new information, emotion, or clarity, it is clutter, and clutter slows the reader down.',
+            'Today you will learn how to strip away "throat-clearing" sentences, bloated filler phrases, and vague adjectives while keeping, and actually sharpening, your message’s personality and warmth.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Most professionals do not lose replies because their offer is terrible. They lose replies because the reader opens the message, sees a dense wall of polite warm-up text, and postpones reading it until "later"—which means never.',
+            'Most professionals do not lose replies because their offer is terrible. They lose replies because the reader opens the message, sees a dense wall of polite warm-up text, and postpones reading it until "later", which means never.',
             'In DMs and cold emails, length is a tax. Every unnecessary line you force a stranger to read makes your message feel heavier and less urgent. When you cut a 180-word email down to 75 sharp words, your main point stands up in the middle of the room with nowhere to hide.',
           ],
         },
@@ -342,7 +342,7 @@ export const module01: Module = {
           heading: '3. The psychology behind it',
           paragraphs: [
             'Before anyone reads your message for meaning, their brain performs a fast visual scan: "How much effort will this take me?" Psychologists call this effort-cost evaluation. A dense paragraph triggers an immediate sense of workload, especially on a phone screen.',
-            'At the same time, filler words like "just", "actually", "basically", and "wanted to quickly" subconsciously signal low status or hesitation—as if you are apologising for taking up space in their inbox. Clean, confident word economy respects their time and raises your perceived authority.',
+            'At the same time, filler words like "just", "actually", "basically", and "wanted to quickly" subconsciously signal low status or hesitation, as if you are apologising for taking up space in their inbox. Clean, confident word economy respects their time and raises your perceived authority.',
           ],
         },
         {
@@ -351,10 +351,10 @@ export const module01: Module = {
             'Editing for conciseness is a subtraction game, not a summarising game. Follow this four-pass trim on every draft:',
           ],
           bullets: [
-            'Pass 1 — Cut throat-clearing: Delete the first sentence if it only says why you are writing ("I hope this finds you well", "My name is Alex and I work at...", "I am reaching out because"). Start directly with the observation or point.',
-            'Pass 2 — Collapse bloated phrases into single words: "In order to" -> "to"; "at this point in time" -> "now"; "due to the fact that" -> "because"; "a large number of" -> "many".',
-            'Pass 3 — Delete weak intensifiers and hedging: Cut "very", "really", "just", "quickly", "honestly", and "actually" unless removing them breaks the tone.',
-            'Pass 4 — Swap vague nouns for concrete specifics: Replace "help businesses grow" with "help B2B newsletters turn free readers into paid subscribers".',
+            'Pass 1 ,  Cut throat-clearing: Delete the first sentence if it only says why you are writing ("I hope this finds you well", "My name is Alex and I work at...", "I am reaching out because"). Start directly with the observation or point.',
+            'Pass 2 ,  Collapse bloated phrases into single words: "In order to" -> "to"; "at this point in time" -> "now"; "due to the fact that" -> "because"; "a large number of" -> "many".',
+            'Pass 3 ,  Delete weak intensifiers and hedging: Cut "very", "really", "just", "quickly", "honestly", and "actually" unless removing them breaks the tone.',
+            'Pass 4 ,  Swap vague nouns for concrete specifics: Replace "help businesses grow" with "help B2B newsletters turn free readers into paid subscribers".',
           ],
         },
         {
@@ -363,7 +363,7 @@ export const module01: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Throat-clearing, apologetic hedging, padded phrases',
+              label: 'Bad ,  Throat-clearing, apologetic hedging, padded phrases',
               context: 'Freelance UX writer pitching a SaaS founder',
               copy: 'Hi Sam, I really hope you are having an awesome week so far! My name is Jordan and I am a freelance UX writer. I just wanted to quickly reach out to you in order to say that I was looking at your app onboarding today and basically noticed a few areas where your microcopy could potentially be improved in order to help you get better activation.',
               analysis:
@@ -371,27 +371,27 @@ export const module01: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Shorter, still hides behind generic summary',
+              label: 'Average ,  Shorter, still hides behind generic summary',
               context: 'Freelance UX writer pitching a SaaS founder',
               copy: 'Hi Sam, I noticed a few areas in your app onboarding where clearer microcopy could improve user activation. I help SaaS teams simplify their onboarding flows. Would you be open to chatting about this?',
               analysis:
-                'Much cleaner than the bad draft, at 34 words. However, "a few areas" and "simplify their onboarding flows" are still vague—anyone could copy-paste this to 500 apps.',
+                'Much cleaner than the bad draft, at 34 words. However, "a few areas" and "simplify their onboarding flows" are still vague, anyone could copy-paste this to 500 apps.',
             },
             {
               tier: 'good',
-              label: 'Good — Tight word economy with one real detail',
+              label: 'Good ,  Tight word economy with one real detail',
               context: 'Freelance UX writer pitching a SaaS founder',
-              copy: 'Hi Sam — signed up for FlowDesk today. On step 3, the "Connect Workspace" button stalls because it does not explain what permissions get shared. I rewrite onboarding screens like that for B2B SaaS teams. Worth sharing two quick notes I wrote down?',
+              copy: 'Hi Sam ,  signed up for FlowDesk today. On step 3, the "Connect Workspace" button stalls because it does not explain what permissions get shared. I rewrite onboarding screens like that for B2B SaaS teams. Worth sharing two quick notes I wrote down?',
               analysis:
                 '44 words, zero filler. Names the exact screen ("step 3", "Connect Workspace"), states the user friction, and asks a low-pressure question.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Every word does two jobs (clarity + proof of thought)',
+              label: 'Excellent ,  Every word does two jobs (clarity + proof of thought)',
               context: 'Freelance UX writer pitching a SaaS founder',
-              copy: 'Sam — tested FlowDesk’s signup today. Step 3 asks for Slack permissions without explaining what stays private, which is usually where cautious teams pause. I fix drop-off moments like that in SaaS onboarding copy—happy to send a 60-second Loom showing how I would reword that screen?',
+              copy: 'Sam ,  tested FlowDesk’s signup today. Step 3 asks for Slack permissions without explaining what stays private, which is usually where cautious teams pause. I fix drop-off moments like that in SaaS onboarding copy, happy to send a 60-second Loom showing how I would reword that screen?',
               analysis:
-                'Notice the precision: zero wasted words, zero apologies ("just", "quickly"), zero generic adjectives ("awesome", "great"). Even the punctuation earns space—the opening beats get straight to a helpful insight.',
+                'Notice the precision: zero wasted words, zero apologies ("just", "quickly"), zero generic adjectives ("awesome", "great"). Even the punctuation earns space, the opening beats get straight to a helpful insight.',
             },
           ],
         },
@@ -433,9 +433,9 @@ export const module01: Module = {
           heading: '8. Practical framework',
           paragraphs: ['Use the **30% Cut Rule** on every message before sending:'],
           checklist: [
-            'Write your full natural thought first—do not self-censor while drafting.',
+            'Write your full natural thought first, do not self-censor while drafting.',
             'Delete the entire first sentence and test if the second sentence makes a stronger opener.',
-            'Highlight every "just", "really", "very", "quickly", "in order to", and "that" — cut at least 80% of them.',
+            'Highlight every "just", "really", "very", "quickly", "in order to", and "that" ,  cut at least 80% of them.',
             'Check every claim: replace one vague adjective ("better", "effective") with one concrete detail.',
             'Aim to trim at least 30% of your original word count while keeping every meaningful fact intact.',
           ],
@@ -447,7 +447,7 @@ export const module01: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'Conciseness is not about shrinking your ideas—it is about removing everything that hides them. Cut throat-clearing, hedging, and padded phrases first, and spend your saved words on concrete, specific details.',
+            'Conciseness is not about shrinking your ideas, it is about removing everything that hides them. Cut throat-clearing, hedging, and padded phrases first, and spend your saved words on concrete, specific details.',
           ],
         },
       ],
@@ -546,7 +546,7 @@ export const module01: Module = {
         rubric: [
           { criterion: 'Clarity', weight: 30, description: 'Meaning comes through faster with zero lost facts.' },
           { criterion: 'Structure', weight: 20, description: 'Clean opening, logical middle, crisp closing question.' },
-          { criterion: 'Naturalness', weight: 25, description: 'Warm and human—short without feeling abrupt or robotic.' },
+          { criterion: 'Naturalness', weight: 25, description: 'Warm and human, short without feeling abrupt or robotic.' },
           { criterion: 'Relevance', weight: 15, description: 'Preserves all specific coffee-brand details from the scenario.' },
           { criterion: 'Overall effectiveness', weight: 10, description: 'Meets the 70–85 word range and thoughtfully explains each cut.' },
         ],
@@ -567,7 +567,7 @@ export const module01: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Even when grammar is clean and word count is low, a message can still feel stiff, artificial, or strangely "off". That usually happens when tone, rhythm, and transitions feel mechanical.',
-            'In this lesson, you will learn how to blend professional credibility with natural conversational flow—and how to edit your own drafts so your authentic voice comes back online without AI crutches.',
+            'In this lesson, you will learn how to blend professional credibility with natural conversational flow, and how to edit your own drafts so your authentic voice comes back online without AI crutches.',
           ],
         },
         {
@@ -581,7 +581,7 @@ export const module01: Module = {
           heading: '3. The psychology behind it',
           paragraphs: [
             'Humans evolved to detect social authenticity through subtle cues in rhythm and word choice. When a message uses uniform sentence lengths, polished buzzwords, or unnatural transitions ("Furthermore, it is worth noting..."), the reader’s brain files it under "broadcast" or "automated pitch" rather than "personal conversation."',
-            'Conversational writing activates a one-to-one mental frame. Short contractions ("I’m", "don’t", "you’ll"), varied sentence cadence, and logical bridge words ("That’s why...", "Even better...") mimic real speech—helping the recipient read your message in a calm, human inner voice.',
+            'Conversational writing activates a one-to-one mental frame. Short contractions ("I’m", "don’t", "you’ll"), varied sentence cadence, and logical bridge words ("That’s why...", "Even better...") mimic real speech, helping the recipient read your message in a calm, human inner voice.',
           ],
         },
         {
@@ -602,7 +602,7 @@ export const module01: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — AI-brochure tone, stiff transitions, fake enthusiasm',
+              label: 'Bad ,  AI-brochure tone, stiff transitions, fake enthusiasm',
               context: 'Follow-up email after a brief panel chat',
               copy: 'Dear Elena, It was an absolute pleasure and privilege connecting with you at the summit! I am deeply inspired by your visionary leadership in B2B fintech. Furthermore, I would love to leverage our synergistic solutions to drive impactful growth for your esteemed organization. Let us schedule a call at your earliest convenience!',
               analysis:
@@ -610,7 +610,7 @@ export const module01: Module = {
             },
             {
               tier: 'average',
-              label: 'Average — Polite and accurate, yet stiff and forgettable',
+              label: 'Average ,  Polite and accurate, yet stiff and forgettable',
               context: 'Follow-up email after a brief panel chat',
               copy: 'Hi Elena, It was nice meeting you at the fintech summit yesterday. I enjoyed our conversation about customer onboarding challenges. I work with fintech teams on onboarding copy and would be glad to share some ideas if you are interested. Let me know when you are free.',
               analysis:
@@ -618,17 +618,17 @@ export const module01: Module = {
             },
             {
               tier: 'good',
-              label: 'Good — Warm, natural, and connected by real logic',
+              label: 'Good ,  Warm, natural, and connected by real logic',
               context: 'Follow-up email after a brief panel chat',
-              copy: 'Hi Elena — great chatting after your panel yesterday. Your point about users dropping off during identity verification stuck with me, mostly because we see that exact bottleneck in almost every fintech signup flow. I put together two quick rewrite ideas for that step. Want me to send them over?',
+              copy: 'Hi Elena ,  great chatting after your panel yesterday. Your point about users dropping off during identity verification stuck with me, mostly because we see that exact bottleneck in almost every fintech signup flow. I put together two quick rewrite ideas for that step. Want me to send them over?',
               analysis:
                 'Uses natural contractions and casual dash rhythm. Recalls a real detail ("identity verification"), explains why it mattered ("stuck with me"), and ends with a relaxed offer.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Distinct human voice, crisp rhythm, effortless flow',
+              label: 'Excellent ,  Distinct human voice, crisp rhythm, effortless flow',
               context: 'Follow-up email after a brief panel chat',
-              copy: 'Elena — thanks again for sticking around after the panel yesterday.\n\nWhat you said about users quitting mid-verification hit home. Most teams treat that screen like a legal form, when really it’s the moment a nervous customer decides whether to trust you.\n\nI sketched two ways to soften that step without touching your compliance text. Happy to email the mockup over if you’re curious—no call needed.',
+              copy: 'Elena ,  thanks again for sticking around after the panel yesterday.\n\nWhat you said about users quitting mid-verification hit home. Most teams treat that screen like a legal form, when really it’s the moment a nervous customer decides whether to trust you.\n\nI sketched two ways to soften that step without touching your compliance text. Happy to email the mockup over if you’re curious, no call needed.',
               analysis:
                 'Notice the cadence: short thank-you line, 2-sentence insight that reframes the problem cleanly, and an ultra-low-pressure finish ("no call needed"). Reads like a smart peer, not a salesperson.',
             },
@@ -687,7 +687,7 @@ export const module01: Module = {
         {
           heading: '10. Lesson takeaway',
           paragraphs: [
-            'People trust messages that sound like they came from a real, attentive mind. When you write in a spoken register, vary sentence rhythm, use natural transitions, and edit aloud, your voice becomes unmistakable—and impossible to confuse with automated spam.',
+            'People trust messages that sound like they came from a real, attentive mind. When you write in a spoken register, vary sentence rhythm, use natural transitions, and edit aloud, your voice becomes unmistakable, and impossible to confuse with automated spam.',
           ],
         },
       ],
@@ -705,7 +705,7 @@ export const module01: Module = {
               title: 'Draft Ugly in Spoken English',
               action: 'Write what you would actually tell the person over coffee, ignoring polish.',
               why: 'Protects natural voice and stops robotic phrasing from forming early.',
-              example: '"Hey, I saw your checkout asks for phone numbers too early—people probably bounce."',
+              example: '"Hey, I saw your checkout asks for phone numbers too early, people probably bounce."',
             },
             {
               stepNumber: 2,
@@ -734,7 +734,7 @@ export const module01: Module = {
           id: 'vb-1-3-cause-effect',
           type: 'cause-effect',
           title: 'Why AI-Like Habits Trigger Reader Skepticism',
-          caption: 'How subtle writing patterns signal automation—and how natural craft reverses the effect.',
+          caption: 'How subtle writing patterns signal automation, and how natural craft reverses the effect.',
           textSummary:
             'Three cause-effect chains linking symmetrical adjectives, formal transitions, and generic praise to reader skepticism, alongside practical fixes.',
           chains: [
@@ -783,7 +783,7 @@ export const module01: Module = {
         id: 'assign-dm-1-3',
         title: 'Humanise an AI-Sounding Outreach Sequence & Build Your Editing Checklist',
         instructions:
-          'Rewrite the stiff, robotic email below so it sounds like a sharp, grounded human speaking naturally—while keeping all professional credibility. Write two versions: (A) an email to a B2B founder, and (B) a short LinkedIn DM to the same founder. Read both aloud, refine the rhythm, and include a brief breakdown of 4 edits you made.',
+          'Rewrite the stiff, robotic email below so it sounds like a sharp, grounded human speaking naturally, while keeping all professional credibility. Write two versions: (A) an email to a B2B founder, and (B) a short LinkedIn DM to the same founder. Read both aloud, refine the rhythm, and include a brief breakdown of 4 edits you made.',
         scenarioContext:
           'Robotic Draft: "Greetings Marcus, I hope this message finds you thriving! I recently had the opportunity to explore your podcast production agency, EchoCraft, and I am thoroughly impressed by your commitment to audio excellence. Furthermore, I noticed that your case study page lacks detailed client testimonials. Leveraging compelling social proof can seamlessly elevate your brand authority and drive transformative inbound conversions. I would be delighted to collaborate with you to optimize your website messaging. Please let me know when you might be available for a brief discovery discussion."',
         deliverables: [
