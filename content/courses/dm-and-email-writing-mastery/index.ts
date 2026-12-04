@@ -16,7 +16,7 @@ export const dmEmailCourse: Course = {
   title: 'Outreach & Email',
   shortTitle: 'Outreach & Email',
   description:
-    'Rebuild your independent writing brain from first principles—mastering clear sentences, human psychology, customer research, persuasive messaging, natural DMs, cold email campaigns, lifecycle marketing, objection handling, and executive communication without relying on AI.',
+    'Rebuild your writing from first principles: clear sentences, human psychology, customer research, natural DMs, cold email campaigns, lifecycle emails, objection handling, and executive updates without relying on AI.',
   intendedLevel: 'Practitioners rebuilding fundamentals to professional-level execution',
   estimatedHours: 36,
   learningOutcomes: [

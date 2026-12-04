@@ -18,7 +18,7 @@ export const adCopyCourse: Course = {
   title: 'Ad Copy & Creative',
   shortTitle: 'Ad Copy & Creative',
   description:
-    'An intensive, practical 12-module training programme that builds independent advertising copywriting and creative strategy instincts—from audience research, psychology, and creative angles to platform-native copy, video scripts, performance diagnosis, and full-funnel campaign execution without relying on AI.',
+    'A focused 12-module course on writing ad copy and building creative angles. Covers audience research, buyer psychology, platform-native ads, video scripts, and campaign diagnosis.',
   intendedLevel: 'Intermediate to Professional (Independent Creative & Performance Copywriting)',
   estimatedHours: 14,
   learningOutcomes: [

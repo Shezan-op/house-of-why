@@ -16,7 +16,7 @@ export const offerCreationCourse: Course = {
   title: 'Offers & Buyer Psychology',
   shortTitle: 'Offers & Psychology',
   description:
-    'Develop deep strategic thinking, structured brainstorming, buyer psychology literacy, and high-converting offer engineering, positioning, and pricing.',
+    'Think through business problems from first principles, run structured brainstorms, understand how buyers actually decide, and price and position offers people want.',
   intendedLevel: 'Intermediate to advanced builders, strategists, and founders',
   estimatedHours: 16,
   learningOutcomes: [

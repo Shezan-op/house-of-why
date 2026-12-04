@@ -16,7 +16,7 @@ export const contentCopywritingCourse: Course = {
   title: 'Content & Copywriting',
   shortTitle: 'Content & Copy',
   description:
-    'Master writing fundamentals, content formats, copywriting frameworks, storytelling, editing, and independent persuasive writing ability.',
+    'Learn how to write clear articles, landing pages, and brand stories from scratch. Covers writing fundamentals, persuasion frameworks, editing, and voice.',
   intendedLevel: 'Practitioners building independent content and conversion writing skill',
   estimatedHours: 14,
   learningOutcomes: [
