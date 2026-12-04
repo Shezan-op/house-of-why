@@ -502,47 +502,142 @@ export function AuthCallbackPage() {
 export function ResetPasswordPage() {
   const navigate = useNavigate();
   const [password, setPassword] = useState('');
+  const [confirm, setConfirm] = useState('');
+  const [showPw, setShowPw] = useState(false);
+  const [showConfirm, setShowConfirm] = useState(false);
+  const [confirmTouched, setConfirmTouched] = useState(false);
   const [error, setError] = useState('');
+  const [success, setSuccess] = useState(false);
   const [loading, setLoading] = useState(false);
+
+  const strength =
+    password.length === 0
+      ? ''
+      : password.length < 6
+      ? 'Too short (min 6 characters)'
+      : password.length >= 10 && /[A-Z]/.test(password) && /\d/.test(password)
+      ? 'Strong'
+      : 'Fair';
+
+  const mismatch = confirmTouched && confirm.length > 0 && password !== confirm;
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setConfirmTouched(true);
     setError('');
+    if (password.length < 6) {
+      setError('Password must be at least 6 characters.');
+      return;
+    }
+    if (password !== confirm) {
+      setError('Passwords do not match.');
+      return;
+    }
     setLoading(true);
     const { error: err } = await supabase.auth.updateUser({ password });
     setLoading(false);
-    if (err) setError(err.message);
-    else navigate({ to: '/dashboard' });
+    if (err) {
+      setError(err.message);
+      return;
+    }
+    setPassword('');
+    setConfirm('');
+    setSuccess(true);
+    window.setTimeout(() => navigate({ to: '/login' }), 1500);
   };
 
   return (
     <div className="mx-auto max-w-md py-12">
       <div className="rounded-[20px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 sm:p-8">
-        <h1 className="text-[28px] font-bold text-[var(--how-text)]">Set new password</h1>
-        {error && <div role="alert" className="mt-4 rounded-[12px] border border-red-400/40 bg-red-950/40 p-3 text-[13px] text-red-200">{error}</div>}
-        <form onSubmit={handleSubmit} className="mt-6 space-y-4">
-          <div>
-            <label htmlFor="new-password" className="block text-[13px] font-medium text-[var(--how-text)]">
-              New password
-            </label>
-            <input
-              id="new-password"
-              type="password"
-              required
-              minLength={6}
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
-            />
+        {success ? (
+          <div role="status" aria-live="polite" className="space-y-3 text-center">
+            <h1 className="text-[28px] font-bold text-[var(--how-text)]">Password updated</h1>
+            <p className="text-[14px] text-[var(--how-text-muted)]">
+              Redirecting you to Sign In...
+            </p>
           </div>
-          <button
-            type="submit"
-            disabled={loading}
-            className="w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35]"
-          >
-            {loading ? 'Updating...' : 'Update password'}
-          </button>
-        </form>
+        ) : (
+          <>
+            <h1 className="text-[28px] font-bold text-[var(--how-text)]">Set new password</h1>
+            {error && (
+              <div role="alert" className="mt-4 rounded-[12px] border border-red-400/40 bg-red-950/40 p-3 text-[13px] text-red-200 space-y-2">
+                <p>{error}</p>
+                <Link to="/forgot-password" className="inline-block font-bold text-[var(--how-accent)] hover:underline">
+                  Request a new reset link
+                </Link>
+              </div>
+            )}
+            <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+              <div>
+                <label htmlFor="new-password" className="block text-[13px] font-medium text-[var(--how-text)]">
+                  New password
+                </label>
+                <div className="relative mt-1.5">
+                  <input
+                    id="new-password"
+                    type={showPw ? 'text' : 'password'}
+                    required
+                    minLength={6}
+                    aria-describedby="pw-strength"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    className="w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 pr-11 text-[16px] text-[var(--how-text)]"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setShowPw(!showPw)}
+                    aria-label={showPw ? 'Hide password' : 'Show password'}
+                    className="absolute right-2 top-1/2 -translate-y-1/2 p-2 text-[var(--how-text-muted)]"
+                  >
+                    {showPw ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                  </button>
+                </div>
+                {strength && (
+                  <p id="pw-strength" className="mt-1 font-mono-num text-[12px] text-[var(--how-accent)]">
+                    Strength: {strength}
+                  </p>
+                )}
+              </div>
+
+              <div>
+                <label htmlFor="confirm-password" className="block text-[13px] font-medium text-[var(--how-text)]">
+                  Confirm password
+                </label>
+                <div className="relative mt-1.5">
+                  <input
+                    id="confirm-password"
+                    type={showConfirm ? 'text' : 'password'}
+                    required
+                    aria-invalid={mismatch || undefined}
+                    value={confirm}
+                    onChange={(e) => setConfirm(e.target.value)}
+                    onBlur={() => setConfirmTouched(true)}
+                    className="w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 pr-11 text-[16px] text-[var(--how-text)]"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setShowConfirm(!showConfirm)}
+                    aria-label={showConfirm ? 'Hide confirm password' : 'Show confirm password'}
+                    className="absolute right-2 top-1/2 -translate-y-1/2 p-2 text-[var(--how-text-muted)]"
+                  >
+                    {showConfirm ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                  </button>
+                </div>
+                {mismatch && (
+                  <p className="mt-1 text-[12px] text-red-300">Passwords do not match.</p>
+                )}
+              </div>
+
+              <button
+                type="submit"
+                disabled={loading}
+                className="min-h-[44px] w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] disabled:opacity-60"
+              >
+                {loading ? 'Updating...' : 'Reset password'}
+              </button>
+            </form>
+          </>
+        )}
       </div>
     </div>
   );
