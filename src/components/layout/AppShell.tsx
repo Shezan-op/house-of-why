@@ -57,7 +57,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
           {user && (
             <>
-              <nav className="hidden md:flex items-center gap-5 text-[14px] font-medium">
+              <nav aria-label="Main navigation" className="hidden md:flex items-center gap-5 text-[14px] font-medium">
                 <button
                   type="button"
                   onClick={() => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'k', metaKey: true, ctrlKey: true }))}
@@ -104,8 +104,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <button
                 type="button"
                 onClick={() => setMobileOpen(!mobileOpen)}
-                className="md:hidden rounded-[8px] border border-[var(--how-border)] p-2 text-[var(--how-text)]"
+                aria-expanded={mobileOpen}
                 aria-label="Toggle navigation"
+                className="md:hidden min-h-[44px] min-w-[44px] flex items-center justify-center rounded-[8px] border border-[var(--how-border)] p-2 text-[var(--how-text)]"
               >
                 {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
               </button>
