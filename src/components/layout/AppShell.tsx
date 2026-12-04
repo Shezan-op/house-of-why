@@ -3,6 +3,7 @@ import { Link } from '@tanstack/react-router';
 import { BookOpen, LayoutDashboard, LogOut, Menu, Search, User, X } from 'lucide-react';
 import { useAuth } from '@/features/auth/AuthContext';
 import { CommandPalette } from '@/components/ui/CommandPalette';
+import { Drawer } from '@/components/ui/Drawer';
 import { Footer } from '@/components/layout/Footer';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -111,27 +112,36 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           )}
         </div>
 
-        {user && mobileOpen && (
-          <nav className="md:hidden border-t border-[var(--how-border)] bg-[var(--how-bg-elevated)] px-4 py-4 space-y-3">
+        <Drawer
+          open={Boolean(user && mobileOpen)}
+          onOpenChange={setMobileOpen}
+          title="Navigation"
+          side="left"
+          size="sm"
+        >
+          <nav aria-label="Mobile Navigation" className="space-y-1">
             <Link
               to="/dashboard"
               onClick={() => setMobileOpen(false)}
-              className="block py-2 text-[15px] font-medium text-[var(--how-text)]"
+              className="flex min-h-[48px] items-center gap-3 rounded-[12px] px-3 text-[15px] font-medium text-[var(--how-text)] hover:bg-[#203B35]"
             >
+              <LayoutDashboard className="h-4 w-4 text-[var(--how-accent)]" />
               Dashboard
             </Link>
             <Link
               to="/catalog"
               onClick={() => setMobileOpen(false)}
-              className="block py-2 text-[15px] font-medium text-[var(--how-text)]"
+              className="flex min-h-[48px] items-center gap-3 rounded-[12px] px-3 text-[15px] font-medium text-[var(--how-text)] hover:bg-[#203B35]"
             >
+              <BookOpen className="h-4 w-4 text-[var(--how-accent)]" />
               Courses
             </Link>
             <Link
               to="/profile"
               onClick={() => setMobileOpen(false)}
-              className="block py-2 text-[15px] font-medium text-[var(--how-text)]"
+              className="flex min-h-[48px] items-center gap-3 rounded-[12px] px-3 text-[15px] font-medium text-[var(--how-text)] hover:bg-[#203B35]"
             >
+              <User className="h-4 w-4 text-[var(--how-accent)]" />
               Profile & Settings
             </Link>
             <button
@@ -140,12 +150,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 setMobileOpen(false);
                 signOut();
               }}
-              className="w-full text-left py-2 text-[15px] font-medium text-[var(--how-text-muted)]"
+              className="flex min-h-[48px] w-full items-center gap-3 rounded-[12px] px-3 text-left text-[15px] font-medium text-[var(--how-text-muted)] hover:bg-[#203B35]"
             >
+              <LogOut className="h-4 w-4" />
               Log out
             </button>
           </nav>
-        )}
+        </Drawer>
       </header>
 
       <main id="main-content" className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
