@@ -42,7 +42,7 @@ export function LearningPage() {
         <Link
           to="/courses/$courseSlug"
           params={{ courseSlug: course.slug }}
-          className="mt-6 inline-flex items-center gap-2 rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35]"
+          className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3 text-[14px] font-bold text-white"
         >
           Back to Course Overview
         </Link>
@@ -89,7 +89,7 @@ export function LearningPage() {
                         onClick={() => setDrawerOpen(false)}
                         className={`flex min-h-[44px] items-start gap-2.5 rounded-[10px] px-3 py-2.5 text-[13px] leading-snug transition-colors ${
                           current
-                            ? 'bg-[#203B35] text-[var(--how-accent)] font-semibold'
+                            ? 'bg-white text-[var(--how-accent)] font-semibold'
                             : 'text-[var(--how-text-muted)] hover:text-[var(--how-text)]'
                         }`}
                       >
@@ -180,7 +180,7 @@ export function LearningPage() {
             <Link
               to="/courses/$courseSlug/lessons/$lessonSlug/assignment"
               params={{ courseSlug: course.slug, lessonSlug: lesson.slug }}
-              className="inline-flex items-center gap-2 rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] transition-colors"
+              className="inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] transition-colors"
             >
               {isCompleted ? 'View Submission' : 'Complete Assignment'}
               <ArrowRight className="h-4 w-4" />

@@ -27,7 +27,7 @@ export function HomePage() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
           <Link
             to={user ? '/dashboard' : '/signup'}
-            className="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center gap-2 rounded-[16px] bg-[var(--how-accent)] px-7 py-3 text-[15px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] transition-colors duration-200"
+            className="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center gap-2 rounded-full bg-[#111111] px-7 py-3 text-[15px] font-bold text-white hover:bg-[var(--how-accent)] transition-colors duration-200"
           >
             {user ? 'Go to Dashboard' : 'Start Learning Free'}
             <ArrowRight className="h-4 w-4" />

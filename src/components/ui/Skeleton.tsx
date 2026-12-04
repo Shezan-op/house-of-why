@@ -35,7 +35,7 @@ export function Skeleton({
     <div
       aria-hidden="true"
       style={{ width, height }}
-      className={`pointer-events-none bg-[#203B35] ${shapeClass} ${defaultSize} ${
+      className={`pointer-events-none bg-[var(--how-bg-subtle)] ${shapeClass} ${defaultSize} ${
         animate ? 'animate-pulse' : ''
       } ${className}`}
     />

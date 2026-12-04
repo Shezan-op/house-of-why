@@ -27,7 +27,7 @@ export function EmptyState({
   return (
     <div className="rounded-[20px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] py-12 px-4 text-center">
       <div className="mx-auto flex max-w-md flex-col items-center space-y-3">
-        <div aria-hidden="true" className="mb-1 flex h-12 w-12 items-center justify-center rounded-full bg-[#203B35]">
+        <div aria-hidden="true" className="mb-1 flex h-12 w-12 items-center justify-center rounded-full bg-white">
           {icon ?? DEFAULT_ICONS[variant]}
         </div>
         <h3 className="text-[18px] font-bold text-[var(--how-text)]">{title}</h3>

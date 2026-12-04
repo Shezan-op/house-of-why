@@ -146,7 +146,7 @@ export function ProfilePage() {
       </div>
 
       {statusMsg && (
-        <div role="status" aria-live="polite" className="rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3 text-[13px] text-[var(--how-accent)]">
+        <div role="status" aria-live="polite" className="rounded-[12px] border border-[var(--how-accent)]/40 bg-white p-3 text-[13px] text-[var(--how-accent)]">
           {statusMsg}
         </div>
       )}
@@ -165,14 +165,14 @@ export function ProfilePage() {
             type="text"
             value={fullName}
             onChange={(e) => setFullName(e.target.value)}
-            className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px]"
+            className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 text-[15px]"
           />
         </div>
         <div className="flex items-center gap-3">
           <button
             type="submit"
             disabled={!isNameDirty}
-            className="min-h-[44px] rounded-[16px] bg-[var(--how-accent)] px-5 py-2 text-[14px] font-bold text-[#203B35] disabled:opacity-50 disabled:cursor-not-allowed"
+            className="min-h-[44px] rounded-[16px] bg-[#111111] px-5 py-2 text-[14px] font-bold text-white disabled:opacity-50 disabled:cursor-not-allowed"
           >
             Save Name
           </button>
@@ -197,7 +197,7 @@ export function ProfilePage() {
             type="email"
             value={newEmail}
             onChange={(e) => setNewEmail(e.target.value)}
-            className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px]"
+            className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 text-[15px]"
           />
         </div>
         <button type="submit" className="rounded-[16px] border border-[var(--how-border)] px-5 py-2 text-[14px] font-bold text-[var(--how-text)]">
@@ -216,7 +216,7 @@ export function ProfilePage() {
               minLength={6}
               value={newPassword}
               onChange={(e) => setNewPassword(e.target.value)}
-              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px]"
+              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 text-[15px]"
               placeholder="At least 6 characters"
             />
           </div>
@@ -228,7 +228,7 @@ export function ProfilePage() {
               minLength={6}
               value={confirmPassword}
               onChange={(e) => setConfirmPassword(e.target.value)}
-              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px]"
+              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 text-[15px]"
               placeholder="Repeat new password"
             />
           </div>
@@ -255,7 +255,7 @@ export function ProfilePage() {
           </button>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-[12px] border border-[var(--how-border)] bg-[#203B35] p-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-[12px] border border-[var(--how-border)] bg-white p-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
               <span className="text-[14px] font-semibold text-[var(--how-text)]">
@@ -286,7 +286,7 @@ export function ProfilePage() {
           <select
             value={selectedCourse}
             onChange={(e) => setSelectedCourse(e.target.value)}
-            className="rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3 py-2 text-[14px]"
+            className="rounded-[12px] border border-[var(--how-border)] bg-white px-3 py-2 text-[14px]"
           >
             {courses.map((c) => (
               <option key={c.slug} value={c.slug}>{c.title}</option>
@@ -365,7 +365,7 @@ export function ProfilePage() {
           value={deleteConfirm}
           onChange={(e) => setDeleteConfirm(e.target.value)}
           placeholder="Type DELETE"
-          className="w-full rounded-[12px] border border-red-400/40 bg-[#203B35] px-3.5 py-2 text-[14px]"
+          className="w-full rounded-[12px] border border-red-400/40 bg-white px-3.5 py-2 text-[14px]"
         />
         <button
           type="button"

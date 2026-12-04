@@ -22,7 +22,7 @@ export function Alert({ variant, children, className = '' }: AlertProps) {
     <div
       role="status"
       aria-live="polite"
-      className={`rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3.5 text-[13px] text-[var(--how-accent)] ${className}`}
+      className={`rounded-[12px] border border-[var(--how-accent)]/40 bg-white p-3.5 text-[13px] text-[var(--how-accent)] ${className}`}
     >
       {children}
     </div>

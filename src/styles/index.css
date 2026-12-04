@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
 :root {
-  --how-bg: #203B35;
-  --how-bg-elevated: #274740;
-  --how-bg-subtle: rgba(245, 238, 220, 0.05);
-  --how-border: rgba(245, 238, 220, 0.14);
-  --how-border-strong: rgba(245, 238, 220, 0.28);
-  --how-accent: #D5E878;
-  --how-accent-hover: #c8dc66;
-  --how-text: #F5EEDC;
-  --how-text-muted: rgba(245, 238, 220, 0.72);
-  --how-text-subtle: rgba(245, 238, 220, 0.52);
+  --how-bg: #ffffff;
+  --how-bg-elevated: #f3f3f2;
+  --how-bg-subtle: #ececeb;
+  --how-border: #e6e6e4;
+  --how-border-strong: #d4d4d1;
+  --how-accent: #1f9d55;
+  --how-accent-hover: #1f5a33;
+  --how-text: #111111;
+  --how-text-muted: #5c5c5c;
+  --how-text-subtle: #8a8a8a;
 
-  --how-font-display: 'Manrope', system-ui, -apple-system, sans-serif;
-  --how-font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
-  --how-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --how-font-display: 'Tasa Orbiter', 'Inter', system-ui, -apple-system, sans-serif;
+  --how-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --how-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-  --how-ease: cubic-bezier(0.2, 0, 0, 1);
-  --how-duration-fast: 0.2s;
-  --how-duration-base: 0.3s;
+  --how-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --how-duration-fast: 0.14s;
+  --how-duration-base: 0.2s;
 }
 
 @layer base {
@@ -46,7 +46,7 @@
   }
 
   *:focus-visible {
-    outline: 2px solid var(--how-accent);
+    outline: 2px solid rgb(255, 59, 46);
     outline-offset: 2px;
   }
 }

@@ -53,7 +53,7 @@ export function VisualRenderer({ block }: VisualRendererProps) {
                     onClick={() => setActiveIndex(idx)}
                     className={`group flex-1 min-w-[160px] rounded-[12px] border p-4 text-left transition-all duration-200 ${
                       isActive
-                        ? 'border-[var(--how-accent)] bg-[#203B35]'
+                        ? 'border-[var(--how-accent)] bg-white'
                         : 'border-[var(--how-border)] bg-[var(--how-bg-subtle)] hover:border-[var(--how-border-strong)]'
                     }`}
                   >
@@ -84,7 +84,7 @@ export function VisualRenderer({ block }: VisualRendererProps) {
           </div>
 
           {items[activeIndex]?.example && (
-            <div className="rounded-[12px] border border-[var(--how-border)] bg-[#203B35] p-4">
+            <div className="rounded-[12px] border border-[var(--how-border)] bg-white p-4">
               <div className="flex items-center gap-2 font-mono-num text-[12px] text-[var(--how-accent)]">
                 <Info className="h-4 w-4" />
                 <span>PRACTICAL EXAMPLE — {items[activeIndex].title || items[activeIndex].label}</span>
@@ -96,7 +96,7 @@ export function VisualRenderer({ block }: VisualRendererProps) {
           )}
         </div>
       ) : (
-        <div className="rounded-[12px] border border-[var(--how-border)] bg-[#203B35] p-4 text-[14px] text-[var(--how-text-muted)]">
+        <div className="rounded-[12px] border border-[var(--how-border)] bg-white p-4 text-[14px] text-[var(--how-text-muted)]">
           {(block as { summary?: string }).summary || block.caption || 'Structured visual diagram.'}
         </div>
       )}

@@ -134,8 +134,8 @@ export function CommandPalette() {
                     }}
                     className={`flex w-full items-center justify-between rounded-[10px] px-3 py-2.5 text-left text-[14px] transition-colors ${
                       active
-                        ? 'bg-[#203B35] text-[var(--how-accent)] font-semibold'
-                        : 'text-[var(--how-text)] hover:bg-[#203B35]/60'
+                        ? 'bg-white text-[var(--how-accent)] font-semibold'
+                        : 'text-[var(--how-text)] hover:bg-white/60'
                     }`}
                   >
                     <span className="truncate">{item.title}</span>

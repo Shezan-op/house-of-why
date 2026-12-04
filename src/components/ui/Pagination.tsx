@@ -96,7 +96,7 @@ export function Pagination({
               aria-current={item === clamped ? 'page' : undefined}
               className={`inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-[10px] px-2.5 font-mono-num text-[13px] font-medium transition-colors ${
                 item === clamped
-                  ? 'bg-[var(--how-accent)] text-[#203B35] font-bold'
+                  ? 'bg-[#111111] text-white font-bold'
                   : 'border border-[var(--how-border)] text-[var(--how-text-muted)] hover:border-[var(--how-border-strong)] hover:text-[var(--how-text)]'
               }`}
             >

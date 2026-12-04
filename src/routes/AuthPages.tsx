@@ -53,7 +53,7 @@ export function LoginPage() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
+              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
               placeholder="you@example.com"
             />
           </div>
@@ -68,7 +68,7 @@ export function LoginPage() {
                 required
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                className="w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 pr-11 text-[15px] text-[var(--how-text)]"
+                className="w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 pr-11 text-[15px] text-[var(--how-text)]"
                 placeholder="••••••••"
               />
               <button
@@ -84,7 +84,7 @@ export function LoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60 transition-colors"
+            className="w-full rounded-[16px] bg-[#111111] px-6 py-3 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] disabled:opacity-60 transition-colors"
           >
             {loading ? 'Signing in...' : 'Sign in'}
           </button>
@@ -156,7 +156,7 @@ export function SignupPage() {
           </div>
         )}
         {message && (
-          <div className="mt-4 rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3 text-[13px] text-[var(--how-accent)]">
+          <div className="mt-4 rounded-[12px] border border-[var(--how-accent)]/40 bg-white p-3 text-[13px] text-[var(--how-accent)]">
             {message}
           </div>
         )}
@@ -172,7 +172,7 @@ export function SignupPage() {
               required
               value={fullName}
               onChange={(e) => setFullName(e.target.value)}
-              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
+              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
               placeholder="Your name"
             />
           </div>
@@ -186,7 +186,7 @@ export function SignupPage() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
+              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
               placeholder="you@example.com"
             />
           </div>
@@ -201,14 +201,14 @@ export function SignupPage() {
               minLength={6}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
+              className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 text-[15px] text-[var(--how-text)]"
               placeholder="At least 6 characters"
             />
           </div>
           <button
             type="submit"
             disabled={loading}
-            className="w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60 transition-colors"
+            className="w-full rounded-[16px] bg-[#111111] px-6 py-3 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] disabled:opacity-60 transition-colors"
           >
             {loading ? 'Creating account...' : 'Create account'}
           </button>
@@ -302,13 +302,13 @@ export function ForgotPasswordPage() {
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[16px] text-[var(--how-text)]"
+                  className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 text-[16px] text-[var(--how-text)]"
                 />
               </div>
               <button
                 type="submit"
                 disabled={loading}
-                className="min-h-[44px] w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60"
+                className="min-h-[44px] w-full rounded-[16px] bg-[#111111] px-6 py-3 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] disabled:opacity-60"
               >
                 {loading ? 'Sending...' : 'Send reset link'}
               </button>
@@ -415,7 +415,7 @@ export function EmailVerificationPage() {
           </div>
         )}
         {status && (
-          <div role="status" aria-live="polite" className="rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3 text-[13px] text-[var(--how-accent)]">
+          <div role="status" aria-live="polite" className="rounded-[12px] border border-[var(--how-accent)]/40 bg-white p-3 text-[13px] text-[var(--how-accent)]">
             {status}
           </div>
         )}
@@ -436,7 +436,7 @@ export function EmailVerificationPage() {
                 value={d}
                 onChange={(e) => handleDigitChange(idx, e.target.value)}
                 onKeyDown={(e) => handleKeyDown(idx, e)}
-                className="h-12 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] text-center font-mono-num text-[18px] font-bold text-[var(--how-text)] focus:border-[var(--how-accent)]"
+                className="h-12 w-full rounded-[12px] border border-[var(--how-border)] bg-white text-center font-mono-num text-[18px] font-bold text-[var(--how-text)] focus:border-[var(--how-accent)]"
               />
             ))}
           </div>
@@ -444,7 +444,7 @@ export function EmailVerificationPage() {
           <button
             type="submit"
             disabled={verifying}
-            className="min-h-[44px] w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60"
+            className="min-h-[44px] w-full rounded-[16px] bg-[#111111] px-6 py-3 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] disabled:opacity-60"
           >
             {verifying ? 'Verifying...' : 'Verify Email'}
           </button>
@@ -581,7 +581,7 @@ export function ResetPasswordPage() {
                     aria-describedby="pw-strength"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    className="w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 pr-11 text-[16px] text-[var(--how-text)]"
+                    className="w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 pr-11 text-[16px] text-[var(--how-text)]"
                   />
                   <button
                     type="button"
@@ -612,7 +612,7 @@ export function ResetPasswordPage() {
                     value={confirm}
                     onChange={(e) => setConfirm(e.target.value)}
                     onBlur={() => setConfirmTouched(true)}
-                    className="w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 pr-11 text-[16px] text-[var(--how-text)]"
+                    className="w-full rounded-[12px] border border-[var(--how-border)] bg-white px-3.5 py-2.5 pr-11 text-[16px] text-[var(--how-text)]"
                   />
                   <button
                     type="button"
@@ -631,7 +631,7 @@ export function ResetPasswordPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="min-h-[44px] w-full rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] disabled:opacity-60"
+                className="min-h-[44px] w-full rounded-[16px] bg-[#111111] px-6 py-3 text-[14px] font-bold text-white disabled:opacity-60"
               >
                 {loading ? 'Updating...' : 'Reset password'}
               </button>

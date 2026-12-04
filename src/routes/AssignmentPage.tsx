@@ -105,7 +105,7 @@ export function AssignmentPage() {
         </div>
 
         {assignment?.rubric && assignment.rubric.length > 0 && (
-          <div className="rounded-[12px] border border-[var(--how-border)] bg-[#203B35] p-4 space-y-2">
+          <div className="rounded-[12px] border border-[var(--how-border)] bg-white p-4 space-y-2">
             <h2 className="font-mono-num text-[12px] uppercase tracking-wider text-[var(--how-accent)]">
               Evaluation Rubric (Self-Review)
             </h2>
@@ -120,7 +120,7 @@ export function AssignmentPage() {
         )}
 
         {isSubmitted && (
-          <div className="flex flex-wrap items-center justify-between gap-2 rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-4 text-[13px]">
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-[12px] border border-[var(--how-accent)]/40 bg-white p-4 text-[13px]">
             <span className="inline-flex items-center gap-2 font-semibold text-[var(--how-accent)]">
               <CheckCircle2 className="h-4 w-4" />
               Submitted
@@ -137,7 +137,7 @@ export function AssignmentPage() {
           </div>
         )}
         {successMsg && (
-          <div role="status" aria-live="polite" className="rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3 text-[13px] text-[var(--how-accent)]">
+          <div role="status" aria-live="polite" className="rounded-[12px] border border-[var(--how-accent)]/40 bg-white p-3 text-[13px] text-[var(--how-accent)]">
             {successMsg}
           </div>
         )}
@@ -153,7 +153,7 @@ export function AssignmentPage() {
             value={answer}
             onChange={(e) => setAnswer(e.target.value)}
             placeholder="Write your independent analysis, draft, or solution here..."
-            className="w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] p-4 text-[15px] leading-[1.6] text-[var(--how-text)] disabled:opacity-60"
+            className="w-full rounded-[7px] border border-[var(--how-border)] bg-white p-4 text-[15px] leading-[1.6] text-[var(--how-text)] disabled:opacity-60"
           />
           <div className="flex items-center justify-between font-mono-num text-[12px] text-[var(--how-text-subtle)]">
             <span>{answer.trim().length < 10 ? 'Minimum 10 characters required to submit' : 'Ready to submit'}</span>
@@ -177,7 +177,7 @@ export function AssignmentPage() {
               type="button"
               disabled={saving || answer.trim().length < 10}
               onClick={() => handleSave(false)}
-              className="min-h-[44px] rounded-[16px] bg-[var(--how-accent)] px-6 py-2.5 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60"
+              className="min-h-[44px] rounded-full bg-[#111111] px-6 py-2.5 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] disabled:opacity-60"
             >
               {saving ? 'Submitting...' : isSubmitted ? 'Submit Revision' : 'Submit Assignment'}
             </button>
@@ -197,7 +197,7 @@ export function AssignmentPage() {
           </div>
           <div className="space-y-3">
             {versions.map((v) => (
-              <div key={v.id} className="rounded-[12px] border border-[var(--how-border)] bg-[#203B35] p-4">
+              <div key={v.id} className="rounded-[12px] border border-[var(--how-border)] bg-white p-4">
                 <div className="font-mono-num text-[11px] text-[var(--how-text-muted)]">
                   {v.revision_number === 0 ? 'Initial Submission' : `Revision ${v.revision_number}`} ·{' '}
                   {new Date(v.created_at).toLocaleString()}

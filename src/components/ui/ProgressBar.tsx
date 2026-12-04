@@ -20,7 +20,7 @@ export function ProgressBar({ value, label }: ProgressBarProps) {
         aria-valuenow={clamped}
         aria-valuemin={0}
         aria-valuemax={100}
-        className="h-2 w-full overflow-hidden rounded-full bg-[#203B35]"
+        className="h-2 w-full overflow-hidden rounded-full bg-[var(--how-bg-subtle)]"
       >
         <div
           className="h-full rounded-full bg-[var(--how-accent)] transition-all duration-300"

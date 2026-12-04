@@ -42,11 +42,11 @@ export function DashboardPage() {
               key={i}
               className="rounded-[20px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-4 animate-pulse"
             >
-              <div className="h-3 w-24 rounded bg-[#203B35]" />
-              <div className="h-6 w-3/4 rounded bg-[#203B35]" />
-              <div className="h-4 w-full rounded bg-[#203B35]" />
-              <div className="h-2 w-full rounded-full bg-[#203B35] mt-6" />
-              <div className="h-10 w-full rounded-[16px] bg-[#203B35]" />
+              <div className="h-3 w-24 rounded bg-[var(--how-bg-subtle)]" />
+              <div className="h-6 w-3/4 rounded bg-[var(--how-bg-subtle)]" />
+              <div className="h-4 w-full rounded bg-[var(--how-bg-subtle)]" />
+              <div className="h-2 w-full rounded-full bg-[var(--how-bg-subtle)] mt-6" />
+              <div className="h-10 w-full rounded-[16px] bg-[var(--how-bg-subtle)]" />
             </div>
           ))}
         </div>
@@ -67,7 +67,7 @@ export function DashboardPage() {
                 </p>
                 <Link
                   to="/catalog"
-                  className="mt-4 inline-flex items-center gap-2 rounded-[16px] bg-[var(--how-accent)] px-5 py-2.5 text-[14px] font-bold text-[#203B35]"
+                  className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] transition-colors"
                 >
                   Explore Course Catalog
                   <ArrowRight className="h-4 w-4" />
@@ -102,7 +102,7 @@ export function DashboardPage() {
                           </span>
                           <span className="text-[var(--how-accent)]">{prog.pct}%</span>
                         </div>
-                        <div className="h-2 w-full overflow-hidden rounded-full bg-[#203B35]">
+                        <div className="h-2 w-full overflow-hidden rounded-full bg-[var(--how-bg-subtle)]">
                           <div
                             className="h-full rounded-full bg-[var(--how-accent)] transition-all duration-300"
                             style={{ width: `${prog.pct}%` }}
@@ -111,7 +111,7 @@ export function DashboardPage() {
                         <Link
                           to="/courses/$courseSlug"
                           params={{ courseSlug: course.slug }}
-                          className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-[16px] bg-[var(--how-accent)] px-5 py-2.5 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] transition-colors"
+                          className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] transition-colors"
                         >
                           Continue Learning
                           <ArrowRight className="h-4 w-4" />

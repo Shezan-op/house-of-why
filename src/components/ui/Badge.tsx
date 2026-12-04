@@ -8,7 +8,7 @@ interface BadgeProps {
 export function Badge({ children, variant = 'default' }: BadgeProps) {
   const styles = {
     default: 'border-[var(--how-border)] text-[var(--how-text-muted)]',
-    accent: 'border-[var(--how-accent)]/40 bg-[#203B35] text-[var(--how-accent)]',
+    accent: 'border-[var(--how-accent)]/40 bg-white text-[var(--how-accent)]',
     muted: 'border-[var(--how-border)]/60 text-[var(--how-text-subtle)]',
   };
 

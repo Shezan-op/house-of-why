@@ -48,7 +48,7 @@ export function CourseOverviewPage() {
             </span>
             <span className="text-[var(--how-accent)] font-bold">{coursePct}%</span>
           </div>
-          <div className="h-2.5 w-full overflow-hidden rounded-full bg-[#203B35]">
+          <div className="h-2.5 w-full overflow-hidden rounded-full bg-[var(--how-bg-subtle)]">
             <div
               className="h-full rounded-full bg-[var(--how-accent)] transition-all duration-300"
               style={{ width: `${coursePct}%` }}
@@ -60,7 +60,7 @@ export function CourseOverviewPage() {
           <Link
             to="/courses/$courseSlug/lessons/$lessonSlug"
             params={{ courseSlug: course.slug, lessonSlug: firstIncompleteSlug }}
-            className="mt-6 inline-flex items-center gap-2 rounded-[16px] bg-[var(--how-accent)] px-6 py-3 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] transition-colors"
+            className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] transition-colors"
           >
             Continue Learning
             <ArrowRight className="h-4 w-4" />
@@ -95,7 +95,7 @@ export function CourseOverviewPage() {
                   </div>
                 </div>
 
-                <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-[#203B35]">
+                <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-[var(--how-bg-subtle)]">
                   <div
                     className="h-full rounded-full bg-[var(--how-accent)] transition-all duration-300"
                     style={{ width: `${modPct}%` }}

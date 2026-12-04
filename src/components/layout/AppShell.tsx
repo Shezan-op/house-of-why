@@ -49,7 +49,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </Link>
               <Link
                 to="/signup"
-                className="inline-flex min-h-[40px] items-center rounded-[12px] bg-[var(--how-accent)] px-4 py-2 text-[13px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] transition-colors"
+                className="inline-flex min-h-[40px] items-center rounded-full bg-[#111111] px-5 py-2 text-[13px] font-bold text-white hover:bg-[var(--how-accent)] transition-colors"
               >
                 Start Learning
               </Link>
@@ -126,7 +126,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Link
               to="/dashboard"
               onClick={() => setMobileOpen(false)}
-              className="flex min-h-[48px] items-center gap-3 rounded-[12px] px-3 text-[15px] font-medium text-[var(--how-text)] hover:bg-[#203B35]"
+              className="flex min-h-[48px] items-center gap-3 rounded-[12px] px-3 text-[15px] font-medium text-[var(--how-text)] hover:bg-white"
             >
               <LayoutDashboard className="h-4 w-4 text-[var(--how-accent)]" />
               Dashboard
@@ -134,7 +134,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Link
               to="/catalog"
               onClick={() => setMobileOpen(false)}
-              className="flex min-h-[48px] items-center gap-3 rounded-[12px] px-3 text-[15px] font-medium text-[var(--how-text)] hover:bg-[#203B35]"
+              className="flex min-h-[48px] items-center gap-3 rounded-[12px] px-3 text-[15px] font-medium text-[var(--how-text)] hover:bg-white"
             >
               <BookOpen className="h-4 w-4 text-[var(--how-accent)]" />
               Courses
@@ -142,7 +142,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Link
               to="/profile"
               onClick={() => setMobileOpen(false)}
-              className="flex min-h-[48px] items-center gap-3 rounded-[12px] px-3 text-[15px] font-medium text-[var(--how-text)] hover:bg-[#203B35]"
+              className="flex min-h-[48px] items-center gap-3 rounded-[12px] px-3 text-[15px] font-medium text-[var(--how-text)] hover:bg-white"
             >
               <User className="h-4 w-4 text-[var(--how-accent)]" />
               Profile & Settings

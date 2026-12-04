@@ -93,7 +93,7 @@ export function CatalogPage() {
                     <button
                       type="button"
                       onClick={() => navigate({ to: '/courses/$courseSlug', params: { courseSlug: course.slug } })}
-                      className="inline-flex w-full items-center justify-center gap-2 rounded-[16px] bg-[var(--how-accent)] px-5 py-2.5 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] transition-colors"
+                      className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] transition-colors"
                     >
                       Open Course
                       <ArrowRight className="h-4 w-4" />
@@ -104,7 +104,7 @@ export function CatalogPage() {
                     type="button"
                     disabled={enrollingSlug === course.slug}
                     onClick={() => handleEnroll(course.slug)}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-[16px] bg-[var(--how-accent)] px-5 py-2.5 text-[14px] font-bold text-[#203B35] hover:bg-[var(--how-accent-hover)] disabled:opacity-60 transition-colors"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-bold text-white hover:bg-[var(--how-accent)] disabled:opacity-60 transition-colors"
                   >
                     {enrollingSlug === course.slug ? 'Enrolling...' : 'Enroll for Free'}
                     <ArrowRight className="h-4 w-4" />

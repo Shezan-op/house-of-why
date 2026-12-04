@@ -61,7 +61,7 @@ export function ShortcutsHelpModal() {
           {SHORTCUTS.map((s) => (
             <li key={s.keys} className="flex items-center justify-between gap-4 text-[14px]">
               <span className="text-[var(--how-text-muted)]">{s.label}</span>
-              <kbd className="rounded-[6px] border border-[var(--how-border)] bg-[#203B35] px-2.5 py-1 font-mono-num text-[12px] text-[var(--how-accent)]">
+              <kbd className="rounded-[6px] border border-[var(--how-border)] bg-white px-2.5 py-1 font-mono-num text-[12px] text-[var(--how-accent)]">
                 {s.keys}
               </kbd>
             </li>
