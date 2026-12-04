@@ -24,7 +24,7 @@ export const module03: Module = {
         situation:
           'You spot three raw frustrations: (A) Florists dislike hand-typing invoice spreadsheets; (B) Florists lose 25% of unsold perishable stems every Thursday; (C) Corporate receptionists dislike arranging dull lobby plants.',
         prompt:
-          'Score Problems A, B, and C across Frequency, Severity, Existing Alternatives, Switching Costs, and Willingness to Pay. Which single problem represents the strongest commercial opportunity—and why?',
+          'Score Problems A, B, and C across Frequency, Severity, Existing Alternatives, Switching Costs, and Willingness to Pay. Which single problem represents the strongest commercial opportunity, and why?',
         selfCheckPoints: [
           'Did you evaluate whether buyers already pay or lose hard cash on each problem?',
           'Did you check switching friction (e.g., changing core accounting spreadsheets carries high anxiety compared to monetising Thursday stem waste)?',
@@ -78,7 +78,7 @@ export const module03: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Many bright founders build clever solutions to problems nobody actually cares enough to pay to fix. They mistake an "interesting" inconvenience for a commercially valuable opportunity.',
-            'In this lesson, you will learn how to hunt for genuine friction in the wild—customer frustrations, unmet and latent needs, messy workarounds, and underserved groups—and score them ruthlessly so you only build offers where demand, urgency, and willingness to pay already exist.',
+            'In this lesson, you will learn how to hunt for genuine friction in the wild, customer frustrations, unmet and latent needs, messy workarounds, and underserved groups, and score them ruthlessly so you only build offers where demand, urgency, and willingness to pay already exist.',
           ],
         },
         {
@@ -95,8 +95,8 @@ export const module03: Module = {
             'Unmet vs. Latent Needs & Unspoken Desires: Unmet needs are pains people openly complain about; Latent needs are frictions people accept as "just how life works" until shown a better path; Unspoken desires include status, peace of mind, or avoiding embarrassment.',
             'Inefficiencies, Bottlenecks & Behavioural Friction: Wasted wait time, manual re-typing, confusing handoffs, or steps that trigger procrastination.',
             'Problem Frequency & Severity: Mild rare annoyances rarely trigger purchases; frequent OR high-severity pains drive real budgets.',
-            'Willingness to Pay & Existing Alternatives: What buyers currently spend in cash, staff hours, or headaches—including "doing nothing" or spreadsheets.',
-            'Switching Costs & Opportunity Cost: Financial penalties, data migration effort, learning curve, and political risk of leaving an old habit—plus what else you give up by chasing this problem.',
+            'Willingness to Pay & Existing Alternatives: What buyers currently spend in cash, staff hours, or headaches, including "doing nothing" or spreadsheets.',
+            'Switching Costs & Opportunity Cost: Financial penalties, data migration effort, learning curve, and political risk of leaving an old habit, plus what else you give up by chasing this problem.',
             'Problem-Solution Fit: Verified proof that your specific mechanism relieves a high-priority pain better than existing alternatives.',
           ],
         },
@@ -110,7 +110,7 @@ export const module03: Module = {
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'People regularly tell interviewers "Oh, I hate that!" about mild inconveniences (parking, messy inboxes, small fees) yet spend zero dollars fixing them. Why? Because switching costs feel immediate while mild discomfort stays tolerable—status quo wins by default.',
+            'People regularly tell interviewers "Oh, I hate that!" about mild inconveniences (parking, messy inboxes, small fees) yet spend zero dollars fixing them. Why? Because switching costs feel immediate while mild discomfort stays tolerable, status quo wins by default.',
             'Commercially valuable problems cross an "action threshold": either cumulative frequency wears people down or an acute trigger event (a lost client, an audit warning, a wedding deadline, a medical scare) forces action right now.',
           ],
         },
@@ -157,7 +157,7 @@ export const module03: Module = {
           examples: [
             {
               tier: 'incorrect',
-              label: 'Incorrect Application — Vitamin Without Pain or Budget',
+              label: 'Incorrect Application ,  Vitamin Without Pain or Budget',
               context: 'Validating a new B2C app idea.',
               copy: '"Friends say an app that tracks how many nice compliments you gave this week sounds adorable! Everyone needs kindness, so the market is billions."',
               analysis:
@@ -165,15 +165,15 @@ export const module03: Module = {
             },
             {
               tier: 'average',
-              label: 'Average Application — Real Pain, Wrong Buyer Economics',
+              label: 'Average Application ,  Real Pain, Wrong Buyer Economics',
               context: 'Validating a productivity tool.',
-              copy: '"College students complain nonstop about messy group-project scheduling—let us charge $29/month for a student collaboration suite."',
+              copy: '"College students complain nonstop about messy group-project scheduling, let us charge $29/month for a student collaboration suite."',
               analysis:
                 'Identifies genuine frustration, yet targets a budget-constrained segment with free substitutes (WhatsApp/Google Docs) and high churn.',
             },
             {
               tier: 'effective',
-              label: 'Effective Application — Pain + Existing Spend + Clear Switching Edge',
+              label: 'Effective Application ,  Pain + Existing Spend + Clear Switching Edge',
               context: 'Validating a scheduling workflow tool.',
               copy: '"Independent physical therapy clinics pay receptionists 12 hours/week manually chasing missed appointment reschedules, losing ~$300 per empty slot. Our automated SMS backfill + waitlist offer costs $149/month and integrates without changing their core EHR."',
               analysis:
@@ -215,7 +215,7 @@ export const module03: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Interesting problems win applause; commercially valuable problems—frequent or severe pains paired with budget, weak alternatives, and manageable switching costs—build durable businesses.',
+            'Interesting problems win applause; commercially valuable problems, frequent or severe pains paired with budget, weak alternatives, and manageable switching costs, build durable businesses.',
           ],
         },
       ],
@@ -288,7 +288,7 @@ export const module03: Module = {
         id: 'assign-3-1',
         title: '10-Problem Industry Friction Audit & Viability Scoring',
         instructions:
-          'Select one specific industry (e.g., independent cafés, dental clinics, remote software teams, residential contractors). Identify 10 real operational bottlenecks, customer complaints, or latent frictions. Score the top 4 across Frequency, Severity, Existing Alternatives, Switching Costs, and Willingness to Pay—then explain clearly which 1 is commercially strongest and which 1 is an "interesting trap" to avoid.',
+          'Select one specific industry (e.g., independent cafés, dental clinics, remote software teams, residential contractors). Identify 10 real operational bottlenecks, customer complaints, or latent frictions. Score the top 4 across Frequency, Severity, Existing Alternatives, Switching Costs, and Willingness to Pay, then explain clearly which 1 is commercially strongest and which 1 is an "interesting trap" to avoid.',
         deliverables: [
           '10 concrete industry frictions grounded in realistic workflows.',
           'Structured 5-factor comparison of top 4 candidates.',
@@ -328,24 +328,24 @@ export const module03: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Most people hear "innovation" and picture lab coats or inventing a brand-new gadget. In business, inventing technology is only one type—and often the riskiest. Often the biggest breakthroughs come from changing how an existing product is packaged, priced, delivered, or experienced.',
+            'Most people hear "innovation" and picture lab coats or inventing a brand-new gadget. In business, inventing technology is only one type, and often the riskiest. Often the biggest breakthroughs come from changing how an existing product is packaged, priced, delivered, or experienced.',
             'In this lesson, you will explore the major types of innovation, learn how Blue Ocean Strategy creates uncontested market space through Value Innovation, and see why real adoption barriers trip up even brilliant concepts.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Compete head-to-head on the exact same metrics as massive incumbents—same features, same pricing model, same sales pitch—and you end up bleeding cash in a Red Ocean price war. Understanding different innovation levers lets a smaller or sharper business differentiate meaningfully without needing billions in R&D.',
+            'Compete head-to-head on the exact same metrics as massive incumbents, same features, same pricing model, same sales pitch, and you end up bleeding cash in a Red Ocean price war. Understanding different innovation levers lets a smaller or sharper business differentiate meaningfully without needing billions in R&D.',
           ],
         },
         {
           heading: '3. Core concepts',
           paragraphs: ['Recognise the full palette of commercial innovation:'],
           bullets: [
-            'Incremental vs. Disruptive Innovation: Incremental improves performance along existing metrics for current customers; Disruptive (Clayton Christensen’s specific theory) typically enters with simpler, cheaper, or more accessible solutions for overlooked/low-end buyers before climbing upmarket—not just any noisy startup.',
+            'Incremental vs. Disruptive Innovation: Incremental improves performance along existing metrics for current customers; Disruptive (Clayton Christensen’s specific theory) typically enters with simpler, cheaper, or more accessible solutions for overlooked/low-end buyers before climbing upmarket, not just any noisy startup.',
             'Product vs. Service vs. Process vs. Experience vs. Business-Model Innovation: Innovating WHAT you sell, HOW you serve, HOW operations cut waste, HOW buying/usage feels, or HOW you charge and capture margin.',
             'Creative Recombination & Idea Synthesis: Combining proven elements from two domains into a superior concept.',
-            'Blue Ocean Strategy & Value Innovation (Kim & Mauborgne): Breaking the value-cost trade-off—simultaneously lowering costs on over-served bloat while raising value on neglected buyer priorities.',
+            'Blue Ocean Strategy & Value Innovation (Kim & Mauborgne): Breaking the value-cost trade-off, simultaneously lowering costs on over-served bloat while raising value on neglected buyer priorities.',
             'Competitive Differentiation: Meaningful structural difference buyers notice and value, not cosmetic slogan swaps.',
             'Adoption Barriers: Habit, switching effort, regulatory uncertainty, compatibility fears, and social proof gaps slowing uptake even for objectively better ideas.',
           ],
@@ -360,7 +360,7 @@ export const module03: Module = {
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Incumbents stay trapped in Red Oceans because of institutional habit and Status Quo Bias: their sales teams, dashboards, and bonuses are calibrated around existing metrics ("more features, bigger retainers"). Meanwhile, customers suffer from "overshoot"—paying for complexity they never use.',
+            'Incumbents stay trapped in Red Oceans because of institutional habit and Status Quo Bias: their sales teams, dashboards, and bonuses are calibrated around existing metrics ("more features, bigger retainers"). Meanwhile, customers suffer from "overshoot", paying for complexity they never use.',
             'Value Innovation succeeds psychologically because removing unwanted complexity lowers buyer Cognitive Load and anxiety at the exact same moment it lowers your delivery cost.',
           ],
         },
@@ -406,23 +406,23 @@ export const module03: Module = {
           examples: [
             {
               tier: 'incorrect',
-              label: 'Incorrect Application — Cosmetic Wordplay',
+              label: 'Incorrect Application ,  Cosmetic Wordplay',
               context: 'Bookkeeping firm entering a crowded city market.',
-              copy: '"We are not accountants—we are Financial Prosperity Architects! Same hourly billing, just cooler branding."',
+              copy: '"We are not accountants, we are Financial Prosperity Architects! Same hourly billing, just cooler branding."',
               analysis:
                 'Pure wording cosmetics with zero process, pricing, or buyer-experience innovation.',
             },
             {
               tier: 'average',
-              label: 'Average Application — Bloated Feature Stacking',
+              label: 'Average Application ,  Bloated Feature Stacking',
               context: 'Bookkeeping firm entering a crowded city market.',
               copy: '"We include everything competitors offer PLUS weekly coaching calls, custom AI dashboards, and 24/7 WhatsApp access for the same price."',
               analysis:
-                'Only Raises and Creates without Eliminating or Reducing—crushes delivery margins and burns out staff.',
+                'Only Raises and Creates without Eliminating or Reducing, crushes delivery margins and burns out staff.',
             },
             {
               tier: 'effective',
-              label: 'Effective Application — Disciplined ERRC Value Innovation',
+              label: 'Effective Application ,  Disciplined ERRC Value Innovation',
               context: 'Bookkeeping firm serving e-commerce Shopify brands.',
               copy: '"Eliminate: generic quarterly meetings and confusing multi-page PDF packs. Reduce: manual receipt chasing via automated rules. Raise: inventory-COGS accuracy and payout reconciliation. Create: a 5-minute weekly Cash & Margin Pulse Loom every Monday morning."',
               analysis:
@@ -442,7 +442,7 @@ export const module03: Module = {
           bullets: [
             'Calling any flashy startup "disruptive" when it actually targets luxury buyers at higher prices (sustaining upmarket, not disruption).',
             'Forgetting Eliminate and Reduce inside ERRC, creating an unsustainable kitchen-sink offer.',
-            'Ignoring adoption barriers—even great innovations fail if buyers must learn complex new habits overnight.',
+            'Ignoring adoption barriers, even great innovations fail if buyers must learn complex new habits overnight.',
           ],
         },
         {
@@ -529,7 +529,7 @@ export const module03: Module = {
           id: 'kc-3-2-3',
           question: 'Why do technically superior innovations still stall when facing Adoption Barriers?',
           selfCheckHint:
-            'Buyers weigh switching effort, retraining time, compatibility with current habits, and performance risk—if those exceed perceived near-term benefit, status quo wins.',
+            'Buyers weigh switching effort, retraining time, compatibility with current habits, and performance risk, if those exceed perceived near-term benefit, status quo wins.',
         },
       ],
       assignment: {
@@ -582,7 +582,7 @@ export const module03: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Polishing an unvalidated assumption feels productive—it keeps you busy and safe from rejection. Yet market silence after a big launch hurts far worse. Testing rough concepts and manual MVPs early saves months of wasted cash and lets real customer friction shape the final offer.',
+            'Polishing an unvalidated assumption feels productive, it keeps you busy and safe from rejection. Yet market silence after a big launch hurts far worse. Testing rough concepts and manual MVPs early saves months of wasted cash and lets real customer friction shape the final offer.',
           ],
         },
         {
@@ -590,7 +590,7 @@ export const module03: Module = {
           paragraphs: ['Keep these validation concepts sharp:'],
           bullets: [
             'Lean Startup & Build–Measure–Learn (Eric Ries): Turning risky business ideas into testable hypotheses, building the smallest experiment to learn, measuring real action, and deciding whether to iterate or pivot.',
-            'Minimum Viable Product (MVP): The smallest version of an offer that delivers genuine core value to early adopters while testing demand—NOT a broken, buggy product.',
+            'Minimum Viable Product (MVP): The smallest version of an offer that delivers genuine core value to early adopters while testing demand, NOT a broken, buggy product.',
             'Concierge & Wizard-of-Oz Prototypes: Delivering the promised outcome manually behind the scenes first (concierge) to learn what customers actually need before automating anything.',
             'Concept Testing: Showing target buyers concrete offer sheets, mockups, or clickable wireframes to spot confusion and objection triggers early.',
             'Innovation Risks (Desirability, Feasibility, Viability, Trust): Will they want it? Can we deliver it? Does unit math work? Will they trust us enough to try?',
@@ -601,7 +601,7 @@ export const module03: Module = {
           heading: '4. How it works',
           paragraphs: [
             'Start by ranking your riskiest assumptions: usually Desirability ("Do people care enough to act?") comes before technical automation. Next, pick the lightest prototype that still tests real behaviour: a 1-page offer summary sent to 15 prospects, a clickable Figma screen, or a manual concierge pilot for 5 paying beta users.',
-            'Measure real commitment—calendar bookings, deposits, repeat usage—not polite praise. After 10–14 days, compare results against your pre-set learning goal and decide: tweak positioning, fix delivery friction, or pivot segment/problem.',
+            'Measure real commitment, calendar bookings, deposits, repeat usage, not polite praise. After 10–14 days, compare results against your pre-set learning goal and decide: tweak positioning, fix delivery friction, or pivot segment/problem.',
           ],
         },
         {
@@ -637,7 +637,7 @@ export const module03: Module = {
               context: 'Business example',
               situation: 'An agency considering building an automated reporting SaaS.',
               application:
-                'Deliver the exact report manually every Friday via Notion + Loom to 8 paying clients at $149/month first—discovering which 3 metrics clients actually open before writing software.',
+                'Deliver the exact report manually every Friday via Notion + Loom to 8 paying clients at $149/month first, discovering which 3 metrics clients actually open before writing software.',
             },
             {
               context: 'Advanced professional example',
@@ -653,7 +653,7 @@ export const module03: Module = {
           examples: [
             {
               tier: 'incorrect',
-              label: 'Incorrect Application — 6-Month Blind Build',
+              label: 'Incorrect Application ,  6-Month Blind Build',
               context: 'New personalised meal-planning service.',
               copy: '"We hired developers for $45,000 to build an iOS app, meal database, and grocery API before talking to a single paying user."',
               analysis:
@@ -661,7 +661,7 @@ export const module03: Module = {
             },
             {
               tier: 'average',
-              label: 'Average Application — Broken "MVP" Excuse',
+              label: 'Average Application ,  Broken "MVP" Excuse',
               context: 'New personalised meal-planning service.',
               copy: '"We launched an app quickly, half the buttons crash and recipes mismatch allergies, because it is just an MVP!"',
               analysis:
@@ -669,7 +669,7 @@ export const module03: Module = {
             },
             {
               tier: 'effective',
-              label: 'Effective Application — Concierge MVP Delivering Real Outcome',
+              label: 'Effective Application ,  Concierge MVP Delivering Real Outcome',
               context: 'New personalised meal-planning service.',
               copy: '"Sold a 4-week WhatsApp + PDF Concierge Pilot for $49 to 15 busy parents: every Sunday we personally send a 5-meal plan + consolidated grocery list and check Friday completion. Proves willingness to pay AND uncovers which recipes kids actually eat before building any app."',
               analysis:
@@ -697,7 +697,7 @@ export const module03: Module = {
           paragraphs: ['Run the 5-Step Assumption-to-MVP Protocol:'],
           checklist: [
             '1. Name the single assumption that would kill the offer if false (usually Desirability or WTP).',
-            '2. Strip away automation, branding, and custom tech—keep only the core outcome delivery.',
+            '2. Strip away automation, branding, and custom tech, keep only the core outcome delivery.',
             '3. Pick a clean Concierge or Concept test deliverable inside 7–14 days.',
             '4. Set a concrete success threshold BEFORE launching (e.g., 5 paid pilots or 35% Week-4 retention).',
             '5. Review evidence honestly: Persevere, Refine Scope, or Pivot.',
@@ -710,7 +710,7 @@ export const module03: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'An MVP is not a broken version of your final product—it is the fastest, cleanest way to deliver real core value and test your riskiest commercial assumption before spending months polishing guesses.',
+            'An MVP is not a broken version of your final product, it is the fastest, cleanest way to deliver real core value and test your riskiest commercial assumption before spending months polishing guesses.',
           ],
         },
       ],
@@ -741,7 +741,7 @@ export const module03: Module = {
           id: 'kc-3-3-1',
           question: 'Why is a manual Concierge MVP often better than building a rough software beta first?',
           selfCheckHint:
-            'A concierge test validates willingness to pay and lets you observe hidden customer nuances firsthand in days—before sinking money into code.',
+            'A concierge test validates willingness to pay and lets you observe hidden customer nuances firsthand in days, before sinking money into code.',
         },
         {
           id: 'kc-3-3-2',

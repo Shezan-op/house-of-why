@@ -5,7 +5,7 @@ export const module01: Module = {
   moduleNumber: 1,
   title: 'Foundations of Clear & Strategic Thinking',
   description:
-    'Rebuild your independent thinking operating system from the ground up: master critical, creative, analytical, first-principles, second-order, systems, and logical reasoning modes—and learn how to diagnose root causes instead of chasing surface symptoms.',
+    'Rebuild your independent thinking operating system from the ground up: master critical, creative, analytical, first-principles, second-order, systems, and logical reasoning modes, and learn how to diagnose root causes instead of chasing surface symptoms.',
   simulation: {
     id: 'sim-m1-root-cause-diagnostician',
     title: 'The Root-Cause Diagnostician',
@@ -82,13 +82,13 @@ export const module01: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Thinking is not simply having thoughts pass through your head while you scroll or work. Deliberate thinking is the skill of taking raw information, noticing what is missing, challenging your first reaction, and building a clear mental map of reality before you act.',
-            'In this lesson, you will learn the core thinking modes every strategist uses—critical, creative, analytical, abstract, divergent, convergent, and reflective thinking—along with metacognition (thinking about your own thinking) and intellectual humility (knowing where your certainty stops).',
+            'In this lesson, you will learn the core thinking modes every strategist uses, critical, creative, analytical, abstract, divergent, convergent, and reflective thinking, along with metacognition (thinking about your own thinking) and intellectual humility (knowing where your certainty stops).',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Most business and marketing mistakes happen long before anyone writes an ad or builds a landing page. They happen when someone uses the wrong mode of thinking—for example, criticising an early idea before generating options, or brainstorming slogans when they actually need analytical diagnosis.',
+            'Most business and marketing mistakes happen long before anyone writes an ad or builds a landing page. They happen when someone uses the wrong mode of thinking, for example, criticising an early idea before generating options, or brainstorming slogans when they actually need analytical diagnosis.',
             'If you rely on AI or templates to think for you, you inherit hidden assumptions you cannot verify. Mastering thinking modes gives you the independence to inspect any market, customer problem, or offer and know why it works or fails.',
           ],
         },
@@ -110,7 +110,7 @@ export const module01: Module = {
           ],
           callout: {
             label: 'Core Distinction',
-            body: 'Divergent thinking expands the option space; convergent thinking selects from it. Mixing them at the same instant—judging while generating—kills creative range.',
+            body: 'Divergent thinking expands the option space; convergent thinking selects from it. Mixing them at the same instant, judging while generating, kills creative range.',
             tone: 'principle',
           },
         },
@@ -132,7 +132,7 @@ export const module01: Module = {
           heading: '6. Frameworks and models',
           paragraphs: [
             'Two practical mental models help structure these thinking modes in daily business work:',
-            '1) The Mode-Problem Fit Model: Match the task to the mode—Diagnostic problems need Analytical + Critical thinking; Saturated markets need Divergent + Abstract thinking; Prioritisation needs Convergent thinking; Post-mortems need Reflective thinking.',
+            '1) The Mode-Problem Fit Model: Match the task to the mode, Diagnostic problems need Analytical + Critical thinking; Saturated markets need Divergent + Abstract thinking; Prioritisation needs Convergent thinking; Post-mortems need Reflective thinking.',
             '2) The Assumption Audit Ladder: Separate every strategic statement into three buckets: Observed Fact (verifiable data), Reasonable Inference (logical bridge from data), and Unverified Assumption (guess treated as true).',
           ],
         },
@@ -182,7 +182,7 @@ export const module01: Module = {
               label: 'Average Application (Partial Analysis)',
               copy: '"Let’s check our landing page click-through rate and ask our existing customers in a survey if they liked the course."',
               analysis:
-                'Better—uses basic analytics—but surveys existing buyers (survivorship bias) instead of investigating non-buyers, and mixes no divergent exploration.',
+                'Better, uses basic analytics, but surveys existing buyers (survivorship bias) instead of investigating non-buyers, and mixes no divergent exploration.',
             },
             {
               tier: 'effective',
@@ -213,7 +213,7 @@ export const module01: Module = {
           heading: '11. Reusable method',
           paragraphs: ['Use this 5-step Mode-Switching Checklist whenever you face a messy business problem:'],
           checklist: [
-            '1. Pause (Metacognition): Name what you feel urged to do right away—and hold it as a hypothesis, not a fact.',
+            '1. Pause (Metacognition): Name what you feel urged to do right away, and hold it as a hypothesis, not a fact.',
             '2. Map Facts vs Assumptions (Critical): Write two columns: "Verified observations" and "Assumptions I am making."',
             '3. Break It Down (Analytical): Split the problem into stages, segments, or variables.',
             '4. Expand Options (Divergent + Creative): Generate at least 10 distinct explanations or solutions before evaluating any.',
@@ -227,7 +227,7 @@ export const module01: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Clear thinking is not an innate personality trait—it is the disciplined habit of choosing the right mental mode for the moment, separating verified observations from assumptions, and staying humble enough to let reality correct your beliefs.',
+            'Clear thinking is not an innate personality trait, it is the disciplined habit of choosing the right mental mode for the moment, separating verified observations from assumptions, and staying humble enough to let reality correct your beliefs.',
           ],
         },
       ],
@@ -353,7 +353,7 @@ export const module01: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'When you copy industry habits ("everyone charges a monthly retainer," "everyone runs a 7-day free trial"), you inherit everyone else’s bottlenecks. Worse, quick fixes often create delayed damage—like a discount that boosts today’s revenue while training customers never to pay full price again.',
+            'When you copy industry habits ("everyone charges a monthly retainer," "everyone runs a 7-day free trial"), you inherit everyone else’s bottlenecks. Worse, quick fixes often create delayed damage, like a discount that boosts today’s revenue while training customers never to pay full price again.',
             'These four thinking disciplines let you design offers and strategies that are structurally smarter, not just louder.',
           ],
         },
@@ -363,7 +363,7 @@ export const module01: Module = {
           bullets: [
             'Reasoning by Analogy: Copying or adapting what already exists ("Competitor X charges $99/month, so we will charge $79/month"). Fast, but trapped inside existing assumptions.',
             'First-Principles Thinking: Breaking a problem down to fundamental physical, economic, or human truths that cannot be reduced further, then rebuilding a solution from scratch.',
-            'Second-Order Thinking: Tracing consequences across time ("If we do A, B happens immediately—and then C and D happen next quarter").',
+            'Second-Order Thinking: Tracing consequences across time ("If we do A, B happens immediately, and then C and D happen next quarter").',
             'Systems Thinking: Analysing a business or market as interconnected stocks, flows, feedback loops, delays, and constraints rather than isolated events.',
             'Lateral Thinking: Intentionally disrupting linear logic (a term popularised by Edward de Bono) to uncover indirect, surprising paths to a goal.',
           ],
@@ -371,7 +371,7 @@ export const module01: Module = {
         {
           heading: '4. How it works',
           paragraphs: [
-            'To apply First-Principles Thinking: (1) Write down how a problem is usually solved, (2) Ask "What is actually required for the customer’s outcome to happen—stripped of tradition?", and (3) Rebuild from those base requirements.',
+            'To apply First-Principles Thinking: (1) Write down how a problem is usually solved, (2) Ask "What is actually required for the customer’s outcome to happen, stripped of tradition?", and (3) Rebuild from those base requirements.',
             'To apply Second-Order + Systems Thinking: Draw the chain of effects across 3 horizons (Today, 30 Days, 6 Months) and ask where reinforcing loops (things that compound) or balancing loops (things that push back, like support capacity or buyer fatigue) live.',
             'To apply Lateral Thinking: State the obvious bottleneck, then ask "What if we eliminated the need for this step entirely instead of speeding it up?"',
           ],
@@ -380,7 +380,7 @@ export const module01: Module = {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
             'Our minds prefer reasoning by analogy because it lowers cognitive effort: looking sideways at a peer feels safer than thinking from the ground up. Similarly, present bias makes first-order wins ("more leads today!") feel rewarding while hiding second-order costs ("sales team drowning in unqualified calls next month").',
-            'Great offer creation connects systems thinking with consumer psychology: changing your pricing or guarantee does not happen in a vacuum—it shifts who enters your funnel, how credible you look, and how hard delivery becomes.',
+            'Great offer creation connects systems thinking with consumer psychology: changing your pricing or guarantee does not happen in a vacuum, it shifts who enters your funnel, how credible you look, and how hard delivery becomes.',
           ],
         },
         {
@@ -441,7 +441,7 @@ export const module01: Module = {
             {
               tier: 'effective',
               label: 'Effective Application (First-Principles + Lateral + Second-Order)',
-              copy: '"From first principles, SaaS founders don’t want a generic website—they want qualified demo bookings. Instead of competing on custom site builds, I’ll offer a 14-day Homepage & Pricing Page Conversion Overhaul with a before/after user-testing audit."',
+              copy: '"From first principles, SaaS founders don’t want a generic website, they want qualified demo bookings. Instead of competing on custom site builds, I’ll offer a 14-day Homepage & Pricing Page Conversion Overhaul with a before/after user-testing audit."',
               analysis:
                 'Strips away the vague "website" convention, isolates the real business outcome, and protects delivery margins.',
             },
@@ -450,7 +450,7 @@ export const module01: Module = {
         {
           heading: '9. Practical application',
           paragraphs: [
-            'Whenever you evaluate a new offer idea, run two tests before writing a single word of copy: (1) The Blank-Slate Test—if your industry’s standard format were illegal tomorrow, how would you still deliver the customer’s result? (2) The 90-Day Ripple Test—if 100 people bought this tomorrow, what breaks in delivery, cash flow, or customer trust?',
+            'Whenever you evaluate a new offer idea, run two tests before writing a single word of copy: (1) The Blank-Slate Test, if your industry’s standard format were illegal tomorrow, how would you still deliver the customer’s result? (2) The 90-Day Ripple Test, if 100 people bought this tomorrow, what breaks in delivery, cash flow, or customer trust?',
           ],
         },
         {
@@ -584,7 +584,7 @@ export const module01: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Good strategy depends on how reliably you move from clues to conclusions. In this lesson, you will learn the three engines of logical reasoning—deductive, inductive, and abductive reasoning—along with pattern recognition, analogical reasoning, and root-cause diagnosis.',
+            'Good strategy depends on how reliably you move from clues to conclusions. In this lesson, you will learn the three engines of logical reasoning, deductive, inductive, and abductive reasoning, along with pattern recognition, analogical reasoning, and root-cause diagnosis.',
             'Most importantly, you will learn how to tell the difference between a symptom (what hurts on the surface) and a root cause (what keeps creating the pain).',
           ],
         },
@@ -603,7 +603,7 @@ export const module01: Module = {
             'Inductive Reasoning: Moving from repeated specific observations to a probable general pattern ("In 18 of 20 client interviews, buyers cited implementation time as their main hesitation"). Probable, not 100% certain.',
             'Abductive Reasoning: Inference to the best explanation from incomplete clues ("Signups rose 40% while activation plunged 50%; the best working explanation is that the new ad hook attracts curious non-buyers"). Crucial for diagnosis, must be tested.',
             'Pattern Recognition: Noticing recurring signals across customers, industries, or metrics over time.',
-            'Analogical Reasoning: Borrowing a structural insight from another domain ("Hospital triage works like software support prioritisation")—useful when the underlying mechanics match, dangerous when only surface features match.',
+            'Analogical Reasoning: Borrowing a structural insight from another domain ("Hospital triage works like software support prioritisation"), useful when the underlying mechanics match, dangerous when only surface features match.',
             'Symptom vs Root Cause: A symptom is a visible effect (low sales, high churn, price objections). A root cause is the upstream mechanism generating that effect.',
           ],
         },
@@ -617,7 +617,7 @@ export const module01: Module = {
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Humans are natural pattern-seekers—we spot faces in clouds and causes in coincidences. That makes us vulnerable to jumping straight from one anecdote to a sweeping business pivot, or confusing correlation with causation.',
+            'Humans are natural pattern-seekers, we spot faces in clouds and causes in coincidences. That makes us vulnerable to jumping straight from one anecdote to a sweeping business pivot, or confusing correlation with causation.',
             'Structured cause-and-effect mapping forces us to generate multiple competing explanations before falling in love with the first story that feels neat.',
           ],
         },
@@ -636,7 +636,7 @@ export const module01: Module = {
               context: 'Everyday Example',
               situation: 'Your houseplants keep drooping despite daily watering.',
               application:
-                'Assumption says "more water." Abductive reasoning checks root rot from poor drainage. Lifting the pot confirms soggy soil—the root cause was overwatering and blocked drainage holes, not thirst.',
+                'Assumption says "more water." Abductive reasoning checks root rot from poor drainage. Lifting the pot confirms soggy soil, the root cause was overwatering and blocked drainage holes, not thirst.',
             },
             {
               context: 'Consumer Example',
@@ -648,7 +648,7 @@ export const module01: Module = {
               context: 'Business Example',
               situation: 'A meal-prep delivery company sees 55% of subscribers cancel after Week 2.',
               application:
-                'Inductive review of exit notes shows "food got boring" and "delivery timing missed dinner." The root cause wasn’t food quality—it was rigid menu defaults and an evening delivery window that arrived after customers had already cooked.',
+                'Inductive review of exit notes shows "food got boring" and "delivery timing missed dinner." The root cause wasn’t food quality, it was rigid menu defaults and an evening delivery window that arrived after customers had already cooked.',
             },
             {
               context: 'Advanced Professional Example',
@@ -739,13 +739,13 @@ export const module01: Module = {
               children: [
                 {
                   id: 'b1a',
-                  condition: 'No — traffic source shifted or hook overpromised',
+                  condition: 'No ,  traffic source shifted or hook overpromised',
                   outcome: 'Audience / Message Mismatch',
                   recommendation: 'Align acquisition targeting and headline specificity before touching the offer.',
                 },
                 {
                   id: 'b1b',
-                  condition: 'Yes — right audience, still leaving immediately',
+                  condition: 'Yes ,  right audience, still leaving immediately',
                   outcome: 'Value Clarity Failure',
                   recommendation: 'Rewrite core outcome and audience callout in plain language.',
                 },
@@ -776,7 +776,7 @@ export const module01: Module = {
       knowledgeCheck: [
         {
           id: 'kc-1-3-1',
-          question: 'Which type of reasoning—deductive, inductive, or abductive—is a strategist using when forming the best working explanation from messy clues?',
+          question: 'Which type of reasoning, deductive, inductive, or abductive, is a strategist using when forming the best working explanation from messy clues?',
           selfCheckHint: 'This is inference to the best explanation, which still requires empirical testing.',
         },
         {

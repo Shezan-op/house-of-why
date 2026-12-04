@@ -5,13 +5,13 @@ export const module08: Module = {
   moduleNumber: 8,
   title: 'Social Media Content Writing',
   description:
-    'Write truly platform-native social content—mastering distinct psychology, formatting, hooks, and pacing across LinkedIn, Instagram, X/Twitter, and Facebook instead of resizing one generic post everywhere.',
+    'Write truly platform-native social content, mastering distinct psychology, formatting, hooks, and pacing across LinkedIn, Instagram, X/Twitter, and Facebook instead of resizing one generic post everywhere.',
   simulation: {
     id: 'sim-c2-m8',
     title: 'The Platform-Native Strategist: Four Platforms, Four Distinct Creations',
     personaRole: 'Social Content Director for an Independent Architecture & Home Design Practice',
     scenarioBrief:
-      'Your studio just solved a common client mistake: homeowners keep asking for giant kitchen islands in tight spaces, leaving barely 30 inches of walkway so two people collide while cooking. You want to share this single core insight across LinkedIn, Instagram, X/Twitter, and Facebook. You must NOT copy-paste one post and trim words—write genuinely native formats for each platform.',
+      'Your studio just solved a common client mistake: homeowners keep asking for giant kitchen islands in tight spaces, leaving barely 30 inches of walkway so two people collide while cooking. You want to share this single core insight across LinkedIn, Instagram, X/Twitter, and Facebook. You must NOT copy-paste one post and trim words, write genuinely native formats for each platform.',
     constraints: [
       'Each platform draft must reflect how users actually browse and behave on that platform.',
       'Zero generic corporate hashtags or spammy "Link in bio!! 🔥" filler.',
@@ -44,7 +44,7 @@ export const module08: Module = {
           'Does Facebook sound warm, neighborhood-conversational, and unpretentious?',
         ],
         debriefNote:
-          'Notice the contrast: X strips the insight down to one razor-sharp observation ("A 9-foot kitchen island with a 30-inch walkway isn’t luxury—it’s an obstacle course with granite countertops"), while Facebook opens a warm table-side chat inviting real stories from neighbors.',
+          'Notice the contrast: X strips the insight down to one razor-sharp observation ("A 9-foot kitchen island with a 30-inch walkway isn’t luxury, it’s an obstacle course with granite countertops"), while Facebook opens a warm table-side chat inviting real stories from neighbors.',
       },
     ],
   },
@@ -63,7 +63,7 @@ export const module08: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'LinkedIn is not an academic journal, and it is not a TikTok comment section. Readers browse LinkedIn between meetings wearing their professional identity—looking for sharper judgment, behind-the-scenes lessons, honest case breakdowns, and peers worth trusting.',
+            'LinkedIn is not an academic journal, and it is not a TikTok comment section. Readers browse LinkedIn between meetings wearing their professional identity, looking for sharper judgment, behind-the-scenes lessons, honest case breakdowns, and peers worth trusting.',
             'In this lesson, you will learn how to write across every core LinkedIn format: educational posts, thought leadership, founder/personal branding stories, opinion posts, case studies, PDF document carousels, and non-pushy promotional posts.',
           ],
         },
@@ -88,7 +88,7 @@ export const module08: Module = {
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'LinkedIn readers evaluate *competence signaling* and *social risk*. Sharing a nuanced diagnostic lesson ("Here is the exact mistake we caught in three SaaS onboarding audits") signals competence publicly without bragging—and readers bookmark or share posts that make *them* look thoughtful to their colleagues.',
+            'LinkedIn readers evaluate *competence signaling* and *social risk*. Sharing a nuanced diagnostic lesson ("Here is the exact mistake we caught in three SaaS onboarding audits") signals competence publicly without bragging, and readers bookmark or share posts that make *them* look thoughtful to their colleagues.',
           ],
         },
         {
@@ -110,29 +110,29 @@ export const module08: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Fake Broetry & Hollow AI Platitudes',
+              label: 'Bad ,  Fake Broetry & Hollow AI Platitudes',
               copy: 'Design is not just how it looks.\n\nIt’s how it works.\n\nMost founders forget this.\n\nKeep it simple. Always put the user first.\n\nAgree? 👇 #design #ux #leadership #success',
               analysis:
                 'Recycled quote, zero concrete observation, fake broetry spacing, and empty "Agree?" bait.',
             },
             {
               tier: 'average',
-              label: 'Average — Helpful Tip, Weak Hook & Flat Body',
+              label: 'Average ,  Helpful Tip, Weak Hook & Flat Body',
               copy: '5 tips to improve your SaaS dashboard:\n1. Remove unused charts.\n2. Use clear labels.\n3. Group related metrics.\n4. Keep colors consistent.\n5. Ask users for feedback.',
               analysis:
-                'True checklist, yet completely generic—gives zero sense of real experience or why teams fail at #1.',
+                'True checklist, yet completely generic, gives zero sense of real experience or why teams fail at #1.',
             },
             {
               tier: 'good',
-              label: 'Good — Specific Observation & Real Tension',
+              label: 'Good ,  Specific Observation & Real Tension',
               copy: 'Yesterday a founder asked us to fit 11 KPI widgets above the fold on a 13-inch laptop screen.\n\nNobody wants an unreadable dashboard on purpose. It happens because every department begs for "just one small metric" on the home screen.\n\nOur fix: pick ONE daily action metric for the top row, and move weekly review charts onto a second tab.',
               analysis:
                 'Immediately relatable real tension ("every department begs for one small metric") and a crisp practical rule.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Sharp Fold Hook, Diagnosis, Authority & Calm Dialogue',
-              copy: 'Most cluttered SaaS dashboards aren’t a design mistake—they’re a polite political compromise.\n\nWhen we audit B2B products, the home screen usually holds 9–12 charts because Sales, Finance, and Success each fought for visibility. The irony? When everything screams "priority," new users freeze and export a CSV instead.\n\nBefore redesigning icons, we ask teams one brutal question: "What single decision must a user make in the first 30 seconds after logging in?" Everything else moves one click deeper.\n\nHow do you push back when stakeholders ask to "just add one more card" to the main screen?',
+              label: 'Excellent ,  Sharp Fold Hook, Diagnosis, Authority & Calm Dialogue',
+              copy: 'Most cluttered SaaS dashboards aren’t a design mistake, they’re a polite political compromise.\n\nWhen we audit B2B products, the home screen usually holds 9–12 charts because Sales, Finance, and Success each fought for visibility. The irony? When everything screams "priority," new users freeze and export a CSV instead.\n\nBefore redesigning icons, we ask teams one brutal question: "What single decision must a user make in the first 30 seconds after logging in?" Everything else moves one click deeper.\n\nHow do you push back when stakeholders ask to "just add one more card" to the main screen?',
               analysis:
                 'Lines 1–2 hook hard above "See more," diagnoses organizational root cause rather than surface pixels, demonstrates clear consulting authority, and invites real peer discussion.',
             },
@@ -148,7 +148,7 @@ export const module08: Module = {
               context: 'Founder-Led Content',
               situation: 'Building trust for an early-stage service or product.',
               application:
-                'Share honest weekly field notes: customer misunderstandings, pricing decisions, and product trade-offs—never daily self-congratulation.',
+                'Share honest weekly field notes: customer misunderstandings, pricing decisions, and product trade-offs, never daily self-congratulation.',
             },
             {
               context: 'Document / Carousel Post',
@@ -172,7 +172,7 @@ export const module08: Module = {
           bullets: [
             'Pasting a 900-word blog intro straight into LinkedIn without adapting the fold hook or paragraph breaks.',
             'Writing fake dialogue stories ("I offered the barista $1000 and he taught me B2B sales").',
-            'Packing 15 hashtags at the bottom of a post—looks spammy and dated.',
+            'Packing 15 hashtags at the bottom of a post, looks spammy and dated.',
           ],
         },
         {
@@ -183,7 +183,7 @@ export const module08: Module = {
           checklist: [
             'Preview the first 2 lines: would *you* tap "See more" in a busy feed?',
             'Check formatting: 1–3 line paragraphs with varied rhythm (no forced single-line broetry).',
-            'Verify concrete specificity—name the real situation, constraint, or role.',
+            'Verify concrete specificity, name the real situation, constraint, or role.',
             'If writing a carousel, cut every slide down to one headline + 1–2 crisp lines.',
             'Keep any soft promo or CTA earned by genuine insight upfront.',
           ],
@@ -215,9 +215,9 @@ export const module08: Module = {
           segments: [
             {
               id: 'li-1',
-              text: 'Most cluttered SaaS dashboards aren’t a design mistake—they’re a polite political compromise.',
+              text: 'Most cluttered SaaS dashboards aren’t a design mistake, they’re a polite political compromise.',
               annotationLabel: '1. Above-the-Fold Contrast Hook',
-              explanation: 'Reframes a technical topic as a human/organizational tension in 13 words—forces curiosity before "See more."',
+              explanation: 'Reframes a technical topic as a human/organizational tension in 13 words, forces curiosity before "See more."',
               highlight: true,
             },
             {
@@ -247,7 +247,7 @@ export const module08: Module = {
           id: 'kc-c2-m8-l1-1',
           question: 'Why are the first 2 lines of a LinkedIn post disproportionately important?',
           selfCheckHint:
-            'LinkedIn truncates posts behind a "See more" link around 140–200 characters—if lines 1–2 don’t create tension or relevance, readers never see line 3.',
+            'LinkedIn truncates posts behind a "See more" link around 140–200 characters, if lines 1–2 don’t create tension or relevance, readers never see line 3.',
         },
         {
           id: 'kc-c2-m8-l1-2',
@@ -266,7 +266,7 @@ export const module08: Module = {
         id: 'assign-c2-m8-l1',
         title: 'LinkedIn Text Post + 6-Slide Document Carousel Script',
         instructions:
-          'Choose ONE professional insight or workflow fix from your field or an industry you know well. Write TWO distinct LinkedIn assets: 1. A 130–180 word Field-Note Authority text post (with an engineered 2-line above-the-fold hook and natural mobile pacing—no broetry), and 2. A 6-slide Document/Carousel copy outline (Slide 1 cover hook, Slides 2–5 teaching steps/contrast under 22 words each, Slide 6 summary + soft CTA, plus a 3-line caption).',
+          'Choose ONE professional insight or workflow fix from your field or an industry you know well. Write TWO distinct LinkedIn assets: 1. A 130–180 word Field-Note Authority text post (with an engineered 2-line above-the-fold hook and natural mobile pacing, no broetry), and 2. A 6-slide Document/Carousel copy outline (Slide 1 cover hook, Slides 2–5 teaching steps/contrast under 22 words each, Slide 6 summary + soft CTA, plus a 3-line caption).',
         deliverables: [
           '130–180 word LinkedIn text post with 2-line fold hook',
           '6-slide LinkedIn Carousel script + 3-line caption',
@@ -310,14 +310,14 @@ export const module08: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Instagram is a **visual-first, gesture-driven** platform. People never stop to read a long caption unless the visual hook—slide 1 of a carousel, frame 1 of a Reel, or a vivid photo—wins the first 1.5 seconds.',
+            'Instagram is a **visual-first, gesture-driven** platform. People never stop to read a long caption unless the visual hook, slide 1 of a carousel, frame 1 of a Reel, or a vivid photo, wins the first 1.5 seconds.',
             'Here you will learn how to write Instagram captions, Reels scripts, swipeable carousel copy, promotional posts, and multi-frame Story sequences that work *with* visual attention rather than fighting it.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'The biggest Instagram mistake writers make is treating captions like mini-blog posts pasted under a random stock photo—or writing carousel slides crammed with 80 words of tiny text nobody swipes through. Native Instagram writing splits labor cleanly between what appears **on screen** and what sits **in the caption**.',
+            'The biggest Instagram mistake writers make is treating captions like mini-blog posts pasted under a random stock photo, or writing carousel slides crammed with 80 words of tiny text nobody swipes through. Native Instagram writing splits labor cleanly between what appears **on screen** and what sits **in the caption**.',
           ],
         },
         {
@@ -326,8 +326,8 @@ export const module08: Module = {
             'Master the four native Instagram writing formats:',
           ],
           bullets: [
-            '1. Carousel Copy (Saveable Education & Teardowns): Slide 1 is a billboard (5–9 punchy words + visual cue). Slides 2–7 carry ONE crisp idea per slide (15–30 words max) with an open loop at the bottom edge of slide 1/2 ("Here’s why #3 backfires ->"). The caption adds context, personal nuance, or a save/share prompt—never repeating the slides word-for-word.',
-            '2. Reels Scripts (30–60s Spoken + On-Screen Text): Combine three tracks—Visual Hook (what moves in second 0–2), On-Screen Text Hook (readable silently on mute), and Spoken Script (conversational, zero stiff written transitions, re-hook at second 10, crisp ending).',
+            '1. Carousel Copy (Saveable Education & Teardowns): Slide 1 is a billboard (5–9 punchy words + visual cue). Slides 2–7 carry ONE crisp idea per slide (15–30 words max) with an open loop at the bottom edge of slide 1/2 ("Here’s why #3 backfires ->"). The caption adds context, personal nuance, or a save/share prompt, never repeating the slides word-for-word.',
+            '2. Reels Scripts (30–60s Spoken + On-Screen Text): Combine three tracks, Visual Hook (what moves in second 0–2), On-Screen Text Hook (readable silently on mute), and Spoken Script (conversational, zero stiff written transitions, re-hook at second 10, crisp ending).',
             '3. Captions (Short Punchy vs. Micro-Story): Line 1 appears truncated under the image (~125 characters). Treat Line 1 like an email subject line or story opener; use short captions for strong visual posts and story/reflection captions when the image deepens emotion.',
             '4. Story Sequences (3–5 Frames): Frame 1 poses a relatable question/poll -> Frame 2 shows behind-the-scenes proof or mini-lesson -> Frame 3 answers a common doubt -> Frame 4 gives a low-friction action (DM keyword, sticker, or link).',
           ],
@@ -345,7 +345,7 @@ export const module08: Module = {
           ],
           bullets: [
             'Visual-Caption Split: Put the "What / Steps" cleanly on the carousel visual; put the "Story / Nuance / Ask" in the caption.',
-            'Mute-First Reels Rule: At least half of scrollers watch the first 2 seconds muted—your on-screen text hook must communicate the tension instantly even with sound off.',
+            'Mute-First Reels Rule: At least half of scrollers watch the first 2 seconds muted, your on-screen text hook must communicate the tension instantly even with sound off.',
             'Story Arc Sequence: Poll/Relatable Hook -> Behind-the-Scenes Context -> Mini Value -> Direct Reply/DM Sticker.',
           ],
         },
@@ -357,29 +357,29 @@ export const module08: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Wall-of-Text Caption Under Static Loaf Photo',
+              label: 'Bad ,  Wall-of-Text Caption Under Static Loaf Photo',
               copy: 'Photo: Plain loaf. Caption: Good morning bread lovers! Today we want to educate you about the science of gelatinization in bread cooling processes. Read this 400-word essay... #bread #bakery #yummy #fyp',
               analysis:
                 'Zero visual hook on the photo, textbook opener buried before truncation, and lazy hashtag dump.',
             },
             {
               tier: 'average',
-              label: 'Average — Pretty Photo, Generic Tip Caption',
+              label: 'Average ,  Pretty Photo, Generic Tip Caption',
               copy: 'Photo: Sliced bread. Caption: Pro tip: Always let your sourdough cool completely before slicing so it doesn’t get gummy! Who else loves fresh bread?',
               analysis:
                 'Helpful tip, yet forgets to show *why* visually or build swipe/watch curiosity.',
             },
             {
               tier: 'good',
-              label: 'Good — Carousel With Clean Visual Split',
-              copy: 'Slide 1: "Never cut hot sourdough. (Here’s what’s actually happening inside)" | Slide 2: Steam trapped inside = finishing the bake | Slide 3: Slice early -> steam escapes -> gummy crumb | Slide 4: Wait 60 mins -> crisp crust, clean slices. Caption: "That first warm slice is tempting, especially when the kitchen smells incredible—here’s the 1-hour patience rule our bakers swear by."',
+              label: 'Good ,  Carousel With Clean Visual Split',
+              copy: 'Slide 1: "Never cut hot sourdough. (Here’s what’s actually happening inside)" | Slide 2: Steam trapped inside = finishing the bake | Slide 3: Slice early -> steam escapes -> gummy crumb | Slide 4: Wait 60 mins -> crisp crust, clean slices. Caption: "That first warm slice is tempting, especially when the kitchen smells incredible, here’s the 1-hour patience rule our bakers swear by."',
               analysis:
                 'Visual slides hold the quick science cleanly; warm caption adds human temptation without repeating slide text.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — 3-Track Reels Script (35s)',
-              copy: '[0–3s Visual: Knife hovering over steaming loaf; On-screen text: "STOP before you slice that warm loaf"] Spoken: "Wait ten seconds before cutting hot bread—you’re actually ruining the inside." [3–15s Visual: Close-up gummy slice vs. clean cooled slice] "Right out of the oven, the crumb isn’t finished setting. All that trapped steam is still turning starch into structure. Cut early, and the steam rushes out leaving a wet, doughy streak." [15–30s] "Give it 45 minutes on a wire rack—want the crust extra crackly? Pop it back in a warm turned-off oven for three minutes." [30–35s] "Save this for your Sunday bake."',
+              label: 'Excellent ,  3-Track Reels Script (35s)',
+              copy: '[0–3s Visual: Knife hovering over steaming loaf; On-screen text: "STOP before you slice that warm loaf"] Spoken: "Wait ten seconds before cutting hot bread, you’re actually ruining the inside." [3–15s Visual: Close-up gummy slice vs. clean cooled slice] "Right out of the oven, the crumb isn’t finished setting. All that trapped steam is still turning starch into structure. Cut early, and the steam rushes out leaving a wet, doughy streak." [15–30s] "Give it 45 minutes on a wire rack, want the crust extra crackly? Pop it back in a warm turned-off oven for three minutes." [30–35s] "Save this for your Sunday bake."',
               analysis:
                 'Visual stop, mute-friendly text hook, immediate sensory contrast ("gummy vs. clean"), spoken rhythm, bonus tip, and natural Save CTA.',
             },
@@ -431,7 +431,7 @@ export const module08: Module = {
             'Write the Visual Hook (Slide 1 or Reels Frame 1 text) *before* writing the caption.',
             'Keep carousel slides under 25 words each with one clear takeaway per slide.',
             'Ensure the caption complements the visual (story, nuance, CTA) rather than repeating slides.',
-            'Read Reels spoken lines aloud with a stopwatch—cut every clunky written clause.',
+            'Read Reels spoken lines aloud with a stopwatch, cut every clunky written clause.',
             'Match CTA to native behavior (Save for checklists, Share for relatable truths, DM/Poll for warm leads).',
           ],
         },
@@ -500,7 +500,7 @@ export const module08: Module = {
           id: 'kc-c2-m8-l2-2',
           question: 'Why must a Reels script specify both On-Screen Text and Spoken Dialogue in seconds 0–3?',
           selfCheckHint:
-            'Many users start watching muted while scrolling—visual motion + on-screen text earns the tap to listen.',
+            'Many users start watching muted while scrolling, visual motion + on-screen text earns the tap to listen.',
         },
         {
           id: 'kc-c2-m8-l2-3',
@@ -573,10 +573,10 @@ export const module08: Module = {
             'Master the mechanics of each platform separately:',
           ],
           bullets: [
-            'X / Twitter Standalone Posts: One sharp claim, one vivid contrast, or one observation—compressed until every lazy syllable is gone. Great X posts often run 15–35 words, relying on juxtaposition or rhythmic symmetry.',
-            'X / Twitter Educational Threads: Post 1 must deliver a concrete promise + reason to click ("Here is the 5-step teardown I used... 🧵" only when warranted—better yet, let a sharp opening thesis earn the click without cliché thread emojis). Each follow-up post carries ONE complete, standalone insight—never splitting one awkward sentence across two posts.',
+            'X / Twitter Standalone Posts: One sharp claim, one vivid contrast, or one observation, compressed until every lazy syllable is gone. Great X posts often run 15–35 words, relying on juxtaposition or rhythmic symmetry.',
+            'X / Twitter Educational Threads: Post 1 must deliver a concrete promise + reason to click ("Here is the 5-step teardown I used... 🧵" only when warranted, better yet, let a sharp opening thesis earn the click without cliché thread emojis). Each follow-up post carries ONE complete, standalone insight, never splitting one awkward sentence across two posts.',
             'X Commentary & Opinions: Quote or reference a real shift and add one razor-sharp "Why this actually matters" angle in 2–3 tight sentences.',
-            'Facebook Community & Conversational Posts: Facebook users—especially inside niche groups and local business pages—love personal warmth, candid everyday stories, and helpful long-form explanations that feel like a smart neighbor talking across the fence.',
+            'Facebook Community & Conversational Posts: Facebook users, especially inside niche groups and local business pages, love personal warmth, candid everyday stories, and helpful long-form explanations that feel like a smart neighbor talking across the fence.',
             'Facebook Long-Form & Promotional Posts: Unlike X’s extreme brevity, Facebook groups and loyal pages happily read 250-word honest stories or detailed local event/product breakdowns when the tone is warm, unpretentious, and responsive in comments.',
           ],
         },
@@ -605,29 +605,29 @@ export const module08: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Generic Cross-Post Dumped Everywhere',
+              label: 'Bad ,  Generic Cross-Post Dumped Everywhere',
               copy: 'Mobile optimization is essential for email marketing success in 2026! Make sure your newsletters look great on all devices to boost engagement! #EmailMarketing #DigitalStrategy #Tips',
               analysis:
                 'Fails on both X and Facebook: bland cliché, zero voice, irrelevant hashtag noise.',
             },
             {
               tier: 'average',
-              label: 'Average — Decent Tip, Missing Platform Native Spark',
+              label: 'Average ,  Decent Tip, Missing Platform Native Spark',
               copy: 'Before sending your newsletter, always send a test email to your phone and check line breaks and button spacing.',
               analysis:
                 'Useful advice, yet lacks X’s sharp punch or Facebook’s conversational warmth.',
             },
             {
               tier: 'good',
-              label: 'Good — Native X Standalone Post (Sharp Compression)',
+              label: 'Good ,  Native X Standalone Post (Sharp Compression)',
               copy: 'You wrote your email on a 27-inch monitor.\n\nYour customer is reading it on a 6-inch phone screen with one thumb while standing in line for coffee.\n\nSend the test to your phone first.',
               analysis:
                 'Uses contrast, visual scale ("27-inch vs. 6-inch"), physical scene ("one thumb in line"), and stops cleanly.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Native Facebook Community Post (Warm & Discussion-Ready)',
-              copy: 'Quick sanity check that saved me from sending a painfully unreadable newsletter this morning: I opened my own test email on my phone while waiting for the kettle to boil.\n\nOn my laptop monitor, the intro looked like a neat three-line welcome. On mobile, it turned into an unbroken wall of 14 lines before the reader even saw what the email was about.\n\nI split two long sentences, moved the main link higher, and cut a decorative banner that pushed everything down. Takes 90 seconds and fixes half of mobile formatting headaches.\n\nFor folks here who send weekly updates—do you draft straight in your email app or write in docs first?',
+              label: 'Excellent ,  Native Facebook Community Post (Warm & Discussion-Ready)',
+              copy: 'Quick sanity check that saved me from sending a painfully unreadable newsletter this morning: I opened my own test email on my phone while waiting for the kettle to boil.\n\nOn my laptop monitor, the intro looked like a neat three-line welcome. On mobile, it turned into an unbroken wall of 14 lines before the reader even saw what the email was about.\n\nI split two long sentences, moved the main link higher, and cut a decorative banner that pushed everything down. Takes 90 seconds and fixes half of mobile formatting headaches.\n\nFor folks here who send weekly updates, do you draft straight in your email app or write in docs first?',
               analysis:
                 'Warm, unhurried, visually grounded ("waiting for the kettle"), teaches a real micro-fix, and closes with a genuine craft question suited to a peer community group.',
             },
@@ -692,7 +692,7 @@ export const module08: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Never ship one resized post across four networks. Honor each platform’s reading context—sharp compression on X, visual swipe/watch pacing on Instagram, professional field judgment on LinkedIn, and warm conversation on Facebook.',
+            'Never ship one resized post across four networks. Honor each platform’s reading context, sharp compression on X, visual swipe/watch pacing on Instagram, professional field judgment on LinkedIn, and warm conversation on Facebook.',
           ],
         },
       ],
@@ -767,7 +767,7 @@ export const module08: Module = {
         id: 'assign-c2-m8-l3',
         title: 'One Insight, Four Truly Native Social Pieces',
         instructions:
-          'Take ONE practical insight from your own expertise or everyday observation (e.g., "why handwritten checklists beat cluttered phone apps," "how to spot hidden sugar on labels," or "why brief project scopes save client relationships"). Write FOUR genuinely distinct native versions—never copy-pasted or merely shortened: 1. One standalone X post (max 260 characters) OR 3-post tight thread; 2. One warm Facebook community/group post (120–160 words); 3. One LinkedIn 2-line fold hook + 100-word field insight; and 4. One 4-slide Instagram carousel concept (Slide text + brief caption).',
+          'Take ONE practical insight from your own expertise or everyday observation (e.g., "why handwritten checklists beat cluttered phone apps," "how to spot hidden sugar on labels," or "why brief project scopes save client relationships"). Write FOUR genuinely distinct native versions, never copy-pasted or merely shortened: 1. One standalone X post (max 260 characters) OR 3-post tight thread; 2. One warm Facebook community/group post (120–160 words); 3. One LinkedIn 2-line fold hook + 100-word field insight; and 4. One 4-slide Instagram carousel concept (Slide text + brief caption).',
         deliverables: [
           'Native X post (or 3-post mini-thread)',
           'Native Facebook community post (120–160 words)',

@@ -5,7 +5,7 @@ export const module07: Module = {
   moduleNumber: 7,
   title: 'Consumer Psychology & Human Behaviour in Writing',
   description:
-    'Understand how human readers notice, remember, feel risk, weigh options, and protect identity—and apply behavioral economics and persuasion psychology ethically rather than manipulatively.',
+    'Understand how human readers notice, remember, feel risk, weigh options, and protect identity, and apply behavioral economics and persuasion psychology ethically rather than manipulatively.',
   simulation: {
     id: 'sim-c2-m7',
     title: 'The Behavioural Copy Auditor: Removing Friction Without Manipulation',
@@ -46,7 +46,7 @@ export const module07: Module = {
           'Is trial-end billing explained calmly upfront?',
         ],
         debriefNote:
-          'Notice how identity-matched labels ("For solo consultants billing 1–5 clients" vs. "For 5–25 person delivery teams") dissolve choice paralysis instantly, while a calm reminder ("We’ll email you 3 days before day 14—no surprise charges") replaces fake urgency with real trust.',
+          'Notice how identity-matched labels ("For solo consultants billing 1–5 clients" vs. "For 5–25 person delivery teams") dissolve choice paralysis instantly, while a calm reminder ("We’ll email you 3 days before day 14, no surprise charges") replaces fake urgency with real trust.',
       },
     ],
   },
@@ -66,7 +66,7 @@ export const module07: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Readers do not absorb your words like a hard drive copying a file. Human attention is fiercely selective, working memory holds only a handful of fresh ideas at once, and perception filters everything through immediate self-interest.',
-            'In this lesson, you will learn how attention, perception, memory, emotion, motivation, desire, curiosity, and cognitive load govern whether someone finishes your sentence—and remembers it tomorrow.',
+            'In this lesson, you will learn how attention, perception, memory, emotion, motivation, desire, curiosity, and cognitive load govern whether someone finishes your sentence, and remembers it tomorrow.',
           ],
         },
         {
@@ -114,29 +114,29 @@ export const module07: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — High Cognitive Load, Zero Curiosity',
+              label: 'Bad ,  High Cognitive Load, Zero Curiosity',
               copy: 'Asynchronous communication optimization in modern distributed organizational environments requires leadership alignment around notification governance protocols to mitigate cognitive fragmentation and maximize deep-work throughput.',
               analysis:
                 'Every word drains working memory. Zero emotional spark, zero concrete picture, instant fatigue.',
             },
             {
               tier: 'average',
-              label: 'Average — Readable, Low Memory Hook',
+              label: 'Average ,  Readable, Low Memory Hook',
               copy: 'Many remote teams spend too much time on Slack and Teams. Constant messages make it hard to focus on important work. Here are a few ways to improve team communication.',
               analysis:
-                'Clear and low load, yet predictable—nothing triggers curiosity or sticks in memory.',
+                'Clear and low load, yet predictable, nothing triggers curiosity or sticks in memory.',
             },
             {
               tier: 'good',
-              label: 'Good — Felt Emotion + Sharp Curiosity Gap',
-              copy: 'Ever notice how a team can answer 90 Slack messages by noon and still feel like nothing real got finished? That exhaustion isn’t caused by working too hard—it comes from mistaking "fast replies" for actual progress.',
+              label: 'Good ,  Felt Emotion + Sharp Curiosity Gap',
+              copy: 'Ever notice how a team can answer 90 Slack messages by noon and still feel like nothing real got finished? That exhaustion isn’t caused by working too hard, it comes from mistaking "fast replies" for actual progress.',
               analysis:
                 'Immediate shared recognition, sharp contrast ("90 replies vs. nothing finished"), and clear curiosity hook.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Low Load, Sensory Anchor & Unforgettable Contrast',
-              copy: 'Every time your laptop chimes with a "quick question," your brain pays a hidden 15-minute reset tax—even if the message takes ten seconds to answer. Most remote teams aren’t overwhelmed by big projects; they’re dying of a thousand polite interruptions. Changing one rule—"urgent goes by call, everything else waits for noon"—gives your mornings back.',
+              label: 'Excellent ,  Low Load, Sensory Anchor & Unforgettable Contrast',
+              copy: 'Every time your laptop chimes with a "quick question," your brain pays a hidden 15-minute reset tax, even if the message takes ten seconds to answer. Most remote teams aren’t overwhelmed by big projects; they’re dying of a thousand polite interruptions. Changing one rule, "urgent goes by call, everything else waits for noon", gives your mornings back.',
               analysis:
                 'Sensory anchor ("laptop chimes"), memorable core phrase ("hidden reset tax"), rhythmic contrast, and low-load chunking.',
             },
@@ -152,7 +152,7 @@ export const module07: Module = {
               context: 'Landing Page Hero',
               situation: 'First 5 seconds on mobile.',
               application:
-                'Limit hero text to one clear 8–12 word headline, one 15-word subhead, and one CTA—never three badges and two paragraphs above the fold.',
+                'Limit hero text to one clear 8–12 word headline, one 15-word subhead, and one CTA, never three badges and two paragraphs above the fold.',
             },
             {
               context: 'Long-Form Blog',
@@ -187,7 +187,7 @@ export const module07: Module = {
           checklist: [
             'Check your first 2 lines: do they earn attention via relevance, contrast, or a specific curiosity gap?',
             'Break any block over 4 lines on mobile or desktop into cleaner chunks.',
-            'Spot nested clauses—split overly long sentences into two crisp moves.',
+            'Spot nested clauses, split overly long sentences into two crisp moves.',
             'Verify at least one concrete visual anchor exists in every major section.',
             'Ask: "Twenty-four hours after reading this, what one crisp phrase or image will the reader still recall?"',
           ],
@@ -256,7 +256,7 @@ export const module07: Module = {
           id: 'kc-c2-m7-l1-3',
           question: 'Why does partial specific context create stronger curiosity than total mystery?',
           selfCheckHint:
-            'Curiosity peaks when readers recognize the familiar domain and see a crisp missing puzzle piece—not when everything is vague.',
+            'Curiosity peaks when readers recognize the familiar domain and see a crisp missing puzzle piece, not when everything is vague.',
         },
       ],
       assignment: {
@@ -309,13 +309,13 @@ export const module07: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Readers rarely evaluate prices, claims, or risks in an objective vacuum. They compare against reference points (**anchoring**), react differently to gains versus losses (**framing** and **loss aversion**), look at what peers chose (**social proof**), and respond to earned goodwill (**reciprocity**) and verified expertise (**authority**).',
-            'Here we examine how these behavioral mechanisms show up in real writing—and how to keep them accurate and honest.',
+            'Here we examine how these behavioral mechanisms show up in real writing, and how to keep them accurate and honest.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Two descriptions of the exact same $120 consulting audit can leave one prospect thinking "Overpriced!" and another thinking "That’s reasonable protection." The difference isn’t trickery—it is context, framing, reference anchors, and credible proof.',
+            'Two descriptions of the exact same $120 consulting audit can leave one prospect thinking "Overpriced!" and another thinking "That’s reasonable protection." The difference isn’t trickery, it is context, framing, reference anchors, and credible proof.',
           ],
         },
         {
@@ -325,17 +325,17 @@ export const module07: Module = {
           ],
           bullets: [
             'Social Proof: Works strongest when the proof resembles the reader ("Written for 5-person design studios, just like Priya’s in Austin"), not vague mass claims ("Loved globally!").',
-            'Authority: Earned by demonstrating deep diagnosis, clear qualifications, and transparent caveats—not bragging about self-awarded titles.',
-            'Reciprocity: Teaching something genuinely useful *before* asking for an email or sale builds goodwill—provided the free value isn’t a thinly disguised teaser trap.',
+            'Authority: Earned by demonstrating deep diagnosis, clear qualifications, and transparent caveats, not bragging about self-awarded titles.',
+            'Reciprocity: Teaching something genuinely useful *before* asking for an email or sale builds goodwill, provided the free value isn’t a thinly disguised teaser trap.',
             'Scarcity: Real capacity or seasonal limits motivate decisive buyers; artificial scarcity destroys credibility.',
-            'Loss Aversion & Risk Perception: Grounded in Kahneman and Tversky’s Prospect Theory research—people frequently feel potential losses more intensely than equivalent gains. Framing what a broken process quietly costs them ("3 hours every Friday chasing missing receipts") often clarifies urgency better than abstract gain promises—as long as the loss is real, never fearmongered.',
+            'Loss Aversion & Risk Perception: Grounded in Kahneman and Tversky’s Prospect Theory research, people frequently feel potential losses more intensely than equivalent gains. Framing what a broken process quietly costs them ("3 hours every Friday chasing missing receipts") often clarifies urgency better than abstract gain promises, as long as the loss is real, never fearmongered.',
             'Anchoring & Framing: Providing a fair comparison anchor ("Compare $49/month against 4 hours of manual billing at your hourly rate") helps buyers evaluate value concretely; framing "97% uptime" vs. "3% downtime" shifts emotional reaction to identical math.',
           ],
         },
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Be careful not to treat behavioral economics as hypnosis. Loss aversion, anchoring, and Cialdini’s influence principles are *general tendencies* observed across psychology and economics—not magic switches that force people to buy bad products. If a reader senses you are weaponizing loss fear or fake scarcity, **psychological reactance** kicks in immediately and kills trust.',
+            'Be careful not to treat behavioral economics as hypnosis. Loss aversion, anchoring, and Cialdini’s influence principles are *general tendencies* observed across psychology and economics, not magic switches that force people to buy bad products. If a reader senses you are weaponizing loss fear or fake scarcity, **psychological reactance** kicks in immediately and kills trust.',
           ],
         },
         {
@@ -345,7 +345,7 @@ export const module07: Module = {
           ],
           bullets: [
             'Peer-Matched Proof: Pair every claim with proof from the reader’s specific role/context.',
-            'Grounded Anchor: Anchor prices only against real alternatives (hourly labor saved, replacement cost, agency fee)—never inflated fake "original $999 now $19!" strikethroughs.',
+            'Grounded Anchor: Anchor prices only against real alternatives (hourly labor saved, replacement cost, agency fee), never inflated fake "original $999 now $19!" strikethroughs.',
             'Balanced Gain/Loss Frame: State both the concrete gain ("finish payroll before lunch") and the real friction avoided ("no Friday afternoon error hunts").',
           ],
         },
@@ -357,29 +357,29 @@ export const module07: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Fake Anchoring & Aggressive Fearmongering',
-              copy: 'Normally $499/mo—today ONLY $79! Without automated billing your business could go bankrupt and lose clients overnight! 9 out of 10 contractors agree!',
+              label: 'Bad ,  Fake Anchoring & Aggressive Fearmongering',
+              copy: 'Normally $499/mo, today ONLY $79! Without automated billing your business could go bankrupt and lose clients overnight! 9 out of 10 contractors agree!',
               analysis:
                 'Fake $499 anchor, melodramatic bankruptcy fearmongering, and an invented "9 out of 10" stat.',
             },
             {
               tier: 'average',
-              label: 'Average — Gain-Only Framing, Weak Anchor',
+              label: 'Average ,  Gain-Only Framing, Weak Anchor',
               copy: 'PayFlow is $79 per month and helps tradespeople send invoices faster and look more professional to homeowners.',
               analysis:
-                'Honest and clear, yet leaves $79/month floating unanchored—making cost feel heavier than value.',
+                'Honest and clear, yet leaves $79/month floating unanchored, making cost feel heavier than value.',
             },
             {
               tier: 'good',
-              label: 'Good — Grounded Value Anchor + Honest Friction Frame',
-              copy: 'For $79/month—less than half an hour of a standard service call—PayFlow sends polite automatic invoice reminders so one forgotten $400 job doesn’t slip past month-end.',
+              label: 'Good ,  Grounded Value Anchor + Honest Friction Frame',
+              copy: 'For $79/month, less than half an hour of a standard service call, PayFlow sends polite automatic invoice reminders so one forgotten $400 job doesn’t slip past month-end.',
               analysis:
                 'Anchors $79 cleanly against real service-call economics and uses realistic loss framing ("one forgotten invoice").',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Peer Social Proof + Fair Anchor + Reciprocal Value',
-              copy: 'Most solo electricians don’t lose money on workmanship—they lose it on Tuesday evenings when tired invoices go out two weeks late. At $79/month (roughly what one late-paid service fee costs in wasted admin), PayFlow texts polite payment links right from your truck before you pull out of the driveway. Built with feedback from solo residential trades, and you can test our free Late-Payment Message Template kit even before starting a trial.',
+              label: 'Excellent ,  Peer Social Proof + Fair Anchor + Reciprocal Value',
+              copy: 'Most solo electricians don’t lose money on workmanship, they lose it on Tuesday evenings when tired invoices go out two weeks late. At $79/month (roughly what one late-paid service fee costs in wasted admin), PayFlow texts polite payment links right from your truck before you pull out of the driveway. Built with feedback from solo residential trades, and you can test our free Late-Payment Message Template kit even before starting a trial.',
               analysis:
                 'Combines vivid peer identity, grounded anchoring, realistic loss framing, authentic reciprocity (useful free template), and zero invented numbers.',
             },
@@ -430,7 +430,7 @@ export const module07: Module = {
           checklist: [
             'Verify every price anchor reflects a real, defensible comparison.',
             'Check that social proof highlights peers matching the reader’s actual constraints.',
-            'Ensure any loss framing names real everyday friction—never catastrophic exaggeration.',
+            'Ensure any loss framing names real everyday friction, never catastrophic exaggeration.',
             'Confirm scarcity/urgency statements are 100% factually true.',
             'Ask: "Does this framing clarify real value, or trick someone into misreading the terms?"',
           ],
@@ -498,7 +498,7 @@ export const module07: Module = {
         id: 'assign-c2-m7-l2',
         title: 'Ethical Framing & Anchoring Rewrite',
         instructions:
-          'Take a $149/year software or service offer (choose a specific tool such as a tax-receipt tracker for drivers, a meal-prep planner, or a client-proposal tool). Write TWO short 90–120 word value/pricing explanations: 1. Gain-Framed + Honest Anchor version, and 2. Grounded Loss-Framed + Risk-Reversal version. Keep every number, anchor, and claim completely realistic—zero fake discounts or invented stats.',
+          'Take a $149/year software or service offer (choose a specific tool such as a tax-receipt tracker for drivers, a meal-prep planner, or a client-proposal tool). Write TWO short 90–120 word value/pricing explanations: 1. Gain-Framed + Honest Anchor version, and 2. Grounded Loss-Framed + Risk-Reversal version. Keep every number, anchor, and claim completely realistic, zero fake discounts or invented stats.',
         deliverables: [
           'Version 1: Gain-framed + honest anchor copy (90–120 words)',
           'Version 2: Grounded loss-framed + risk-reversal copy (90–120 words)',
@@ -543,7 +543,7 @@ export const module07: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Even when a reader trusts you and wants the outcome, **too many options or unclear paths freeze action**. Meanwhile, buyers don’t only ask "What does this do?"—they quietly ask "Is this for people like me?"',
+            'Even when a reader trusts you and wants the outcome, **too many options or unclear paths freeze action**. Meanwhile, buyers don’t only ask "What does this do?", they quietly ask "Is this for people like me?"',
             'In this lesson, you will master choice architecture, fighting decision fatigue, identity-based messaging, managing resistance, and drawing the bright moral line between understanding human psychology and manipulating people.',
           ],
         },
@@ -560,20 +560,20 @@ export const module07: Module = {
             'Apply three architectural tools directly in copy:',
           ],
           bullets: [
-            'Choice Architecture & Reducing Decision Fatigue: Limit primary options to 2–3 clearly differentiated paths, name each option by *who it fits* ("Solo", "Growing Team"), highlight one sensible default ("Most common for 3–10 person teams"), and give a simple tie-breaker rule ("Not sure? Start Monthly—upgrade anytime without losing history").',
+            'Choice Architecture & Reducing Decision Fatigue: Limit primary options to 2–3 clearly differentiated paths, name each option by *who it fits* ("Solo", "Growing Team"), highlight one sensible default ("Most common for 3–10 person teams"), and give a simple tie-breaker rule ("Not sure? Start Monthly, upgrade anytime without losing history").',
             'Identity-Based Messaging: Speak to shared values, craft pride, or role identity ("Written for independent editors who refuse to ship sloppy prose") rather than crude demographic clichés.',
-            'Resistance & Objection Management: Acknowledge unspoken hesitation calmly instead of pretending downsides don’t exist ("If you need multi-warehouse ERP automation, we’re probably too simple—here is who thrives with us").',
+            'Resistance & Objection Management: Acknowledge unspoken hesitation calmly instead of pretending downsides don’t exist ("If you need multi-warehouse ERP automation, we’re probably too simple, here is who thrives with us").',
           ],
         },
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Choice overload (popularized through research on consumer assortment sizes, though context-dependent—complex or poorly differentiated options trigger overload faster than familiar ones) slows commitment because comparing subtle attributes drains executive energy. Clear labels and tie-breakers restore confidence.',
-            '**Understanding Psychology vs. Manipulation:** Understanding psychology means removing friction for someone who genuinely benefits, speaking their language, and letting them decide freely with full information. Manipulation exploits cognitive blind spots—sneaking in pre-checked add-ons, hiding cancellation paths, fabricating urgency, or stoking shame—to extract a click the buyer would reject if fully informed.',
+            'Choice overload (popularized through research on consumer assortment sizes, though context-dependent, complex or poorly differentiated options trigger overload faster than familiar ones) slows commitment because comparing subtle attributes drains executive energy. Clear labels and tie-breakers restore confidence.',
+            '**Understanding Psychology vs. Manipulation:** Understanding psychology means removing friction for someone who genuinely benefits, speaking their language, and letting them decide freely with full information. Manipulation exploits cognitive blind spots, sneaking in pre-checked add-ons, hiding cancellation paths, fabricating urgency, or stoking shame, to extract a click the buyer would reject if fully informed.',
           ],
           callout: {
             label: 'The Informed-Regret Test',
-            body: 'Ask of any persuasive tactic: "If I explained this exact psychological technique to the customer right after they bought, would they nod and respect the clarity—or feel tricked?" That single question separates ethical craft from manipulation.',
+            body: 'Ask of any persuasive tactic: "If I explained this exact psychological technique to the customer right after they bought, would they nod and respect the clarity, or feel tricked?" That single question separates ethical craft from manipulation.',
             tone: 'warning',
           },
         },
@@ -583,9 +583,9 @@ export const module07: Module = {
             'Build **Decision-Friendly Pages** with the **3-Rule Choice Filter**:',
           ],
           bullets: [
-            'Rule 1 — Role-Based Naming: Replace cute tier names ("Bronze/Silver/Gold" or "Starter/Pro/Max") with descriptive situation labels ("Solo Freelancer", "2–10 Person Studio").',
-            'Rule 2 — Explicit "Who This Is NOT For": Disqualifying bad fits builds enormous trust with the right identity group.',
-            'Rule 3 — Reversible Next Step: Always state clearly how the user can downgrade, pause, or cancel.',
+            'Rule 1 ,  Role-Based Naming: Replace cute tier names ("Bronze/Silver/Gold" or "Starter/Pro/Max") with descriptive situation labels ("Solo Freelancer", "2–10 Person Studio").',
+            'Rule 2 ,  Explicit "Who This Is NOT For": Disqualifying bad fits builds enormous trust with the right identity group.',
+            'Rule 3 ,  Reversible Next Step: Always state clearly how the user can downgrade, pause, or cancel.',
           ],
         },
         {
@@ -596,29 +596,29 @@ export const module07: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Choice Overload + Dark Patterns',
+              label: 'Bad ,  Choice Overload + Dark Patterns',
               copy: 'Choose from 6 plans: Basic, Plus, Pro, Elite, VIP, or Platinum! Annual billing pre-selected! "No thanks, I prefer staying an amateur writer" (dismiss link).',
               analysis:
                 'Six blurry tiers trigger decision paralysis, pre-checked annual billing tricks careless clickers, and confirm-shaming ("staying an amateur") is pure manipulation.',
             },
             {
               tier: 'average',
-              label: 'Average — Clean 3 Tiers, Generic Labels',
+              label: 'Average ,  Clean 3 Tiers, Generic Labels',
               copy: 'Choose Basic ($15), Standard ($29), or Pro ($59). Standard includes extra templates and weekly office hours.',
               analysis:
                 'Better number of choices, yet buyers still have to compare tiny bullet lists to figure out which one matches their stage.',
             },
             {
               tier: 'good',
-              label: 'Good — Role-Based Framing + Tie-Breaker',
-              copy: 'Two clear paths: Self-Paced Library ($15/mo — for independent writers wanting drills and guides) or Feedback Cohort ($49/mo — for writers wanting weekly line edits from peers). Not sure? Start Self-Paced and switch anytime.',
+              label: 'Good ,  Role-Based Framing + Tie-Breaker',
+              copy: 'Two clear paths: Self-Paced Library ($15/mo ,  for independent writers wanting drills and guides) or Feedback Cohort ($49/mo ,  for writers wanting weekly line edits from peers). Not sure? Start Self-Paced and switch anytime.',
               analysis:
                 'Collapses confusion to two vivid identities with an effortless reversible tie-breaker.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Identity Resonance + Honest Disqualification + Zero Pressure',
-              copy: 'Built for writers rebuilding independent craft—not agencies hunting automated AI bulk-generators. Pick the rhythm that fits your week: Solo Practice ($15/mo) gives you the full drill archive and teardown library; Studio Cohort ($49/mo) adds weekly human line-edits on your drafts. If you’re on the fence, start Solo—your unused balance rolls smoothly if you upgrade later, and canceling takes two clicks.',
+              label: 'Excellent ,  Identity Resonance + Honest Disqualification + Zero Pressure',
+              copy: 'Built for writers rebuilding independent craft, not agencies hunting automated AI bulk-generators. Pick the rhythm that fits your week: Solo Practice ($15/mo) gives you the full drill archive and teardown library; Studio Cohort ($49/mo) adds weekly human line-edits on your drafts. If you’re on the fence, start Solo, your unused balance rolls smoothly if you upgrade later, and canceling takes two clicks.',
               analysis:
                 'Strong identity boundary ("not agencies hunting AI bulk-generators"), crisp 2-choice architecture, transparent flexibility, and zero manipulative guilt.',
             },
@@ -646,7 +646,7 @@ export const module07: Module = {
               context: 'Opt-Out / Cancellation Flows',
               situation: 'Confirming newsletter or app cancellation.',
               application:
-                'Never confirm-shame; use respectful neutral buttons ("Keep Subscription" / "Cancel Plan")—trust leaves the door open for them to return.',
+                'Never confirm-shame; use respectful neutral buttons ("Keep Subscription" / "Cancel Plan"), trust leaves the door open for them to return.',
             },
           ],
         },
@@ -656,7 +656,7 @@ export const module07: Module = {
             'Watch out for these subtle failures:',
           ],
           bullets: [
-            'Confirm-shaming ("No, I hate saving money")—it damages brand perception permanently.',
+            'Confirm-shaming ("No, I hate saving money"), it damages brand perception permanently.',
             'Trying to use identity messaging with lazy stereotypes instead of shared craft values or behaviors.',
             'Highlighting a "Recommended" plan without explaining *for whom* it is recommended.',
           ],
@@ -667,7 +667,7 @@ export const module07: Module = {
             'Run this 5-step Choice & Ethics Audit before shipping:',
           ],
           checklist: [
-            'Count active decision options on the screen—can you simplify to 2–3 clearly distinct paths?',
+            'Count active decision options on the screen, can you simplify to 2–3 clearly distinct paths?',
             'Give every option a descriptive identity/situation subtitle rather than vague tier names.',
             'Add a 1-line tie-breaker ("If unsure between A and B...") to prevent decision stall.',
             'State clearly who the offer is NOT meant for.',
@@ -695,7 +695,7 @@ export const module07: Module = {
           caption:
             'Evaluate any persuasive choice or UX copy line across four human-respect criteria.',
           textSummary:
-            'Decision model asking four questions: Transparency of Terms, Authenticity of Scarcity/Urgency, Clarity of Choice Architecture, and Freedom of Opt-Out—comparing strong ethical signals against manipulative red flags.',
+            'Decision model asking four questions: Transparency of Terms, Authenticity of Scarcity/Urgency, Clarity of Choice Architecture, and Freedom of Opt-Out, comparing strong ethical signals against manipulative red flags.',
           decisionQuestion: 'Is this copy persuading ethically or manipulating?',
           factors: [
             {
@@ -732,7 +732,7 @@ export const module07: Module = {
             },
           ],
           decisionRule:
-            'If ANY factor triggers a weak signal, rewrite immediately—no conversion lift justifies eroding buyer trust.',
+            'If ANY factor triggers a weak signal, rewrite immediately, no conversion lift justifies eroding buyer trust.',
         },
       ],
       knowledgeCheck: [

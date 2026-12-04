@@ -5,7 +5,7 @@ export const module04: Module = {
   moduleNumber: 4,
   title: 'Market Research & Audience Intelligence',
   description:
-    'Learn how to research any market independently using primary, secondary, observational, and ethnographic methods—while eliminating sampling and interview bias, sizing TAM/SAM/SOM bottom-up, mapping B2B buying committees, and segmenting customers by real motivation and unit economics.',
+    'Learn how to research any market independently using primary, secondary, observational, and ethnographic methods, while eliminating sampling and interview bias, sizing TAM/SAM/SOM bottom-up, mapping B2B buying committees, and segmenting customers by real motivation and unit economics.',
   simulation: {
     id: 'sim-m4-market-researcher',
     title: 'The Market Researcher & Segmenter',
@@ -24,7 +24,7 @@ export const module04: Module = {
         situation:
           'The founder shows you a survey of 400 newsletter readers asking: "Would you pay for an AI dashboard that saves 5 hours a week?" 78% said "Yes!" Additionally, the founder mostly interviewed three friendly solo sellers on Twitter.',
         prompt:
-          'Diagnose every research, sampling, interview, and leading-question bias in that survey—and design 4 unbiased primary research questions focused on past behaviour rather than hypothetical future promises.',
+          'Diagnose every research, sampling, interview, and leading-question bias in that survey, and design 4 unbiased primary research questions focused on past behaviour rather than hypothetical future promises.',
         selfCheckPoints: [
           'Did you flag the leading question ("saves 5 hours/week") and hypothetical willingness-to-pay bias?',
           'Did you identify sampling bias (newsletter readers and friendly Twitter contacts ≠ accounting firm partners)?',
@@ -39,13 +39,13 @@ export const module04: Module = {
         situation:
           'Data shows: Solo Sellers pay $29/mo, CAC = $110, monthly churn = 9% (~11-month avg life). Agencies pay $149/mo, CAC = $450, monthly churn = 4% (25-month avg life). Accounting Firms pay $490/mo, CAC = $1,800, monthly churn = 1.2% (~83-month avg life, though sales require both a Managing Partner and an IT/Compliance reviewer).',
         prompt:
-          'Compare LTV:CAC and segment attractiveness across all three groups—and explain the B2B buying-committee dynamics you must respect if prioritising Accounting Firms vs Agencies.',
+          'Compare LTV:CAC and segment attractiveness across all three groups, and explain the B2B buying-committee dynamics you must respect if prioritising Accounting Firms vs Agencies.',
         selfCheckPoints: [
           'Did you calculate rough LTV (ARPU / monthly churn) vs CAC rather than picking the cheapest CAC?',
           'Did you factor in sales-cycle length and buying-committee complexity (Partner + Compliance vs Agency Founder)?',
         ],
         debriefNote:
-          'Solo sellers look cheap to acquire ($110 CAC) yet yield only ~$319 gross LTV—barely surviving support costs. Agencies yield ~$3,725 LTV (8.3x CAC) with fast single-founder decisions. Accounting firms yield ~$40k+ LTV (~22x CAC) but demand security proof and multi-stakeholder alignment.',
+          'Solo sellers look cheap to acquire ($110 CAC) yet yield only ~$319 gross LTV, barely surviving support costs. Agencies yield ~$3,725 LTV (8.3x CAC) with fast single-founder decisions. Accounting firms yield ~$40k+ LTV (~22x CAC) but demand security proof and multi-stakeholder alignment.',
       },
       {
         id: 'sim-m4-stage-3',
@@ -78,8 +78,8 @@ export const module04: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Before designing an offer, you need ground truth about how the market actually behaves—not how you wish it behaved. Market research is the structured gathering of clues from existing sources (secondary research) and directly from buyers in the wild (primary research).',
-            'In this lesson, you will learn how qualitative, quantitative, observational, and ethnographic methods work together—and how to read market maturity and sophistication.',
+            'Before designing an offer, you need ground truth about how the market actually behaves, not how you wish it behaved. Market research is the structured gathering of clues from existing sources (secondary research) and directly from buyers in the wild (primary research).',
+            'In this lesson, you will learn how qualitative, quantitative, observational, and ethnographic methods work together, and how to read market maturity and sophistication.',
           ],
         },
         {
@@ -96,8 +96,8 @@ export const module04: Module = {
             'Qualitative vs Quantitative Research: Qualitative explores the "why" and language behind behaviour (interviews, open-ended reviews, shadowing); Quantitative measures "how much" and "how often" (conversion data, retention cohorts, large surveys).',
             'Exploratory, Descriptive & Causal Research: Exploratory uncovers unknown pains; Descriptive maps current traits/segments; Causal tests whether changing X actually causes Y.',
             'Customer Interviews, Surveys & Focus Groups: 1-on-1 interviews dig deep into real stories; surveys measure structured patterns at scale; focus groups often suffer from group conformity and loud voices unless carefully moderated.',
-            'Observational & Ethnographic Research: Watching what people actually do in their natural environment—recording screen workflows, watching shoppers in aisles, or shadowing clinic reception—because people frequently misreport their own habits.',
-            'Market Maturity & Market Sophistication: Maturity reflects industry lifecycle (emerging, growing, mature, declining); Market Sophistication (a concept popularised by Eugene Schwartz) reflects how many competing promises buyers have already heard—moving from first-to-market simplicity to skepticism requiring distinct mechanisms.',
+            'Observational & Ethnographic Research: Watching what people actually do in their natural environment, recording screen workflows, watching shoppers in aisles, or shadowing clinic reception, because people frequently misreport their own habits.',
+            'Market Maturity & Market Sophistication: Maturity reflects industry lifecycle (emerging, growing, mature, declining); Market Sophistication (a concept popularised by Eugene Schwartz) reflects how many competing promises buyers have already heard, moving from first-to-market simplicity to skepticism requiring distinct mechanisms.',
           ],
         },
         {
@@ -115,7 +115,7 @@ export const module04: Module = {
         {
           heading: '6. Frameworks and models',
           paragraphs: [
-            '1) Eugene Schwartz’s 5 Stages of Market Sophistication: Stage 1 (Be First: state simple claim) -> Stage 2 (Enlarge Claim) -> Stage 3 (Introduce Unique Mechanism—how it works) -> Stage 4 (Amplify Mechanism) -> Stage 5 (Identification & Experience—when buyers are numb to claims).',
+            '1) Eugene Schwartz’s 5 Stages of Market Sophistication: Stage 1 (Be First: state simple claim) -> Stage 2 (Enlarge Claim) -> Stage 3 (Introduce Unique Mechanism, how it works) -> Stage 4 (Amplify Mechanism) -> Stage 5 (Identification & Experience, when buyers are numb to claims).',
             '2) The Voice-of-Customer (VoC) Extraction Grid: Pull raw quotes into four columns: Desired Outcomes | Specific Pains | Trigger Events | Exact Words Used.',
           ],
         },
@@ -127,13 +127,13 @@ export const module04: Module = {
               context: 'Everyday Example',
               situation: 'Checking why family members never use a new shared calendar board.',
               application:
-                'Asking "Do you like the calendar?" gets polite "Sure." Observing their morning routine shows nobody walks near the hallway wall before leaving—moving it next to the coffee maker solves adoption.',
+                'Asking "Do you like the calendar?" gets polite "Sure." Observing their morning routine shows nobody walks near the hallway wall before leaving, moving it next to the coffee maker solves adoption.',
             },
             {
               context: 'Consumer Example',
               situation: 'A luggage brand researches business travellers.',
               application:
-                'Ethnographic observation at airport security gates spots travellers frantically digging for laptops and chargers on the floor—inspiring an exterior quick-access tech pocket.',
+                'Ethnographic observation at airport security gates spots travellers frantically digging for laptops and chargers on the floor, inspiring an exterior quick-access tech pocket.',
             },
             {
               context: 'Business Example',
@@ -208,7 +208,7 @@ export const module04: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Strong strategy combines what markets show publicly (secondary), what buyers do silently (observation), and why they act (qualitative interviews)—calibrated to how mature and skeptical the market already is.',
+            'Strong strategy combines what markets show publicly (secondary), what buyers do silently (observation), and why they act (qualitative interviews), calibrated to how mature and skeptical the market already is.',
           ],
         },
       ],
@@ -317,7 +317,7 @@ export const module04: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Bad research is worse than no research because it gives you false confidence. If you ask leading questions to the wrong sample of people, you will walk away convinced you have a winner—until launch day proves otherwise.',
+            'Bad research is worse than no research because it gives you false confidence. If you ask leading questions to the wrong sample of people, you will walk away convinced you have a winner, until launch day proves otherwise.',
             'Today you will learn how to spot and prevent sampling bias, interview bias, and leading questions, how to size markets cleanly with TAM, SAM, and SOM, and how to turn messy notes into validated insight.',
           ],
         },
@@ -331,7 +331,7 @@ export const module04: Module = {
           heading: '3. Core concepts',
           paragraphs: ['Master these research hygiene and market-sizing concepts:'],
           bullets: [
-            'Sampling Bias: Surveying or interviewing people who are convenient (friends, Twitter followers, power users) rather than representative of your actual target buyers—or ignoring churned/non-buyers (survivorship bias).',
+            'Sampling Bias: Surveying or interviewing people who are convenient (friends, Twitter followers, power users) rather than representative of your actual target buyers, or ignoring churned/non-buyers (survivorship bias).',
             'Interview Bias: Signalling what answer you hope to hear through tone, body language, pitching your idea mid-interview, or defending your product.',
             'Leading Questions: Questions that bake an assumption or flattering outcome inside ("Don’t you hate wasting hours on manual invoices?" or "How much would you love an AI assistant?").',
             'Research Validation & Synthesis: Cross-checking spoken claims against observed behaviour, clustering findings by frequency and intensity, and distinguishing outliers from core patterns.',
@@ -350,7 +350,7 @@ export const module04: Module = {
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Humans naturally seek social harmony: if an enthusiastic founder pitches their baby ("I quit my job to build this—what do you think?"), polite interviewees give supportive lies ("Sounds awesome, I’d totally buy that!"). Simultaneously, confirmation bias tempts the researcher to remember the two positive comments and dismiss eight lukewarm ones.',
+            'Humans naturally seek social harmony: if an enthusiastic founder pitches their baby ("I quit my job to build this, what do you think?"), polite interviewees give supportive lies ("Sounds awesome, I’d totally buy that!"). Simultaneously, confirmation bias tempts the researcher to remember the two positive comments and dismiss eight lukewarm ones.',
           ],
         },
         {
@@ -420,7 +420,7 @@ export const module04: Module = {
         {
           heading: '9. Practical application',
           paragraphs: [
-            'Write a 6-question Non-Leading Interview Guide before every customer call, and highlight any question containing words like "would you," "usually," "love," or "hate"—rewrite them into "When was the last time..." and "What did you actually spend/do?"',
+            'Write a 6-question Non-Leading Interview Guide before every customer call, and highlight any question containing words like "would you," "usually," "love," or "hate", rewrite them into "When was the last time..." and "What did you actually spend/do?"',
           ],
         },
         {
@@ -449,7 +449,7 @@ export const module04: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Honest market intelligence comes from studying past behaviour among representative buyers and sizing your obtainable wedge from the bottom up—never from flattering leading questions or top-down fantasies.',
+            'Honest market intelligence comes from studying past behaviour among representative buyers and sizing your obtainable wedge from the bottom up, never from flattering leading questions or top-down fantasies.',
           ],
         },
       ],
@@ -464,7 +464,7 @@ export const module04: Module = {
           stages: [
             {
               id: 'tam',
-              label: 'TAM — Total Addressable Market',
+              label: 'TAM ,  Total Addressable Market',
               audienceState: 'Every entity worldwide experiencing the broad category need',
               goal: 'Understand theoretical ceiling and long-term category scale',
               dropOffRisk: 'Mistaking TAM for an actual sales forecast',
@@ -472,7 +472,7 @@ export const module04: Module = {
             },
             {
               id: 'sam',
-              label: 'SAM — Serviceable Available Market',
+              label: 'SAM ,  Serviceable Available Market',
               audienceState: 'Buyers matching your exact language, regulations, budget tier, and product scope',
               goal: 'Define the genuine territory your current business model can serve',
               dropOffRisk: 'Ignoring compliance, language, or minimum-size exclusions',
@@ -480,7 +480,7 @@ export const module04: Module = {
             },
             {
               id: 'som',
-              label: 'SOM — Serviceable Obtainable Market',
+              label: 'SOM ,  Serviceable Obtainable Market',
               audienceState: 'Buyers your team can realistically reach, educate, and close in 12–24 months',
               goal: 'Ground revenue targets in actual channel volume and close rates',
               dropOffRisk: 'Assuming 5% market share with zero distribution budget',
@@ -512,7 +512,7 @@ export const module04: Module = {
         instructions:
           'Design a clean primary research interview guide and a bottom-up market sizing calculation for an offer concept of your choice.',
         deliverables: [
-          '1) Identify 3 flawed, biased interview questions someone might ask—and rewrite each into a neutral, past-behaviour question.',
+          '1) Identify 3 flawed, biased interview questions someone might ask, and rewrite each into a neutral, past-behaviour question.',
           '2) Complete 8-question unbiased interview guide plus sampling plan (who you must include to avoid survivorship/convenience bias).',
           '3) Bottom-up TAM, SAM, and 18-month SOM calculation showing explicit counts, assumptions, and channel constraints.',
         ],
@@ -548,7 +548,7 @@ export const module04: Module = {
       estimatedMinutes: 40,
       objectives: [
         'Segment markets across demographic, geographic, psychographic, behavioural, firmographic, needs-based, value-based, intent-based, and lifecycle lenses.',
-        'Build practical Ideal Customer Profiles (ICPs) and Buyer Personas—and map B2B buying committees (users, champions, decision-makers, blockers).',
+        'Build practical Ideal Customer Profiles (ICPs) and Buyer Personas, and map B2B buying committees (users, champions, decision-makers, blockers).',
         'Prioritise segments by Customer Lifetime Value (LTV), Customer Acquisition Cost (CAC), retention, awareness, and sophistication.',
         'Explain why different customers purchase the exact same product for completely different reasons.',
       ],
@@ -556,14 +556,14 @@ export const module04: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Calling everyone "small business owners" or "women 25–45" is not segmentation—it is demographic labelling that leaves your messaging blurry. Real segmentation groups buyers by how they think, what triggers them to act, what they value, and how profitable they are to serve.',
+            'Calling everyone "small business owners" or "women 25–45" is not segmentation, it is demographic labelling that leaves your messaging blurry. Real segmentation groups buyers by how they think, what triggers them to act, what they value, and how profitable they are to serve.',
             'In this lesson, you will master all nine major segmentation lenses, practical ICPs and B2B buying committees, and the unit-economic math (CAC, LTV, retention) that determines which segment deserves your focus.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Two customers can buy the exact same notebook, CRM, or gym membership for completely different psychological and economic reasons. When you try to speak to both at once, your offer resonates deeply with neither—and worse, you may spend expensive ad budget acquiring low-retention segments that lose money.',
+            'Two customers can buy the exact same notebook, CRM, or gym membership for completely different psychological and economic reasons. When you try to speak to both at once, your offer resonates deeply with neither, and worse, you may spend expensive ad budget acquiring low-retention segments that lose money.',
           ],
         },
         {
@@ -649,7 +649,7 @@ export const module04: Module = {
             {
               tier: 'effective',
               label: 'Effective Application (Needs + Intent + Economics + Committee)',
-              copy: '"Priority ICP: Bootstrapped B2B SaaS firms ($1M–$5M ARR) experiencing >5% monthly churn after a recent pricing change. Economic Buyer: Founder; Champion: Head of CS. Expected LTV $14,400 vs $1,900 CAC—prioritised over early pre-revenue startups whose churn exceeds 15%/mo."',
+              copy: '"Priority ICP: Bootstrapped B2B SaaS firms ($1M–$5M ARR) experiencing >5% monthly churn after a recent pricing change. Economic Buyer: Founder; Champion: Head of CS. Expected LTV $14,400 vs $1,900 CAC, prioritised over early pre-revenue startups whose churn exceeds 15%/mo."',
               analysis:
                 'Combines firmographic, intent-trigger, buying-committee, and LTV:CAC clarity.',
             },
@@ -689,7 +689,7 @@ export const module04: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Effective segmentation is not demographics for a slide deck—it is identifying which specific buyers experience urgent pain, how their buying committee decides, and whether their lifetime value comfortably funds acquiring and delighting them.',
+            'Effective segmentation is not demographics for a slide deck, it is identifying which specific buyers experience urgent pain, how their buying committee decides, and whether their lifetime value comfortably funds acquiring and delighting them.',
           ],
         },
       ],

@@ -31,7 +31,7 @@ export const module09: Module = {
           'Does the hero state what it is, who it helps, and why it matters in under 5 seconds?',
         ],
         debriefNote:
-          'Notice how stripping "Elevate Your Aesthetic" for clear ergonomic/desk-space utility ("Raise Your Screen 4 Inches—And Reclaim Half Your Desk") satisfies both cold ad clicks and hurried skimmers immediately.',
+          'Notice how stripping "Elevate Your Aesthetic" for clear ergonomic/desk-space utility ("Raise Your Screen 4 Inches, And Reclaim Half Your Desk") satisfies both cold ad clicks and hurried skimmers immediately.',
       },
       {
         id: 'sim-c2-m9-s2',
@@ -45,7 +45,7 @@ export const module09: Module = {
           'Does the error message tell the user *what* happened and *how* to fix it in plain, non-blaming English?',
         ],
         debriefNote:
-          'Great e-commerce conversion isn’t separate from UX microcopy. Reassuring buyers about monitor weight + cork padding on the page—and turning robotic error codes into "Please enter a 5-digit ZIP code so we can calculate shipping"—removes silent abandonments.',
+          'Great e-commerce conversion isn’t separate from UX microcopy. Reassuring buyers about monitor weight + cork padding on the page, and turning robotic error codes into "Please enter a 5-digit ZIP code so we can calculate shipping", removes silent abandonments.',
       },
     ],
   },
@@ -65,7 +65,7 @@ export const module09: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Visitors do not read websites top-to-bottom like novels. They land, scan headings in an F- or Z-pattern for 5 seconds, check navigation labels, click around Pricing or About, and leave the moment they feel confused or distrustful.',
-            'In this lesson, you will learn how to architect an entire website’s messaging—Homepage, About, Services, Features, Pricing, Contact—and master the tiny, crucial words of **UX Microcopy** (navigation, form fields, buttons, and error states).',
+            'In this lesson, you will learn how to architect an entire website’s messaging, Homepage, About, Services, Features, Pricing, Contact, and master the tiny, crucial words of **UX Microcopy** (navigation, form fields, buttons, and error states).',
           ],
         },
         {
@@ -80,10 +80,10 @@ export const module09: Module = {
             'Build **Website Content Architecture** by assigning each core page one unmistakable job:',
           ],
           bullets: [
-            'Homepage: Instant orientation—Who is this for, what problem does it solve, why trust you, and where should they click next? Routes visitors cleanly by intent.',
+            'Homepage: Instant orientation, Who is this for, what problem does it solve, why trust you, and where should they click next? Routes visitors cleanly by intent.',
             'Services / Features Pages: Translate capabilities into buyer workflows and outcomes rather than listing internal org-chart capabilities.',
             'About Page: Connect origin story, core philosophy, and real team faces directly to why buyers can trust your judgment.',
-            'Contact Page: Remove friction—state who replies, typical response window, and simple form fields (never a 14-field interrogation for a basic inquiry).',
+            'Contact Page: Remove friction, state who replies, typical response window, and simple form fields (never a 14-field interrogation for a basic inquiry).',
           ],
         },
         {
@@ -112,29 +112,29 @@ export const module09: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Vague Slogan, Cryptic Nav, Hostile Form',
-              copy: 'Nav: Vision | Ecosystem | Connect. Hero: Empowering Creative Excellence Through Financial Synergy. Contact Form Error: SUBMISSION FAILED — REQUIRED DATA MISSING.',
+              label: 'Bad ,  Vague Slogan, Cryptic Nav, Hostile Form',
+              copy: 'Nav: Vision | Ecosystem | Connect. Hero: Empowering Creative Excellence Through Financial Synergy. Contact Form Error: SUBMISSION FAILED ,  REQUIRED DATA MISSING.',
               analysis:
                 'Zero clue what the business actually does, pretentious menu labels, and an intimidating red error message.',
             },
             {
               tier: 'average',
-              label: 'Average — Clearer, Still Generic',
+              label: 'Average ,  Clearer, Still Generic',
               copy: 'Nav: Home | Services | About | Contact. Hero: Bookkeeping Services for Small Businesses. Helping you manage taxes and payroll smoothly. Button: Submit.',
               analysis:
                 'Easy to understand, yet misses industry specialization and uses a generic "Submit" button.',
             },
             {
               tier: 'good',
-              label: 'Good — Targeted Value Prop + Helpful Labels',
+              label: 'Good ,  Targeted Value Prop + Helpful Labels',
               copy: 'Nav: Services | Who We Help | Pricing | Contact. Hero: Calm Monthly Bookkeeping for Architecture & Design Studios. Track project retainers, contractor payouts, and quarterly taxes without drowning in spreadsheets. Button: Book a 20-Minute Intro Call.',
               analysis:
                 'Instant niche recognition, concrete deliverables, clear menu labels, and expectation-setting CTA.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Sharp Hierarchy + Reassuring Contact Microcopy',
-              copy: 'Nav: Studio Bookkeeping | How It Works | Pricing | Book a Call. Hero H1: Clear Project Margins for 2–20 Person Architecture Studios. Subhead: We reconcile retainers, sub-consultant bills, and cash flow every Friday—so you know which projects actually make money before bidding the next one. CTA: [See Transparent Pricing] / [Book 20-Min Fit Call]. Form Helper: "Share your firm size and software (e.g., QuickBooks or Xero). We reply within one business day—no pushy sales sequence."',
+              label: 'Excellent ,  Sharp Hierarchy + Reassuring Contact Microcopy',
+              copy: 'Nav: Studio Bookkeeping | How It Works | Pricing | Book a Call. Hero H1: Clear Project Margins for 2–20 Person Architecture Studios. Subhead: We reconcile retainers, sub-consultant bills, and cash flow every Friday, so you know which projects actually make money before bidding the next one. CTA: [See Transparent Pricing] / [Book 20-Min Fit Call]. Form Helper: "Share your firm size and software (e.g., QuickBooks or Xero). We reply within one business day, no pushy sales sequence."',
               analysis:
                 'Every element works in strict priority order: exact buyer + size, real Friday workflow, concrete outcome, calm dual-path CTA, and anxiety-reducing form microcopy.',
             },
@@ -150,7 +150,7 @@ export const module09: Module = {
               context: 'Contact Page',
               situation: 'Prospects hesitate to fill out "Request a Quote."',
               application:
-                'Add 1-line helper microcopy right above the button: "No instant quote pressure—Maya reviews every note personally and replies within 24 hours."',
+                'Add 1-line helper microcopy right above the button: "No instant quote pressure, Maya reviews every note personally and replies within 24 hours."',
             },
             {
               context: 'SaaS Navigation',
@@ -209,7 +209,7 @@ export const module09: Module = {
           type: 'hierarchy',
           title: 'Website Message Hierarchy Stack',
           caption:
-            'How visitors scan pages in priority order—never bury Tier 1 clarity under Tier 3 company details.',
+            'How visitors scan pages in priority order, never bury Tier 1 clarity under Tier 3 company details.',
           textSummary:
             'Four-level message hierarchy: Level 1 Instant Orientation (Hero: who + what + outcome), Level 2 Mechanism & Benefits (how it solves friction), Level 3 Proof & Risk Reduction (cases, specs, transparent pricing), Level 4 Decision & Support Microcopy (CTAs, FAQs, Contact expectations).',
           levels: [
@@ -314,7 +314,7 @@ export const module09: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'A Homepage is a welcoming hotel lobby routing visitors to different rooms. A **Landing Page** or **Sales Page** is a single-purpose conversation engineered around *one audience, one promise, and one conversion goal*—with distracting exit paths stripped away.',
+            'A Homepage is a welcoming hotel lobby routing visitors to different rooms. A **Landing Page** or **Sales Page** is a single-purpose conversation engineered around *one audience, one promise, and one conversion goal*, with distracting exit paths stripped away.',
             'In this lesson, you will learn how to assemble every core conversion block: Hero, Subheadline, Benefits sections, Trust & Testimonial architecture, Pricing pages, and high-impact FAQs.',
           ],
         },
@@ -330,11 +330,11 @@ export const module09: Module = {
             'Assemble a focused Landing or Sales Page through five modular zones:',
           ],
           bullets: [
-            'Zone 1 — Hero & Message Match: Headline echoes the exact promise from the ad/email that sent the click; Subheadline explains *how* it works and *for whom*; Primary CTA sets clear expectations.',
-            'Zone 2 — Problem Validation & Mechanism: Briefly mirror the status-quo headache and show the truthful mechanism fixing it.',
-            'Zone 3 — Scannable Benefits & Visual Proof: Pair short outcome headings ("Export tax-ready logs in 30 seconds") with screenshots/examples and 2–3 lines of concrete detail.',
-            'Zone 4 — Trust Sections & Curated Testimonials: Avoid "John D. — Great product!" fluff. Select quotes that highlight *before skepticism -> specific experience -> concrete result*, placed near relevant claims.',
-            'Zone 5 — Pricing Transparency, Guarantee & Objection FAQs: Lay out plans cleanly, reverse risk plainly, and turn the FAQ into an objection-clearing powerhouse rather than an afterthought.',
+            'Zone 1 ,  Hero & Message Match: Headline echoes the exact promise from the ad/email that sent the click; Subheadline explains *how* it works and *for whom*; Primary CTA sets clear expectations.',
+            'Zone 2 ,  Problem Validation & Mechanism: Briefly mirror the status-quo headache and show the truthful mechanism fixing it.',
+            'Zone 3 ,  Scannable Benefits & Visual Proof: Pair short outcome headings ("Export tax-ready logs in 30 seconds") with screenshots/examples and 2–3 lines of concrete detail.',
+            'Zone 4 ,  Trust Sections & Curated Testimonials: Avoid "John D. ,  Great product!" fluff. Select quotes that highlight *before skepticism -> specific experience -> concrete result*, placed near relevant claims.',
+            'Zone 5 ,  Pricing Transparency, Guarantee & Objection FAQs: Lay out plans cleanly, reverse risk plainly, and turn the FAQ into an objection-clearing powerhouse rather than an afterthought.',
           ],
         },
         {
@@ -352,7 +352,7 @@ export const module09: Module = {
           bullets: [
             'Headline-Subhead Tag Team: Let H1 carry the clear Outcome/Differentiator (6–12 words); let the Subheadline carry Target Audience + Mechanism + Objection Buffer (15–25 words).',
             'Testimonial Upgrade Method: Never invent quotes; when interviewing real customers, ask "What almost stopped you from buying?" and "What changed in week two?" so their real words become conversion gold.',
-            'FAQ Rule: Include at least 4–6 questions drawn from real buyer hesitation (Migration, Time Commitment, Compatibility, Refund/Cancel, Support)—never waste FAQ slots on filler like "How do I contact you?"',
+            'FAQ Rule: Include at least 4–6 questions drawn from real buyer hesitation (Migration, Time Commitment, Compatibility, Refund/Cancel, Support), never waste FAQ slots on filler like "How do I contact you?"',
           ],
         },
         {
@@ -363,31 +363,31 @@ export const module09: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Fluff Testimonials & Filler FAQ',
-              copy: 'Testimonial: "Awesome software! 5 stars!" — Alex. FAQ: "Q: Why choose us? A: Because we are passionate about empowering seamless collaboration!"',
+              label: 'Bad ,  Fluff Testimonials & Filler FAQ',
+              copy: 'Testimonial: "Awesome software! 5 stars!" ,  Alex. FAQ: "Q: Why choose us? A: Because we are passionate about empowering seamless collaboration!"',
               analysis:
                 'Zero credibility in the quote and an embarrassing self-promotional ad disguised as an FAQ.',
             },
             {
               tier: 'average',
-              label: 'Average — Polite Quote, Logistical FAQ Only',
-              copy: 'Testimonial: "Our team likes using WikiClean for our SOPs." — Dana, Ops Lead. FAQ: "Q: What payment methods do you accept? A: Major credit cards and wire transfers."',
+              label: 'Average ,  Polite Quote, Logistical FAQ Only',
+              copy: 'Testimonial: "Our team likes using WikiClean for our SOPs." ,  Dana, Ops Lead. FAQ: "Q: What payment methods do you accept? A: Major credit cards and wire transfers."',
               analysis:
                 'Real-sounding, yet too vague to move an undecided buyer.',
             },
             {
               tier: 'good',
-              label: 'Good — Specific Skepticism Quote + Real Objection FAQ',
-              copy: 'Testimonial: "We failed to maintain Notion twice because folders grew wild. WikiClean’s stale-doc alerts kept our 14-person support handbook accurate all quarter." — Dana R., Support Ops. FAQ: "Q: How painful is importing 200 Google Docs? A: Paste a folder link—formatting and headings import in about 5 minutes with a preview check."',
+              label: 'Good ,  Specific Skepticism Quote + Real Objection FAQ',
+              copy: 'Testimonial: "We failed to maintain Notion twice because folders grew wild. WikiClean’s stale-doc alerts kept our 14-person support handbook accurate all quarter." ,  Dana R., Support Ops. FAQ: "Q: How painful is importing 200 Google Docs? A: Paste a folder link, formatting and headings import in about 5 minutes with a preview check."',
               analysis:
                 'Quote directly mirrors a buyer’s fear ("we already failed at wikis twice"), and the FAQ solves migration anxiety cleanly.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Matched Objection Proof + Honest Boundary FAQ',
-              copy: 'Testimonial: "I refused to buy another wiki until I saw the 90-day auto-archive check. Now outdated policies don’t linger silently—every doc has one owner who gets one gentle Slack ping." — Dana R., Head of Support (18-person team). FAQ: "Q: What if our team already uses Google Drive heavily? A: Keep Drive for raw spreadsheets and client files. WikiClean is specifically for living team playbooks and onboarding steps—if you only need passive file storage, Drive alone is cheaper and plenty."',
+              label: 'Excellent ,  Matched Objection Proof + Honest Boundary FAQ',
+              copy: 'Testimonial: "I refused to buy another wiki until I saw the 90-day auto-archive check. Now outdated policies don’t linger silently, every doc has one owner who gets one gentle Slack ping." ,  Dana R., Head of Support (18-person team). FAQ: "Q: What if our team already uses Google Drive heavily? A: Keep Drive for raw spreadsheets and client files. WikiClean is specifically for living team playbooks and onboarding steps, if you only need passive file storage, Drive alone is cheaper and plenty."',
               analysis:
-                'Quote validates the exact Unique Mechanism; the FAQ honestly tells buyers when *not* to buy—creating extraordinary buyer confidence.',
+                'Quote validates the exact Unique Mechanism; the FAQ honestly tells buyers when *not* to buy, creating extraordinary buyer confidence.',
             },
           ],
         },
@@ -438,7 +438,7 @@ export const module09: Module = {
             'Draft H1 + Subhead + CTA before designing any lower section.',
             'Map 3–4 scannable Benefit blocks pairing concrete screenshots/demos with outcomes.',
             'Place objection-matched proof near pricing and signup sections.',
-            'Write 4–6 candid Objection FAQs—including one honest "Who shouldn’t buy" or "When another tool fits better" note.',
+            'Write 4–6 candid Objection FAQs, including one honest "Who shouldn’t buy" or "When another tool fits better" note.',
           ],
         },
         {
@@ -528,7 +528,7 @@ export const module09: Module = {
         id: 'assign-c2-m9-l2',
         title: 'Landing Page Conversion Skeleton & Objection FAQ',
         instructions:
-          'Write a complete mid-length Landing Page copy wireframe (300–400 words total) for a focused single-offer service or SaaS tool (e.g., an automated podcast transcript cleaner, or a 1-day Shopify speed audit). Include: 1. Traffic source note (to prove Message-Market Match), 2. Hero (H1 + Subhead + CTA), 3. Three Benefit/Mechanism blocks, 4. One structured Case/Testimonial prompt showing what real proof should highlight (marked clearly as proof placeholder—never invent a fake person), and 5. Three candid Objection FAQs.',
+          'Write a complete mid-length Landing Page copy wireframe (300–400 words total) for a focused single-offer service or SaaS tool (e.g., an automated podcast transcript cleaner, or a 1-day Shopify speed audit). Include: 1. Traffic source note (to prove Message-Market Match), 2. Hero (H1 + Subhead + CTA), 3. Three Benefit/Mechanism blocks, 4. One structured Case/Testimonial prompt showing what real proof should highlight (marked clearly as proof placeholder, never invent a fake person), and 5. Three candid Objection FAQs.',
         deliverables: [
           'Message-Match traffic note + Hero section',
           '3 scannable Benefit/Mechanism blocks + proof placement note',
@@ -574,7 +574,7 @@ export const module09: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Writing an ad is completely different from writing a website page: on a website, the visitor already came to you. In an ad, you are interrupting someone mid-scroll or competing beside four rivals inside a search results page.',
-            'In this lesson, you will learn the core mechanics of advertising copywriting—Meta, Google Search, LinkedIn, Display, and Video scripts—across brand awareness, lead generation, direct-response, and retargeting. *(Note: Course 4 covers platform ad specs, full media-testing frameworks, and industry ad playbooks in deep intensive detail; here we anchor the copywriting essentials.)*',
+            'In this lesson, you will learn the core mechanics of advertising copywriting, Meta, Google Search, LinkedIn, Display, and Video scripts, across brand awareness, lead generation, direct-response, and retargeting. *(Note: Course 4 covers platform ad specs, full media-testing frameworks, and industry ad playbooks in deep intensive detail; here we anchor the copywriting essentials.)*',
           ],
         },
         {
@@ -589,9 +589,9 @@ export const module09: Module = {
             'Match ad copy structure strictly to how each ad format meets the user:',
           ],
           bullets: [
-            'Search Ads (Google Search): High existing intent—users typed a problem or tool category. Headlines must mirror exact search intent, state key differentiator/qualifier clearly, and fit tight character limits without awkward truncation.',
-            'Paid Social (Meta & LinkedIn): Interruption feed—Line 1 of Primary Text + Visual Creative must stop the exact buyer before "See more." LinkedIn favors crisp B2B role relevance and tangible pain/ROI logic; Meta favors vivid everyday scenarios, demonstrations, and relatable hooks.',
-            'Display Ads: Ultra-minimal real estate—one bold visual idea, 4–7 word headline, and clear brand/CTA.',
+            'Search Ads (Google Search): High existing intent, users typed a problem or tool category. Headlines must mirror exact search intent, state key differentiator/qualifier clearly, and fit tight character limits without awkward truncation.',
+            'Paid Social (Meta & LinkedIn): Interruption feed, Line 1 of Primary Text + Visual Creative must stop the exact buyer before "See more." LinkedIn favors crisp B2B role relevance and tangible pain/ROI logic; Meta favors vivid everyday scenarios, demonstrations, and relatable hooks.',
+            'Display Ads: Ultra-minimal real estate, one bold visual idea, 4–7 word headline, and clear brand/CTA.',
             'Video Ad Scripts (Short & Long Direct-Response): Seconds 0–3 decide everything (Visual pattern interrupt + spoken/text hook). Follow with Problem/Demonstration -> Mechanism & Proof -> Offer & Clear CTA.',
             'Retargeting vs. Cold Awareness Ads: Cold ads educate, hook pain, or introduce a fresh creative angle; Retargeting ads answer objections, share peer proof, and remove trial/purchase risk.',
           ],
@@ -610,7 +610,7 @@ export const module09: Module = {
           bullets: [
             'Test Distinct Angles First: Angle 1 (Pain/Friction), Angle 2 (Unique Mechanism/Demo), Angle 3 (Social Proof/Case), Angle 4 (Contrarian Myth-Bust).',
             'Complement Creative & Copy: Let the image/video show the visceral problem or outcome; let Primary Text unpack the mechanism/proof; let the Headline state the clean Offer + CTA.',
-            'Ad Performance Analysis Restraint: Watch CTR/hook hold together with downstream conversion quality—a clickbait hook with high clicks and zero landing-page action is a losing ad.',
+            'Ad Performance Analysis Restraint: Watch CTR/hook hold together with downstream conversion quality, a clickbait hook with high clicks and zero landing-page action is a losing ad.',
           ],
         },
         {
@@ -621,29 +621,29 @@ export const module09: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Generic Slogan + Image/Text Redundancy',
+              label: 'Bad ,  Generic Slogan + Image/Text Redundancy',
               copy: 'Image Text: "Work Better Today!" | Primary Text: "Work better today with our amazing innovative standing desk! Best quality and great prices. Click Shop Now!" | Headline: "Buy Standing Desks."',
               analysis:
                 'Repeats the same empty phrase three times, gives zero angle for apartment space constraints, and sounds like generic spam.',
             },
             {
               tier: 'average',
-              label: 'Average — Clear Specs, Cold Feed Friction',
+              label: 'Average ,  Clear Specs, Cold Feed Friction',
               copy: 'Primary Text: "Our 42-inch electric standing desk adjusts quietly from 28 to 47 inches and fits small home offices. Shop our seasonal collection today." | Headline: "42-Inch Electric Desk."',
               analysis:
                 'Informative, yet misses a hook to stop a scrolling apartment worker.',
             },
             {
               tier: 'good',
-              label: 'Good — Sharp Pain Angle + Complementary Creative',
-              copy: 'Visual: Photo of a tight studio corner with clean cable tray. | Primary Text: "Most standing desks swallow half a small bedroom. TinyDesk gives you full sit-stand height in a 38-inch footprint—with a hidden power strip tray underneath so your living room doesn’t look like an IT closet." | Headline: "Compact Sit-Stand Desk — 30-Day Home Trial."',
+              label: 'Good ,  Sharp Pain Angle + Complementary Creative',
+              copy: 'Visual: Photo of a tight studio corner with clean cable tray. | Primary Text: "Most standing desks swallow half a small bedroom. TinyDesk gives you full sit-stand height in a 38-inch footprint, with a hidden power strip tray underneath so your living room doesn’t look like an IT closet." | Headline: "Compact Sit-Stand Desk ,  30-Day Home Trial."',
               analysis:
                 'Speaks to an exact apartment problem ("looks like an IT closet"), lets the photo prove compactness, and puts trial risk reversal in the headline.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Modular Hook Test + Retargeting Alignment',
-              copy: 'Cold Hook Variation A (Pain): "Trying to fit a 60-inch office desk into a studio apartment shouldn’t mean dining beside your printer." | Cold Hook Variation B (Contrarian): "A smaller desk isn’t a compromise if you stop wasting 6 inches on tangled power bricks." | Shared Body: "TinyDesk packs dual-motor sit-stand height into a slim 38x22 walnut top—with one hidden cable channel underneath. Free home shipping and 30-day returns." | Retargeting Follow-Up Headline: "Still measuring your corner? Fit guarantee + free return pickup."',
+              label: 'Excellent ,  Modular Hook Test + Retargeting Alignment',
+              copy: 'Cold Hook Variation A (Pain): "Trying to fit a 60-inch office desk into a studio apartment shouldn’t mean dining beside your printer." | Cold Hook Variation B (Contrarian): "A smaller desk isn’t a compromise if you stop wasting 6 inches on tangled power bricks." | Shared Body: "TinyDesk packs dual-motor sit-stand height into a slim 38x22 walnut top, with one hidden cable channel underneath. Free home shipping and 30-day returns." | Retargeting Follow-Up Headline: "Still measuring your corner? Fit guarantee + free return pickup."',
               analysis:
                 'Cleanly separates testable hooks from core proof, aligns visual/copy/offer, and shifts angle intelligently for retargeting hesitation ("still measuring your corner?").',
             },
@@ -671,7 +671,7 @@ export const module09: Module = {
               context: '15–30s Video Ad Script',
               situation: 'Launching a stain-resistant work shirt.',
               application:
-                'Second 0–2 shows coffee splashing harmlessly off sleeve (visual hook) while voice says "This isn’t a raincoat—it’s breathable cotton" before showing mechanism and offer.',
+                'Second 0–2 shows coffee splashing harmlessly off sleeve (visual hook) while voice says "This isn’t a raincoat, it’s breathable cotton" before showing mechanism and offer.',
             },
           ],
         },
@@ -694,7 +694,7 @@ export const module09: Module = {
           checklist: [
             'Lock the 4-Part Alignment brief first: Audience, Creative Visual, Offer, Message.',
             'Check channel constraints (character caps for Search; mobile truncation for Social; 3-second mute hook for Video).',
-            'Ensure Image/Video and Text play complementary roles—no dead repetition.',
+            'Ensure Image/Video and Text play complementary roles, no dead repetition.',
             'Draft 3 distinct Creative Angles (not tiny synonym swaps) for testing.',
             'Verify the landing page H1 matches the ad’s exact promise.',
           ],
@@ -708,7 +708,7 @@ export const module09: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Effective ad copy never works alone—it locks Audience, Creative, Offer, and Message into one clean arrow. Stop scrolls with distinct angles, match intent by channel, and protect landing-page continuity.',
+            'Effective ad copy never works alone, it locks Audience, Creative, Offer, and Message into one clean arrow. Stop scrolls with distinct angles, match intent by channel, and protect landing-page continuity.',
           ],
         },
       ],
@@ -720,7 +720,7 @@ export const module09: Module = {
           caption:
             'When any one of Audience, Creative, Offer, or Message drifts out of alignment, ad performance drops.',
           textSummary:
-            'Network diagram connecting Audience Awareness, Visual/Video Creative, Offer Terms, and Written Message—showing complementary roles rather than duplication.',
+            'Network diagram connecting Audience Awareness, Visual/Video Creative, Offer Terms, and Written Message, showing complementary roles rather than duplication.',
           pattern: 'network',
           entities: [
             { id: 'e-aud', label: 'Audience', role: 'Awareness level & urgent pain', isPrimary: true },
@@ -813,7 +813,7 @@ export const module09: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Generic manufacturer spec dumps ("100% Cotton, Imported, Machine Wash") leave buyers guessing about fit, weight, warmth, and durability—which depresses add-to-cart rates *and* inflates costly returns when reality disappoints.',
+            'Generic manufacturer spec dumps ("100% Cotton, Imported, Machine Wash") leave buyers guessing about fit, weight, warmth, and durability, which depresses add-to-cart rates *and* inflates costly returns when reality disappoints.',
           ],
         },
         {
@@ -826,14 +826,14 @@ export const module09: Module = {
             'Product Descriptions (Sensory + FAB + Fit): Open with a 2-sentence lifestyle/problem summary, pair 3–5 scannable FAB bullets translating material specs into daily moments, and state exact sizing/care honestly.',
             'Category & Collection Pages: Write 40–70 crisp intro words at the top helping shoppers orient ("Lightweight linen for humid commutes vs. heavy twill for crisp mornings"), saving deeper SEO context for below the product grid.',
             'Product Comparisons: Compare your own tiers honestly ("Model A for daily city carry; Model B for 4-day flights") so buyers pick right the first time.',
-            'Upsells & Cross-Sells: Keep helpful, never pushy—frame around *protecting or completing* the primary item ("Add cedar shoe trees to hold toe shape" rather than random junk).',
+            'Upsells & Cross-Sells: Keep helpful, never pushy, frame around *protecting or completing* the primary item ("Add cedar shoe trees to hold toe shape" rather than random junk).',
             'Abandoned Cart Messaging: Email 1 (2–4 hrs): helpful reminder + direct cart link (no instant panic discount); Email 2 (24–48 hrs): answer top hesitation (shipping, returns, sizing) + review proof; Email 3: final calm check-in.',
           ],
         },
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Online shoppers experience **tactile uncertainty** ("Will this fabric feel scratchy? Will it fit my 16-inch laptop?"). Review-based messaging—borrowing the exact words past buyers used in 4- and 5-star reviews ("Heavy enough to drape nicely, light enough for May evenings")—anchors physical expectations and lowers return anxiety.',
+            'Online shoppers experience **tactile uncertainty** ("Will this fabric feel scratchy? Will it fit my 16-inch laptop?"). Review-based messaging, borrowing the exact words past buyers used in 4- and 5-star reviews ("Heavy enough to drape nicely, light enough for May evenings"), anchors physical expectations and lowers return anxiety.',
           ],
         },
         {
@@ -844,7 +844,7 @@ export const module09: Module = {
           bullets: [
             '1. Human Hook & Use-Case Frame (2 sentences): When and why someone reaches for this item.',
             '2. FAB Bullet Stack (3–5 scannable lines): Material/Feature -> Practical Advantage -> Everyday Payoff.',
-            '3. Tactile Truth & Fit/Care Block: Honest weight, texture, dimensions, compatibility, and care—drawn directly from product truth and customer reviews.',
+            '3. Tactile Truth & Fit/Care Block: Honest weight, texture, dimensions, compatibility, and care, drawn directly from product truth and customer reviews.',
           ],
         },
         {
@@ -855,29 +855,29 @@ export const module09: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Factory Spec Dump + Empty Buzzwords',
+              label: 'Bad ,  Factory Spec Dump + Empty Buzzwords',
               copy: '20oz Insulated Tumbler. Double-wall vacuum stainless steel. BPA free. Great for hot or cold drinks! Elevate your hydration lifestyle today!',
               analysis:
                 'Says nothing a $9 knockoff doesn’t say. Doesn’t answer whether it leaks in a backpack or fits a car cupholder.',
             },
             {
               tier: 'average',
-              label: 'Average — Pleasant, Missing Key Buyer Doubts',
+              label: 'Average ,  Pleasant, Missing Key Buyer Doubts',
               copy: 'Keep your coffee hot for hours with our 20oz insulated tumbler. Built from durable stainless steel with a sleek matte finish that’s easy to clean.',
               analysis:
                 'Readable, yet leaves practical questions unanswered (lid leak resistance, cupholder fit, dishwasher safety).',
             },
             {
               tier: 'good',
-              label: 'Good — Specific Daily Moments + FAB Clarity',
-              copy: 'Built for bumpy morning commutes—not just desk coasters. Double-wall vacuum steel keeps pour-over hot through noon meetings without sweating onto paperwork, while a tapered base drops cleanly into standard car cupholders and a locking gasket lid stops bag spills.',
+              label: 'Good ,  Specific Daily Moments + FAB Clarity',
+              copy: 'Built for bumpy morning commutes, not just desk coasters. Double-wall vacuum steel keeps pour-over hot through noon meetings without sweating onto paperwork, while a tapered base drops cleanly into standard car cupholders and a locking gasket lid stops bag spills.',
               analysis:
                 'Translates every feature into commuter scenes and answers leak/cupholder worries directly.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Sensory Detail + Review-Grounded Fit + Honest Limits',
-              copy: 'Skip lukewarm drive-thru coffee and messy backpack lids. Our 20oz Commuter Tumbler pairs 18/8 vacuum-insulated steel with a tapered 2.75-inch base that slides straight into tight car cupholders—and a quarter-turn silicone lock lid you can toss beside a laptop without leaks. Powder-coated matte grip never sweats on summer desks.\n\nSpecs & Honest Care: Dishwasher-safe lid (hand-wash brushed copper finish to preserve sheen). Fits espresso machines up to 6.8" clearance. Backed by a 5-year gasket replacement guarantee.',
+              label: 'Excellent ,  Sensory Detail + Review-Grounded Fit + Honest Limits',
+              copy: 'Skip lukewarm drive-thru coffee and messy backpack lids. Our 20oz Commuter Tumbler pairs 18/8 vacuum-insulated steel with a tapered 2.75-inch base that slides straight into tight car cupholders, and a quarter-turn silicone lock lid you can toss beside a laptop without leaks. Powder-coated matte grip never sweats on summer desks.\n\nSpecs & Honest Care: Dishwasher-safe lid (hand-wash brushed copper finish to preserve sheen). Fits espresso machines up to 6.8" clearance. Backed by a 5-year gasket replacement guarantee.',
               analysis:
                 'Answers every tactile/compatibility question ("tapered 2.75-inch base", "6.8-inch espresso clearance"), gives an honest care caveat, and avoids bloated hype.',
             },
@@ -915,7 +915,7 @@ export const module09: Module = {
             'Avoid these e-commerce copy traps:',
           ],
           bullets: [
-            'Sending an immediate "20% OFF!" coupon 30 minutes into every abandoned cart—trains shoppers to abandon carts deliberately.',
+            'Sending an immediate "20% OFF!" coupon 30 minutes into every abandoned cart, trains shoppers to abandon carts deliberately.',
             'Hiding sizing or material limitations, which boosts short-term clicks and wrecks net profit via returns.',
             'Writing identical descriptions across 8 slightly different models so comparison shoppers can’t decide.',
           ],
@@ -983,13 +983,13 @@ export const module09: Module = {
           id: 'kc-c2-m9-l4-1',
           question: 'Why should e-commerce writers read 2-star to 4-star reviews before writing product descriptions?',
           selfCheckHint:
-            'Mid-rating reviews reveal the exact sizing surprises, compatibility doubts, and unmet expectations that stop hesitant buyers—or drive returns.',
+            'Mid-rating reviews reveal the exact sizing surprises, compatibility doubts, and unmet expectations that stop hesitant buyers, or drive returns.',
         },
         {
           id: 'kc-c2-m9-l4-2',
           question: 'Why is offering an instant 20% discount in Abandoned Cart Email #1 often a bad habit?',
           selfCheckHint:
-            'It shrinks margin unnecessarily and trains repeat customers to abandon carts on purpose to farm coupons—helpful reminders and objection answers work first.',
+            'It shrinks margin unnecessarily and trains repeat customers to abandon carts on purpose to farm coupons, helpful reminders and objection answers work first.',
         },
         {
           id: 'kc-c2-m9-l4-3',

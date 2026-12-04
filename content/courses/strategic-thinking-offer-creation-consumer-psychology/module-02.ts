@@ -5,7 +5,7 @@ export const module02: Module = {
   moduleNumber: 2,
   title: 'Brainstorming Mastery & All 24 Structured Techniques',
   description:
-    'Move far beyond messy sticky-note sessions. Master the science of individual vs group ideation, divergent and convergent discipline, creative constraints, and all 24 structured brainstorming techniques—including origins, steps, best uses, and honest limitations.',
+    'Move far beyond messy sticky-note sessions. Master the science of individual vs group ideation, divergent and convergent discipline, creative constraints, and all 24 structured brainstorming techniques, including origins, steps, best uses, and honest limitations.',
   simulation: {
     id: 'sim-m2-innovation-challenge',
     title: 'The Innovation Challenge',
@@ -13,7 +13,7 @@ export const module02: Module = {
     scenarioBrief:
       'You advise a regional dental clinic network ("BrightRoot Dental") whose routine check-up bookings are flat, while 68% of local adults delay preventive visits due to anxiety, opaque pricing, and inconvenient weekday hours. You have a tight budget: you cannot buy new medical hardware or slash prices across the board.',
     constraints: [
-      'Generate genuinely distinct ideas—not 10 variations of "run Facebook ads."',
+      'Generate genuinely distinct ideas, not 10 variations of "run Facebook ads."',
       'Apply at least 3 named structured brainstorming techniques from Module 2.',
       'Explain why your constraint-based filter eliminated weak ideas.',
       'Separate idea quantity (divergent) from idea quality (convergent evaluation).',
@@ -31,7 +31,7 @@ export const module02: Module = {
           'Did you translate the reversed "worst habits" into concrete solution directions?',
         ],
         debriefNote:
-          'Unstructured group sessions default to safe clichés. Reverse Brainstorming surfaces hidden friction—like fear of surprise upsells and moral lecturing from hygienists—that discounts completely fail to address.',
+          'Unstructured group sessions default to safe clichés. Reverse Brainstorming surfaces hidden friction, like fear of surprise upsells and moral lecturing from hygienists, that discounts completely fail to address.',
       },
       {
         id: 'sim-m2-stage-2',
@@ -53,7 +53,7 @@ export const module02: Module = {
         situation:
           'Management can pilot only ONE concept across two clinics for 60 days.',
         prompt:
-          'Score your top concepts objectively on Impact, Feasibility under constraint, Speed to test, and Differentiation—and defend which single concept wins and why.',
+          'Score your top concepts objectively on Impact, Feasibility under constraint, Speed to test, and Differentiation, and defend which single concept wins and why.',
         selfCheckPoints: [
           'Did you use explicit scoring criteria rather than personal preference?',
           'Did you note any operational risks or limitations of your winning concept?',
@@ -70,10 +70,10 @@ export const module02: Module = {
       title: 'The Science & Architecture of Effective Brainstorming',
       estimatedMinutes: 35,
       objectives: [
-        'Explain what brainstorming actually is—and why traditional unstructured group sessions often underperform.',
+        'Explain what brainstorming actually is, and why traditional unstructured group sessions often underperform.',
         'Coordinate individual brainstorming, brainwriting, and structured group facilitation effectively.',
         'Manage the full ideation lifecycle: generation, expansion, combination, refinement, validation, and prioritisation.',
-        'Use creative constraints, curiosity, and observational thinking to produce valuable—not merely numerous—ideas.',
+        'Use creative constraints, curiosity, and observational thinking to produce valuable, not merely numerous, ideas.',
       ],
       sections: [
         {
@@ -111,15 +111,15 @@ export const module02: Module = {
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Three psychological forces silently ruin group sessions: (a) Production Blocking—while one person talks, others forget their thoughts or stop generating; (b) Evaluation Apprehension—people self-censor unusual ideas around bosses or peers; and (c) Anchoring—the very first idea spoken pulls everyone else into narrow variations of it.',
+            'Three psychological forces silently ruin group sessions: (a) Production Blocking, while one person talks, others forget their thoughts or stop generating; (b) Evaluation Apprehension, people self-censor unusual ideas around bosses or peers; and (c) Anchoring, the very first idea spoken pulls everyone else into narrow variations of it.',
             'At the individual level, the brain also suffers from functional fixedness (seeing a tool or offer only in its traditional use) and creative blocks caused by trying to write polished strategy on the first pass.',
           ],
         },
         {
           heading: '6. Frameworks and models',
           paragraphs: [
-            'The Double Diamond Model (popularised by the British Design Council): Two consecutive cycles of diverging and converging—first to define the right problem (Discover -> Define), then to build the right solution (Develop -> Deliver).',
-            'The Idea Value Filter: Ideas are scored across two axes—Novelty/Differentiation and Market/Operational Viability—separating "Cute Distractions" from "Strategic Contenders."',
+            'The Double Diamond Model (popularised by the British Design Council): Two consecutive cycles of diverging and converging, first to define the right problem (Discover -> Define), then to build the right solution (Develop -> Deliver).',
+            'The Idea Value Filter: Ideas are scored across two axes, Novelty/Differentiation and Market/Operational Viability, separating "Cute Distractions" from "Strategic Contenders."',
           ],
         },
         {
@@ -136,7 +136,7 @@ export const module02: Module = {
               context: 'Consumer Example',
               situation: 'A gift shopper feels stuck buying for a parent who "needs nothing."',
               application:
-                'Using observational thinking (noticing what they complain about weekly—neck stiffness, cluttered photos) plus associative thinking shifts ideas from generic sweaters to a digitised family photo book or ergonomic pillow.',
+                'Using observational thinking (noticing what they complain about weekly, neck stiffness, cluttered photos) plus associative thinking shifts ideas from generic sweaters to a digitised family photo book or ergonomic pillow.',
             },
             {
               context: 'Business Example',
@@ -159,7 +159,7 @@ export const module02: Module = {
             {
               tier: 'incorrect',
               label: 'Incorrect Application (Loudest-Voice Meeting)',
-              copy: '"Hey team, let’s hop on a 30-minute call and throw out ideas for a new Q3 offer. Oh, the VP likes webinars—let’s just plan a webinar."',
+              copy: '"Hey team, let’s hop on a 30-minute call and throw out ideas for a new Q3 offer. Oh, the VP likes webinars, let’s just plan a webinar."',
               analysis:
                 'Falls prey to anchoring, authority bias, and premature convergence; zero silent divergence or objective evaluation.',
             },
@@ -182,7 +182,7 @@ export const module02: Module = {
         {
           heading: '9. Practical application',
           paragraphs: [
-            'Build an Observation Bank in a plain notebook or document: every time you hear a customer hesitate, watch someone struggle with a clunky workaround, or notice a weird gap in a store, write down the friction. Great brainstorms rarely start from empty air—they start from stored observations.',
+            'Build an Observation Bank in a plain notebook or document: every time you hear a customer hesitate, watch someone struggle with a clunky workaround, or notice a weird gap in a store, write down the friction. Great brainstorms rarely start from empty air, they start from stored observations.',
           ],
         },
         {
@@ -350,7 +350,7 @@ export const module02: Module = {
             '1. Mind Mapping (popularised by Tony Buzan): Visual radial branching from a central theme into sub-topics and associations. Best for organising scattered thoughts and seeing sub-markets; limited when you need rigorous sequential logic or deep validation.',
             '2. Brainwriting (e.g., 6-3-5 method developed by Bernd Rohrbach): Silent written idea generation passed across participants in rounds before discussion. Best for avoiding groupthink and dominant personalities; limited when deep verbal debate is needed to clarify complex constraints.',
             '3. SCAMPER (checklist developed by Bob Eberle building on Alex Osborn’s questioning prompts): Substitute, Combine, Adapt, Modify/Magnify, Put to another use, Eliminate, Reverse. Best for evolving existing offers, pricing, and delivery; limited for inventing entirely new categories from scratch.',
-            '4. Six Thinking Hats (created by Edward de Bono): Separating thinking into six deliberate modes—White (facts), Red (emotions/gut), Black (caution/risk), Yellow (benefits/optimism), Green (creativity), Blue (process control). Best for balanced team evaluation without ego clashes; limited if teams treat hats mechanically or skip factual White-Hat evidence.',
+            '4. Six Thinking Hats (created by Edward de Bono): Separating thinking into six deliberate modes, White (facts), Red (emotions/gut), Black (caution/risk), Yellow (benefits/optimism), Green (creativity), Blue (process control). Best for balanced team evaluation without ego clashes; limited if teams treat hats mechanically or skip factual White-Hat evidence.',
             '5. Reverse Brainstorming: Flipping the question from "How do we solve X?" to "How could we cause or worsen X?", then inverting those answers into solutions. Best for uncovering hidden customer friction and blind spots; limited if you forget to convert inversions into practical fixes.',
             '6. Crazy 8s (popularised in Google Ventures Design Sprints): Folding paper into 8 panels and sketching 8 distinct concepts in 8 minutes (1 minute each). Best for fast visual/layout or offer-angle variety; limited for deep technical or economic architecture.',
             '7. 5 Whys (associated with Sakichi Toyoda and the Toyota Production System): Asking "Why?" iteratively (roughly five times, or until hitting an actionable systemic cause) to move past symptoms. Best for straightforward linear root causes; limited in complex systems with multiple interacting causes where different investigators pick different "Why" branches.',
@@ -402,7 +402,7 @@ export const module02: Module = {
               context: 'Advanced Professional Example',
               situation: 'A SaaS onboarding team uses Crazy 8s + Mind Mapping to redesign enterprise activation.',
               application:
-                'Mind Mapping organises all stakeholder roles (Admin, Finance, Daily User); Crazy 8s forces 8 distinct Day-1 dashboard experiences—revealing an interactive sample-data mode that cuts setup friction.',
+                'Mind Mapping organises all stakeholder roles (Admin, Finance, Daily User); Crazy 8s forces 8 distinct Day-1 dashboard experiences, revealing an interactive sample-data mode that cuts setup friction.',
             },
           ],
         },
@@ -477,7 +477,7 @@ export const module02: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Each of these 8 foundational tools exists for a specific job—mapping, quiet divergence, structured variation, reframing, or balanced critique. Knowing their limits is what makes you strategic.',
+            'Each of these 8 foundational tools exists for a specific job, mapping, quiet divergence, structured variation, reframing, or balanced critique. Knowing their limits is what makes you strategic.',
           ],
         },
       ],
@@ -598,7 +598,7 @@ export const module02: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'When every competitor reads the same blogs and copies the same funnels, offers begin to look identical. Associative and combinatorial methods allow you to import proven mechanics from unrelated industries—and resolve trade-offs that competitors assume are impossible (like high personalisation at low cost).',
+            'When every competitor reads the same blogs and copies the same funnels, offers begin to look identical. Associative and combinatorial methods allow you to import proven mechanics from unrelated industries, and resolve trade-offs that competitors assume are impossible (like high personalisation at low cost).',
           ],
         },
         {
@@ -610,22 +610,22 @@ export const module02: Module = {
             '11. Random Word Association (lateral thinking tool associated with Edward de Bono): Picking an unrelated noun/verb and forcing connections between its traits and your problem. Best for snapping out of repetitive ruts; limited when teams need data-grounded precision rather than novelty.',
             '12. Forced Connections: Deliberately pairing two unrelated products, services, or concepts ("Netflix + physical therapy" or "Airport lounge + tax accounting") to invent hybrid offers. Best for value-innovation and packaging; limited if the hybrid pleases nobody deeply.',
             '13. Morphological Analysis (developed by astrophysicist Fritz Zwicky): Breaking a problem into independent dimensions/parameters (e.g., Buyer, Pricing Model, Delivery Format, Speed, Risk Reversal), listing options per dimension, and systematically combining rows. Best for discovering overlooked market/offer configurations; limited when dimensions explode into thousands of combinations without filtering.',
-            '14. Analogical Thinking: Importing deep structural mechanics—not surface aesthetics—from another field (e.g., SaaS applying aviation pre-flight checklists to client onboarding). Best for solving operational and trust hurdles; limited by false analogies when underlying constraints differ.',
-            '15. TRIZ Fundamentals (Theory of Inventive Problem Solving, developed by Genrich Altshuller): Studying contradictions ("improving X worsens Y") and resolving them instead of settling for weak compromises—using principles such as segmentation, prior action, asymmetry, and self-service. Best for product, service-delivery, and operational trade-offs; limited by a steep learning curve if applied dogmatically to pure branding.',
-            '16. Design Thinking (evolved from industrial design and popularised through Stanford d.school and IDEO): Iterative human-centred process—Empathise, Define, Ideate, Prototype, Test. Best for solving poorly defined human needs; limited if teams get stuck endlessly empathising and post-it-noting without unit-economics discipline.',
+            '14. Analogical Thinking: Importing deep structural mechanics, not surface aesthetics, from another field (e.g., SaaS applying aviation pre-flight checklists to client onboarding). Best for solving operational and trust hurdles; limited by false analogies when underlying constraints differ.',
+            '15. TRIZ Fundamentals (Theory of Inventive Problem Solving, developed by Genrich Altshuller): Studying contradictions ("improving X worsens Y") and resolving them instead of settling for weak compromises, using principles such as segmentation, prior action, asymmetry, and self-service. Best for product, service-delivery, and operational trade-offs; limited by a steep learning curve if applied dogmatically to pure branding.',
+            '16. Design Thinking (evolved from industrial design and popularised through Stanford d.school and IDEO): Iterative human-centred process, Empathise, Define, Ideate, Prototype, Test. Best for solving poorly defined human needs; limited if teams get stuck endlessly empathising and post-it-noting without unit-economics discipline.',
           ],
         },
         {
           heading: '4. How it works',
           paragraphs: [
-            'Consider how Morphological Analysis works in offer design: list 4 parameters along columns—Target Buyer, Core Deliverable, Delivery Mechanism, Pricing Structure—and put 4 options under each. Reading across different rows instantly produces 4 × 4 × 4 × 4 = 256 structured offer architectures, many of which no competitor sells.',
+            'Consider how Morphological Analysis works in offer design: list 4 parameters along columns, Target Buyer, Core Deliverable, Delivery Mechanism, Pricing Structure, and put 4 options under each. Reading across different rows instantly produces 4 × 4 × 4 × 4 = 256 structured offer architectures, many of which no competitor sells.',
             'Meanwhile, TRIZ teaches you to stop accepting compromises: if "faster delivery" normally "reduces quality," TRIZ asks how prior preparation (pre-work templates) or segmentation (modular sprints) delivers speed AND high quality simultaneously.',
           ],
         },
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Psychologically, our memory retrieves ideas through associative networks—thinking of "consulting" instantly activates "hourly billing, proposals, PDFs." Random Word Association, Forced Connections, and Worst Possible Idea work by injecting an unexpected stimulus that forces new neural/semantic pathways instead of replaying stale industry defaults.',
+            'Psychologically, our memory retrieves ideas through associative networks, thinking of "consulting" instantly activates "hourly billing, proposals, PDFs." Random Word Association, Forced Connections, and Worst Possible Idea work by injecting an unexpected stimulus that forces new neural/semantic pathways instead of replaying stale industry defaults.',
           ],
         },
         {
@@ -667,7 +667,7 @@ export const module02: Module = {
         },
         {
           heading: '8. Bad versus good application',
-          paragraphs: ['Look at how Forced Connections and Design Thinking can go wrong—or right:'],
+          paragraphs: ['Look at how Forced Connections and Design Thinking can go wrong, or right:'],
           examples: [
             {
               tier: 'incorrect',
@@ -686,7 +686,7 @@ export const module02: Module = {
             {
               tier: 'effective',
               label: 'Effective Application (Structural Analogy + Morphological Box)',
-              copy: '"Using aviation pre-flight checklists as a structural analogy—and a 4-column Morphological Box—we designed a 48-hour Pre-Launch Security & Billing Readiness Audit for indie SaaS teams before Product Hunt launches."',
+              copy: '"Using aviation pre-flight checklists as a structural analogy, and a 4-column Morphological Box, we designed a 48-hour Pre-Launch Security & Billing Readiness Audit for indie SaaS teams before Product Hunt launches."',
               analysis:
                 'Borrows a reliable safety mechanism and lands on a crisp, high-need offer configuration.',
             },
@@ -895,7 +895,7 @@ export const module02: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'In this final lesson of Module 2, you will master Techniques 17–24: First-Principles Deconstruction, Attribute Listing, Lotus Blossom Technique, Question Storming, Assumption Reversal, Constraint-Based Thinking, SWOT Brainstorming, and Opportunity Mapping.',
-            'We will also complete your brainstorming toolkit with objective idea evaluation—how to score, validate, and kill weak ideas cleanly before investing real resources.',
+            'We will also complete your brainstorming toolkit with objective idea evaluation, how to score, validate, and kill weak ideas cleanly before investing real resources.',
           ],
         },
         {
@@ -911,17 +911,17 @@ export const module02: Module = {
             '17. First-Principles Deconstruction: Stripping a product, service, or cost structure down to physical/economic essentials and rebuilding without legacy bloat. Best for cutting bloated steps and inventing radically simpler offers; limited when social/emotional norms (not physics) govern why people buy.',
             '18. Attribute Listing (developed by Robert Platt Crawford): Listing every physical, functional, psychological, and commercial attribute of a product/service, then modifying each attribute one by one. Best for granular product/packaging upgrades; limited for whole-market shifts.',
             '19. Lotus Blossom Technique (developed by Yasuo Matsumura): Starting with a central theme surrounded by 8 sub-themes, then expanding each of those 8 into 8 more ideas (up to 64 structured branches). Best for exhaustive systematic exploration of a rich topic; limited by fatigue and filler ideas if forced to fill every petal blindly.',
-            '20. Question Storming (Questorming): Generating only questions—never answers—about a problem or customer for 10–15 minutes, then prioritising the most catalytic questions. Best when teams jump to solutions too early or lack clarity on what they don’t know; limited if never followed by research.',
+            '20. Question Storming (Questorming): Generating only questions, never answers, about a problem or customer for 10–15 minutes, then prioritising the most catalytic questions. Best when teams jump to solutions too early or lack clarity on what they don’t know; limited if never followed by research.',
             '21. Assumption Reversal: Listing every taken-for-granted rule in an industry ("Clients must sign 12-month contracts," "You pay before seeing any result") and deliberately inverting each to test viability. Best for disruptive offer design; limited when an assumption exists for valid legal, safety, or unit-economic reasons.',
             '22. Constraint-Based Thinking: Intentionally removing your favourite resource (no ad spend, 48-hour delivery, under $50 price, zero calls) to force inventive architectures. Best for lean founders and differentiated delivery; limited if artificial constraints eliminate real market demand.',
-            '23. SWOT Brainstorming (Strengths, Weaknesses, Opportunities, Threats—commonly traced to 1960s corporate planning work at Stanford Research Institute / Albert Humphrey’s team): Mapping internal capabilities against external shifts, then cross-matching (Strength × Opportunity = Attack; Weakness × Threat = Defend). Best for strategic alignment; limited when reduced to a vague laundry list without prioritisation or causal depth.',
+            '23. SWOT Brainstorming (Strengths, Weaknesses, Opportunities, Threats, commonly traced to 1960s corporate planning work at Stanford Research Institute / Albert Humphrey’s team): Mapping internal capabilities against external shifts, then cross-matching (Strength × Opportunity = Attack; Weakness × Threat = Defend). Best for strategic alignment; limited when reduced to a vague laundry list without prioritisation or causal depth.',
             '24. Opportunity Mapping: Visually charting customer journey pains, underserved segments, and competitor weaknesses onto a shared map to spot high-value, low-competition spaces. Best for deciding where to aim ideation before designing an offer; limited by the accuracy of underlying market data.',
           ],
         },
         {
           heading: '4. How it works',
           paragraphs: [
-            'Consider Objective Idea Validation after running any of the 24 techniques. Never ask "Do I love this idea?" Instead, pass ideas through three filters: (1) Problem Severity & Frequency—does a real buyer lose time, money, or peace of mind over this often? (2) Structural Advantage—does our team or mechanism deliver it noticeably better or clearer than alternatives? (3) Rapid Falsifiability—can we test real buying intent in under 14 days?',
+            'Consider Objective Idea Validation after running any of the 24 techniques. Never ask "Do I love this idea?" Instead, pass ideas through three filters: (1) Problem Severity & Frequency, does a real buyer lose time, money, or peace of mind over this often? (2) Structural Advantage, does our team or mechanism deliver it noticeably better or clearer than alternatives? (3) Rapid Falsifiability, can we test real buying intent in under 14 days?',
           ],
         },
         {
@@ -1014,7 +1014,7 @@ export const module02: Module = {
           bullets: [
             'Forcing all 64 petals of a Lotus Blossom when half are repetitive filler.',
             'Doing SWOT as a standalone list without pairing Strengths/Weaknesses to Opportunities/Threats.',
-            'Skipping validation after Question Storming—admiring smart questions without answering them through research.',
+            'Skipping validation after Question Storming, admiring smart questions without answering them through research.',
           ],
         },
         {
@@ -1035,7 +1035,7 @@ export const module02: Module = {
         {
           heading: '13. Lesson takeaway',
           paragraphs: [
-            'Across all 24 techniques, the winning edge is never memorising names—it is matching the right ideation lens to the exact block in front of you, then evaluating ideas without ego.',
+            'Across all 24 techniques, the winning edge is never memorising names, it is matching the right ideation lens to the exact block in front of you, then evaluating ideas without ego.',
           ],
         },
       ],

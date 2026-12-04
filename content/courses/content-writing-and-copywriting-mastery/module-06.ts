@@ -46,7 +46,7 @@ export const module06: Module = {
           'Does the story build real affinity for how the roaster cares about customers?',
         ],
         debriefNote:
-          'Notice how honest humility ("we realized our own back label was the problem") builds far deeper loyalty than bragging about roast awards—and keeps every word 100% truthful.',
+          'Notice how honest humility ("we realized our own back label was the problem") builds far deeper loyalty than bragging about roast awards, and keeps every word 100% truthful.',
       },
     ],
   },
@@ -78,12 +78,12 @@ export const module06: Module = {
         {
           heading: '3. How does it work?',
           paragraphs: [
-            'Every compelling narrative—from a 90-word anecdote to a 2,000-word customer profile—runs on five gears:',
+            'Every compelling narrative, from a 90-word anecdote to a 2,000-word customer profile, runs on five gears:',
           ],
           bullets: [
             'Character + Desire: A specific person (never "companies today") trying to achieve a concrete goal.',
-            'Conflict / Friction: What blocks them—external hurdles, bad tools, hidden misconceptions, or internal hesitation.',
-            'Stakes: What happens if they fail (wasted months, lost trust, embarrassment, money burned)—kept strictly proportional and honest.',
+            'Conflict / Friction: What blocks them, external hurdles, bad tools, hidden misconceptions, or internal hesitation.',
+            'Stakes: What happens if they fail (wasted months, lost trust, embarrassment, money burned), kept strictly proportional and honest.',
             'Tension & Curiosity: Raising an unanswered question early so the reader wants to see how the character navigates the turn.',
             'Resolution & Shift: The decision, insight, or tool that resolves the tension and leaves the character noticeably changed.',
           ],
@@ -113,31 +113,31 @@ export const module06: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Flat "And Then" Chronology',
+              label: 'Bad ,  Flat "And Then" Chronology',
               copy: 'In March we reviewed our website. Then we noticed people left checkout. Then our developer edited the page. Then we launched the new form and felt happy about the improvement.',
               analysis:
                 'Zero tension, zero stakes, zero insight. Pure "and then" timeline.',
             },
             {
               tier: 'average',
-              label: 'Average — Summary With Mild Friction',
+              label: 'Average ,  Summary With Mild Friction',
               copy: 'Our checkout form used to ask for too much information, so customers often gave up halfway. After hearing feedback, we cut unnecessary fields and made the page simpler.',
               analysis:
                 'Clear and brief, yet tells us *about* the story instead of letting us witness the realization.',
             },
             {
               tier: 'good',
-              label: 'Good — "But / Therefore" Arc With Stakes',
-              copy: 'Our online courses were getting strong traffic, BUT half of checkout visitors quit right before paying. Watching a live user session showed why: our billing form demanded a company tax ID even from solo hobbyists. THEREFORE we marked tax ID optional—and angry support emails vanished that week.',
+              label: 'Good ,  "But / Therefore" Arc With Stakes',
+              copy: 'Our online courses were getting strong traffic, BUT half of checkout visitors quit right before paying. Watching a live user session showed why: our billing form demanded a company tax ID even from solo hobbyists. THEREFORE we marked tax ID optional, and angry support emails vanished that week.',
               analysis:
                 'Immediate conflict, specific culprit ("company tax ID"), honest stakes, and crisp cause-effect resolution.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Scene Hook, Pacing, Curiosity & Quiet Payoff',
-              copy: 'Three minutes into watching a customer try to buy our $49 workshop, she sighed and closed the browser tab. I braced for a bug—our payment gateway had no errors. Instead, she had stalled on Field #6: "Company VAT Registration Number." As a high-school art teacher buying on Saturday morning, she assumed the course wasn’t meant for her. One hidden label cost us dozens of quiet walkaways—until we replaced six mandatory boxes with two plain questions.',
+              label: 'Excellent ,  Scene Hook, Pacing, Curiosity & Quiet Payoff',
+              copy: 'Three minutes into watching a customer try to buy our $49 workshop, she sighed and closed the browser tab. I braced for a bug, our payment gateway had no errors. Instead, she had stalled on Field #6: "Company VAT Registration Number." As a high-school art teacher buying on Saturday morning, she assumed the course wasn’t meant for her. One hidden label cost us dozens of quiet walkaways, until we replaced six mandatory boxes with two plain questions.',
               analysis:
-                'Opens inside a real human moment, builds curiosity ("no gateway errors—so why did she quit?"), creates genuine empathy through one vivid character detail ("high-school art teacher"), and lands the lesson effortlessly.',
+                'Opens inside a real human moment, builds curiosity ("no gateway errors, so why did she quit?"), creates genuine empathy through one vivid character detail ("high-school art teacher"), and lands the lesson effortlessly.',
             },
           ],
         },
@@ -157,7 +157,7 @@ export const module06: Module = {
               context: 'Landing Page Intro',
               situation: 'Introducing why a founder built an alternative tool.',
               application:
-                'Keep the founder story to 120 tight words focused on the customer pain discovered—never a self-congratulatory biography.',
+                'Keep the founder story to 120 tight words focused on the customer pain discovered, never a self-congratulatory biography.',
             },
             {
               context: 'Long-Form Article',
@@ -174,7 +174,7 @@ export const module06: Module = {
           ],
           bullets: [
             'Starting with 150 words of childhood or company-founding background before conflict ever appears.',
-            'Resolving the conflict too easily—if there was no real doubt or obstacle, there is no tension.',
+            'Resolving the conflict too easily, if there was no real doubt or obstacle, there is no tension.',
             'Adding a heavy-handed "And the moral of the story is..." lecture when the resolution already made the point clear.',
           ],
         },
@@ -185,7 +185,7 @@ export const module06: Module = {
           ],
           checklist: [
             'Name the protagonist and what they wanted right before trouble started.',
-            'Run the "But / Therefore" check across every beat—delete "and then" filler.',
+            'Run the "But / Therefore" check across every beat, delete "and then" filler.',
             'Verify stakes are concrete, human, and 100% honest (zero invented crisis).',
             'Cut the first paragraph if the real tension begins in paragraph two.',
             'Check pacing: linger on the turning point, compress routine setup.',
@@ -302,7 +302,7 @@ export const module06: Module = {
       estimatedMinutes: 45,
       objectives: [
         'Write authentic personal, founder, brand, customer, and case-study transformation narratives.',
-        'Keep the customer—not the company ego—at the emotional center of brand stories.',
+        'Keep the customer, not the company ego, at the emotional center of brand stories.',
         'Tell compelling stories strictly from true events without fabricating quotes, composite characters, or exaggerated results.',
       ],
       sections: [
@@ -317,7 +317,7 @@ export const module06: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Modern audiences have finely tuned detectors for manufactured founder myths ("I wrote the code on a napkin with $4 left in my account!"). Even one caught exaggeration poisons trust across your entire brand.',
-            'Honest storytelling—showing real false starts, modest but meaningful customer wins, and transparent constraints—stands out specifically because so much online storytelling is theatrical fiction.',
+            'Honest storytelling, showing real false starts, modest but meaningful customer wins, and transparent constraints, stands out specifically because so much online storytelling is theatrical fiction.',
           ],
         },
         {
@@ -329,7 +329,7 @@ export const module06: Module = {
             'Personal & Founder Stories: Connect *your* turning point directly to *the reader’s* problem. Nobody reads an About page for your resume; they read it to know why you care deeply about fixing their headache.',
             'Brand Storytelling: Express the shared belief or tension your brand stands against (using **Sparkline**: what is vs. what could be).',
             'Customer & Transformation Narratives: Show the buyer’s honest skepticism *before* buying, the unglamorous middle week of implementation, and the real practical change afterward.',
-            'Case-Study Storytelling: Pair human narrative (Star-Story-Solution) with strict factual discipline—starting baseline, constraints, exact interventions, and only verifiable outcomes.',
+            'Case-Study Storytelling: Pair human narrative (Star-Story-Solution) with strict factual discipline, starting baseline, constraints, exact interventions, and only verifiable outcomes.',
           ],
         },
         {
@@ -358,29 +358,29 @@ export const module06: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Ego Bragging & Fabricated Heroics',
+              label: 'Bad ,  Ego Bragging & Fabricated Heroics',
               copy: 'Founded by visionary entrepreneurs tired of legacy mediocrity, ArtBooks is revolutionizing global finance with passion, hustle, and world-class innovation.',
               analysis:
                 'Pure corporate vanity. Zero human truth, zero empathy for an illustrator’s actual life.',
             },
             {
               tier: 'average',
-              label: 'Average — Dry Origin Facts',
+              label: 'Average ,  Dry Origin Facts',
               copy: 'We started ArtBooks in 2023 to give freelance artists simpler bookkeeping software. Our team loves helping creative professionals stay organized at tax time.',
               analysis:
-                'Honest and pleasant, yet emotionally flat—could apply to any software shop.',
+                'Honest and pleasant, yet emotionally flat, could apply to any software shop.',
             },
             {
               tier: 'good',
-              label: 'Good — Relatable Real Moment + Customer Focus',
-              copy: 'ArtBooks started after our founder—a freelance book cover illustrator—spent an entire sunny Sunday sorting crumpled coffee-shop receipts and trying to remember which license fee belonged to which publisher. Standard accounting tools assumed she ran a warehouse. She built a calmer ledger shaped around client advances, royalties, and quiet tax prep.',
+              label: 'Good ,  Relatable Real Moment + Customer Focus',
+              copy: 'ArtBooks started after our founder, a freelance book cover illustrator, spent an entire sunny Sunday sorting crumpled coffee-shop receipts and trying to remember which license fee belonged to which publisher. Standard accounting tools assumed she ran a warehouse. She built a calmer ledger shaped around client advances, royalties, and quiet tax prep.',
               analysis:
                 'Specific, completely plausible, zero fake drama, and shows exact domain empathy ("advances, royalties", not "warehouse").',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Honest Friction, Clear Empathy & Verifiable Restraint',
-              copy: 'Most accounting software treats an independent illustrator like a miniature shipping warehouse—asking for "inventory SKUs" and "cost of goods sold" while you just want to know if you can afford two weeks off in August. After watching three studio mates miss quarterly estimates because every spreadsheet felt built for someone else, we spent eight months trimming bookkeeping down to the four numbers creative freelancers actually use: project deposits, licensing royalties, studio gear, and tax set-asides.',
+              label: 'Excellent ,  Honest Friction, Clear Empathy & Verifiable Restraint',
+              copy: 'Most accounting software treats an independent illustrator like a miniature shipping warehouse, asking for "inventory SKUs" and "cost of goods sold" while you just want to know if you can afford two weeks off in August. After watching three studio mates miss quarterly estimates because every spreadsheet felt built for someone else, we spent eight months trimming bookkeeping down to the four numbers creative freelancers actually use: project deposits, licensing royalties, studio gear, and tax set-asides.',
               analysis:
                 'Opens with the reader’s exact annoyance ("shipping warehouse" vs "two weeks off in August"), keeps the origin story grounded and believable, and earns instant belonging.',
             },
@@ -429,7 +429,7 @@ export const module06: Module = {
             'Use this 5-step Truthful Narrative Check before publishing any brand or customer story:',
           ],
           checklist: [
-            'Verify every factual detail, date, and quote against real notes—cut any invented garnish.',
+            'Verify every factual detail, date, and quote against real notes, cut any invented garnish.',
             'If using a hypothetical scenario, label it transparently ("Picture a 5-person clinic...").',
             'Confirm the customer’s agency and problem sit at the center of the story.',
             'Include at least one honest constraint, trade-off, or failed early attempt.',
@@ -557,13 +557,13 @@ export const module06: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Most business writers know *story structure* in theory, yet their stories still read like dry summaries because they stay abstract: "She felt stressed at work." No reader pictures "felt stressed." They picture a cold cup of tea beside 47 unread browser tabs at 6:15 PM.',
-            'In this lesson, you will master the granular craft tools that make stories vivid—scene setting, sensory details, crisp dialogue, fresh metaphors and analogies, and compact micro-storytelling.',
+            'In this lesson, you will master the granular craft tools that make stories vivid, scene setting, sensory details, crisp dialogue, fresh metaphors and analogies, and compact micro-storytelling.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'In ads, newsletters, and social feeds, you rarely have 1,000 words to warm up an audience. Learning to spark a mental movie in two sentences—or illuminate a dense technical concept with one unforgettable analogy—is what separates vivid human writers from forgettable summarizers.',
+            'In ads, newsletters, and social feeds, you rarely have 1,000 words to warm up an audience. Learning to spark a mental movie in two sentences, or illuminate a dense technical concept with one unforgettable analogy, is what separates vivid human writers from forgettable summarizers.',
           ],
         },
         {
@@ -573,7 +573,7 @@ export const module06: Module = {
           ],
           bullets: [
             'Scene Setting (Time + Place + Physical Action): Ground the reader in one physical frame ("Tuesday morning, waiting outside conference room B") instead of floating in nowhere-land.',
-            'Sensory Details (Show, Don’t Label): One crisp detail—the hum of a fridge, smudged receipt ink, blinking cursor—does more work than three emotional adjectives ("very nervous and overwhelmed").',
+            'Sensory Details (Show, Don’t Label): One crisp detail, the hum of a fridge, smudged receipt ink, blinking cursor, does more work than three emotional adjectives ("very nervous and overwhelmed").',
             'Selective Dialogue: Use one short spoken line ("\'Did you send the updated deck?\'") to reveal tension or character instantly. Trim polite greetings ("Hi, how are you? Good, thanks").',
             'Metaphors & Analogies: Map an unfamiliar mechanism onto a familiar physical system (e.g., comparing technical debt to paying minimum credit-card interest, or caching to keeping a mug on your desk instead of walking to the cupboard every sip).',
             'Micro-Storytelling: Compress Character + Tension + Turn + Insight into 50–100 words for hooks, P.S. lines, and email openers.',
@@ -582,7 +582,7 @@ export const module06: Module = {
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Concrete sensory nouns activate visual and motor imagination far faster than abstract nouns like "efficiency" or "frustration." Meanwhile, a strong analogy bridges *new* knowledge directly onto *existing* neural schemas—letting a reader grasp a technical concept in seconds without memorizing jargon.',
+            'Concrete sensory nouns activate visual and motor imagination far faster than abstract nouns like "efficiency" or "frustration." Meanwhile, a strong analogy bridges *new* knowledge directly onto *existing* neural schemas, letting a reader grasp a technical concept in seconds without memorizing jargon.',
           ],
         },
         {
@@ -592,7 +592,7 @@ export const module06: Module = {
           ],
           bullets: [
             'The 1-Detail Rule: In marketing and business prose, you don’t need novel-length descriptions of wallpaper. Pick *one* telling physical detail per scene that reinforces the emotional point.',
-            'Analogy Accuracy Check: Test any metaphor or analogy on two questions—(1) Is it fresh (not a dead cliché like "level up" or "move the needle")? (2) Does the core logic actually hold up without misleading the reader?',
+            'Analogy Accuracy Check: Test any metaphor or analogy on two questions, (1) Is it fresh (not a dead cliché like "level up" or "move the needle")? (2) Does the core logic actually hold up without misleading the reader?',
           ],
         },
         {
@@ -603,29 +603,29 @@ export const module06: Module = {
           examples: [
             {
               tier: 'bad',
-              label: 'Bad — Abstract Telling + Dead Clichés',
+              label: 'Bad ,  Abstract Telling + Dead Clichés',
               copy: 'Users today get overwhelmed when websites have bad navigation. It’s like navigating a maze without a map, which creates friction and hurts your bottom line.',
               analysis:
                 'Pure abstract summary plus the exhausted "maze without a map" cliché. Reader pictures nothing.',
             },
             {
               tier: 'average',
-              label: 'Average — Mild Scenario, No Sensory Life',
+              label: 'Average ,  Mild Scenario, No Sensory Life',
               copy: 'Imagine walking into a store where none of the aisles have signs. You would probably leave quickly. Your website homepage works the same way.',
               analysis:
                 'Clear analogy, though generic ("store without signs") and completely told rather than felt.',
             },
             {
               tier: 'good',
-              label: 'Good — Concrete Scene + Analogy',
+              label: 'Good ,  Concrete Scene + Analogy',
               copy: 'Last week I walked into a hardware shop looking for one brass screw. Three aisles had unlabeled cardboard bins; zero staff sat near the front. After four minutes holding my phone flashlight over dusty boxes, I walked out empty-handed. That is exactly what seven vague dropdown menus do to first-time visitors.',
               analysis:
                 'Physical action ("phone flashlight over dusty boxes"), realistic patience limit ("four minutes"), and crisp bridge to site navigation.',
             },
             {
               tier: 'excellent',
-              label: 'Excellent — Crisp Micro-Story With Dialogue & Sharp Analogy',
-              copy: '"Do you carry cedar shoe trees?" I asked at the counter. The clerk pointed vaguely toward the back corner: "Check somewhere past seasonal." Thirty seconds later I was back in my car ordering online. When a website labels its main menu "Solutions," "Platform," and "Ecosystem," you are doing the exact same vague hand-wave—and visitors leave just as fast.',
+              label: 'Excellent ,  Crisp Micro-Story With Dialogue & Sharp Analogy',
+              copy: '"Do you carry cedar shoe trees?" I asked at the counter. The clerk pointed vaguely toward the back corner: "Check somewhere past seasonal." Thirty seconds later I was back in my car ordering online. When a website labels its main menu "Solutions," "Platform," and "Ecosystem," you are doing the exact same vague hand-wave, and visitors leave just as fast.',
               analysis:
                 'Dialogue opens immediately inside tension, one short spoken line ("Check somewhere past seasonal") nails the frustration, and the final analogy maps effortlessly onto vague SaaS nav bars.',
             },
@@ -675,9 +675,9 @@ export const module06: Module = {
           ],
           checklist: [
             'Circle abstract emotion labels ("frustrated", "overwhelmed") and replace at least one with a visible physical detail or action.',
-            'If using dialogue, cut throat-clearing ("Hey!", "How are you?")—keep only the revealing line.',
+            'If using dialogue, cut throat-clearing ("Hey!", "How are you?"), keep only the revealing line.',
             'Audit every metaphor: if you’ve read it 50 times online ("double-edged sword", "tip of the iceberg"), invent a fresh physical comparison.',
-            'Test every analogy for factual accuracy—does it clarify or distort?',
+            'Test every analogy for factual accuracy, does it clarify or distort?',
             'Keep micro-stories under 110 words when serving as hooks.',
           ],
         },
@@ -705,7 +705,7 @@ export const module06: Module = {
             'Before: abstract summary telling the reader customers dislike vague onboarding emails. After: 68-word micro-story with time anchor, spoken line, and crisp bridge.',
           context: 'Newsletter Opener',
           before: {
-            label: 'Before — Abstract Summary',
+            label: 'Before ,  Abstract Summary',
             content:
               'Many software companies send confusing welcome emails that overwhelm new users with too many links. When people feel confused, they stop using the product early.',
             notes: [
@@ -715,9 +715,9 @@ export const module06: Module = {
             ],
           },
           after: {
-            label: 'After — Micro-Story Craft (68 words)',
+            label: 'After ,  Micro-Story Craft (68 words)',
             content:
-              'Two minutes after signing up for a new calendar tool, I stared at a welcome email containing nine blue links, two webinar invites, and a 400-word founder note. "Which button actually connects my inbox?" I muttered, and closed the tab. New users don’t want a welcome tour of your whole house on the porch—they just want the front door key.',
+              'Two minutes after signing up for a new calendar tool, I stared at a welcome email containing nine blue links, two webinar invites, and a 400-word founder note. "Which button actually connects my inbox?" I muttered, and closed the tab. New users don’t want a welcome tour of your whole house on the porch, they just want the front door key.',
             notes: [
               'Time + physical anchor ("nine blue links", "stared")',
               'Single revealing line of dialogue',

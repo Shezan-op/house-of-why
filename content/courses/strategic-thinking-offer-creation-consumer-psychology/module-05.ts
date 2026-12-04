@@ -5,7 +5,7 @@ export const module05: Module = {
   moduleNumber: 5,
   title: 'Consumer Psychology Foundations',
   description:
-    'Understand how real people actually feel, pay attention, remember, and decide. Master human needs vs wants, Self-Determination Theory, cognitive load, mere exposure and associative memory, the affect heuristic, anticipated regret, and social identity—without reducing psychology to cheap manipulation.',
+    'Understand how real people actually feel, pay attention, remember, and decide. Master human needs vs wants, Self-Determination Theory, cognitive load, mere exposure and associative memory, the affect heuristic, anticipated regret, and social identity, without reducing psychology to cheap manipulation.',
   simulation: {
     id: 'sim-m5-consumer-detective',
     title: 'The Consumer Detective',
@@ -36,7 +36,7 @@ export const module05: Module = {
         id: 'sim-m5-stage-2',
         stageTitle: 'Stage 2: Intrinsic vs Extrinsic Motivation & Post-Purchase Abandonment',
         situation:
-          'Clue 2: Buyers who returned AlignPatch wrote: "It buzzed at me every time I slouched during Zoom calls and felt like a nagging parent—plus I kept forgetting to charge it."',
+          'Clue 2: Buyers who returned AlignPatch wrote: "It buzzed at me every time I slouched during Zoom calls and felt like a nagging parent, plus I kept forgetting to charge it."',
         prompt:
           'Explain why AlignPatch triggers post-purchase abandonment using Self-Determination Theory (Autonomy, Competence, Relatedness), Pain Avoidance, and Habit/Effort psychology.',
         selfCheckPoints: [
@@ -71,20 +71,20 @@ export const module05: Module = {
       objectives: [
         'Distinguish fundamental human needs from culturally shaped wants.',
         'Apply Self-Determination Theory (Autonomy, Competence, Relatedness) to buyer motivation and product adoption.',
-        'Map key motivational drivers—pain avoidance, pleasure seeking, security, status, belonging, convenience, control, and achievement—honestly.',
+        'Map key motivational drivers, pain avoidance, pleasure seeking, security, status, belonging, convenience, control, and achievement, honestly.',
       ],
       sections: [
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'People do not wake up wanting software subscriptions, coaching calls, or insulated water bottles. They wake up driven by underlying human needs and motives—relief from anxiety, feeling capable, staying safe, gaining convenience, protecting status, or belonging to a group.',
+            'People do not wake up wanting software subscriptions, coaching calls, or insulated water bottles. They wake up driven by underlying human needs and motives, relief from anxiety, feeling capable, staying safe, gaining convenience, protecting status, or belonging to a group.',
             'In this lesson, you will learn the crucial difference between needs and wants, intrinsic versus extrinsic motivation, and Self-Determination Theory (SDT), one of the strongest empirically grounded motivation frameworks in psychology.',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'When you design offers only around surface features ("12 templates + 4 calls"), you miss the deeper motivational engine pushing the customer toward action—or pulling them away. Worse, offers built solely on external pressure or hype often suffer high refunds and poor completion because buyers never felt autonomous ownership.',
+            'When you design offers only around surface features ("12 templates + 4 calls"), you miss the deeper motivational engine pushing the customer toward action, or pulling them away. Worse, offers built solely on external pressure or hype often suffer high refunds and poor completion because buyers never felt autonomous ownership.',
           ],
         },
         {
@@ -94,8 +94,8 @@ export const module05: Module = {
             'Needs vs Wants: Needs are underlying human states required for safety, health, belonging, autonomy, or progress; Wants are the specific products, brands, or experiences people choose to satisfy those needs (a student needs reliable transport, and wants a sleek e-scooter or used sedan).',
             'Intrinsic vs Extrinsic Motivation: Intrinsic motivation comes from doing something because it is personally meaningful, interesting, or satisfying; Extrinsic motivation comes from external rewards, deadlines, praise, or avoiding penalties.',
             'Pain Avoidance vs Pleasure Seeking: Moving away from threat, embarrassment, loss, or friction often triggers faster urgency than chasing abstract upside, though aspiration sustains long-term desire.',
-            'Core Commercial Motives: Identity, Belonging, Status, Security, Convenience, Control, and Achievement—each shapes how buyers judge value.',
-            'Self-Determination Theory (SDT, developed by Edward Deci and Richard Ryan): Empirical psychological theory identifying three basic psychological needs that fuel sustained motivation and wellbeing—Autonomy (feeling self-directed, not coerced), Competence (feeling capable and effective), and Relatedness (feeling connected to others).',
+            'Core Commercial Motives: Identity, Belonging, Status, Security, Convenience, Control, and Achievement, each shapes how buyers judge value.',
+            'Self-Determination Theory (SDT, developed by Edward Deci and Richard Ryan): Empirical psychological theory identifying three basic psychological needs that fuel sustained motivation and wellbeing, Autonomy (feeling self-directed, not coerced), Competence (feeling capable and effective), and Relatedness (feeling connected to others).',
           ],
         },
         {
@@ -108,7 +108,7 @@ export const module05: Module = {
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Pop marketing often quotes Maslow’s Hierarchy of Needs as a rigid step-by-step pyramid ("you must satisfy all physical needs before status"). Modern psychological research recognises that Maslow’s broad categories capture real human motives, yet people do NOT march strictly up a rigid ladder—someone struggling financially may still spend heavily on belonging or status.',
+            'Pop marketing often quotes Maslow’s Hierarchy of Needs as a rigid step-by-step pyramid ("you must satisfy all physical needs before status"). Modern psychological research recognises that Maslow’s broad categories capture real human motives, yet people do NOT march strictly up a rigid ladder, someone struggling financially may still spend heavily on belonging or status.',
             'Self-Determination Theory offers much stronger practical guidance for offer creators: never strip away the buyer’s sense of Autonomy with manipulative pressure, and engineer fast Competence milestones so they feel smart for choosing you.',
           ],
         },
@@ -228,7 +228,7 @@ export const module05: Module = {
               id: 'sdt-auto',
               code: 'A',
               label: 'Autonomy',
-              purpose: 'Buyers want to feel in control of choices, pace, and trade-offs—not pressured or trapped.',
+              purpose: 'Buyers want to feel in control of choices, pace, and trade-offs, not pressured or trapped.',
               promptQuestion: 'Where can we offer clear options and exit freedom instead of rigid lock-in?',
               example: 'Modular tiers, transparent cancellation, and adaptable implementation tracks.',
             },
@@ -319,7 +319,7 @@ export const module05: Module = {
           heading: '1. What are we learning?',
           paragraphs: [
             'Before anyone evaluates your logic or pricing, their brain filters out 99% of the noise around them. What gets through depends on selective attention, context, cognitive load (how hard something feels to process), and memory.',
-            'In this lesson, you will learn how perception shapes perceived value, quality, risk, and effort—and how memory determines whether buyers recognise and trust your offer when they are ready to act.',
+            'In this lesson, you will learn how perception shapes perceived value, quality, risk, and effort, and how memory determines whether buyers recognise and trust your offer when they are ready to act.',
           ],
         },
         {
@@ -335,10 +335,10 @@ export const module05: Module = {
             'Selective Attention & Perceptual Filtering: People notice stimuli tied to current goals, threats, or personal relevance while tuning out generic noise ("banner blindness").',
             'Selective Perception: People interpret new claims through existing beliefs and expectations.',
             'First Impressions, Priming, Framing & Context Effects: Early cues shape how subsequent details are interpreted; surrounding context alters perceived quality or fairness (a $4 coffee feels cheap in an airport and pricey at a gas station).',
-            'Perceived Value, Quality, Risk & Effort: Value is judged subjectively—clarity and presentation shape perceived quality, risk, and effort before actual use.',
+            'Perceived Value, Quality, Risk & Effort: Value is judged subjectively, clarity and presentation shape perceived quality, risk, and effort before actual use.',
             'Cognitive Load Theory (John Sweller): Working memory has strict capacity limits. Intrinsic load = inherent complexity of the topic; Extraneous load = unnecessary clutter, jargon, and confusing layout; Germane load = useful mental effort that builds understanding.',
             'Working vs Long-Term Memory; Recognition vs Recall: Working memory holds only a handful of chunks briefly; Recognition (spotting a familiar name/cue) is far easier than unprompted Recall.',
-            'Familiarity & Mere Exposure Effect (Robert Zajonc): Repeated neutral/positive exposure increases familiarity and fluency, often lifting liking—though overexposure or annoying ads reverse it.',
+            'Familiarity & Mere Exposure Effect (Robert Zajonc): Repeated neutral/positive exposure increases familiarity and fluency, often lifting liking, though overexposure or annoying ads reverse it.',
             'Associative & Emotional Memory; Learning & Reinforcement: Memory links brands/offers to feelings and cues; positive early reinforcement strengthens repeat habits.',
           ],
         },
@@ -346,13 +346,13 @@ export const module05: Module = {
           heading: '4. How it works',
           paragraphs: [
             'Information processing moves through a narrow bottleneck: Attention -> Working Memory (tiny capacity) -> Meaning/Perception -> Long-Term Associative Memory.',
-            'If a landing page or sales call dumps 18 features, 5 pricing footnotes, and vague buzzwords at once, working memory overflows (extraneous cognitive load). Buyers do not think "I need to study harder"—they feel a vague sense of friction and click away.',
+            'If a landing page or sales call dumps 18 features, 5 pricing footnotes, and vague buzzwords at once, working memory overflows (extraneous cognitive load). Buyers do not think "I need to study harder", they feel a vague sense of friction and click away.',
           ],
         },
         {
           heading: '5. Psychology and strategic thinking',
           paragraphs: [
-            'Psychologists refer to processing fluency: information that is easy to read, well-structured, and visually clear feels more trustworthy and less risky than dense, awkward text. Note the limit: priming effects in classic lab studies have mixed replication strength and are far weaker than pop books claim—so never rely on subtle "magic priming words." Focus instead on unmistakable clarity, honest context, and low extraneous load.',
+            'Psychologists refer to processing fluency: information that is easy to read, well-structured, and visually clear feels more trustworthy and less risky than dense, awkward text. Note the limit: priming effects in classic lab studies have mixed replication strength and are far weaker than pop books claim, so never rely on subtle "magic priming words." Focus instead on unmistakable clarity, honest context, and low extraneous load.',
           ],
         },
         {
@@ -408,12 +408,12 @@ export const module05: Module = {
               label: 'Average Application (Clean Words, Weak Context)',
               copy: '"Simple marketing analytics for growing teams. Includes dashboards, reports, and integrations. Plans start at $499/month."',
               analysis:
-                'Readable, yet fails selective attention—doesn’t anchor context or distinguish why it matters.',
+                'Readable, yet fails selective attention, doesn’t anchor context or distinguish why it matters.',
             },
             {
               tier: 'effective',
               label: 'Effective Application (Low Load + High Fluency + Clear Context)',
-              copy: '"See which ads actually bring profitable customers—in one 5-minute weekly view. Connect Shopify and Meta in 2 clicks. Flat $499/month, zero per-seat surprises."',
+              copy: '"See which ads actually bring profitable customers, in one 5-minute weekly view. Connect Shopify and Meta in 2 clicks. Flat $499/month, zero per-seat surprises."',
               analysis:
                 'Passes perceptual filtering with a concrete goal, chunks complexity, lowers perceived effort, and anchors clean simplicity.',
             },
@@ -431,7 +431,7 @@ export const module05: Module = {
           bullets: [
             'Showing off every technical detail to prove smartness, which actually spikes perceived effort.',
             'Over-relying on pop-science priming gimmicks instead of structural clarity.',
-            'Changing brand visuals, names, and core phrasing every quarter—destroying mere exposure and recognition memory.',
+            'Changing brand visuals, names, and core phrasing every quarter, destroying mere exposure and recognition memory.',
           ],
         },
         {
@@ -504,7 +504,7 @@ export const module05: Module = {
         },
         {
           id: 'kc-5-2-2',
-          question: 'Why is recognition easier for buyers than unprompted recall—and how should that shape brand consistency?',
+          question: 'Why is recognition easier for buyers than unprompted recall, and how should that shape brand consistency?',
           selfCheckHint: 'Think about keeping core positioning phrases and visual cues stable.',
         },
         {
@@ -562,7 +562,7 @@ export const module05: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Buyers rarely evaluate spreadsheets in an emotional vacuum. Emotions—hope, relief, anxiety, excitement, anticipated regret—guide what we pay attention to and what feels safe, while rational evaluation checks whether the move makes sense and can be defended to ourselves or a boss.',
+            'Buyers rarely evaluate spreadsheets in an emotional vacuum. Emotions, hope, relief, anxiety, excitement, anticipated regret, guide what we pay attention to and what feels safe, while rational evaluation checks whether the move makes sense and can be defended to ourselves or a boss.',
             'At the same time, humans are deeply social creatures: our self-image, peer group, status signals, and social proof quietly steer what feels normal, credible, or embarrassing.',
           ],
         },
@@ -576,11 +576,11 @@ export const module05: Module = {
           heading: '3. Core concepts',
           paragraphs: ['Explore the emotional and social landscape of buying:'],
           bullets: [
-            'Emotional Decision-Making & Rational Evaluation: Rather than an oversimplified war of "emotion vs logic," emotion often signals salience and risk (via the Affect Heuristic—judging value/risk by immediate gut feeling), while analytical thought justifies and stress-tests the choice.',
-            'Anticipated Regret: Fear of looking back after buying (or not buying) and wishing you had acted differently—one of the strongest brakes on high-stakes decisions.',
+            'Emotional Decision-Making & Rational Evaluation: Rather than an oversimplified war of "emotion vs logic," emotion often signals salience and risk (via the Affect Heuristic, judging value/risk by immediate gut feeling), while analytical thought justifies and stress-tests the choice.',
+            'Anticipated Regret: Fear of looking back after buying (or not buying) and wishing you had acted differently, one of the strongest brakes on high-stakes decisions.',
             'Fear, Anxiety, Hope, Excitement, Desire & Trust: Anxiety freezes action; hope and desire pull forward; trust lowers threat enough for evaluation to continue.',
             'Emotional Attachment & Ownership: Feeling personally invested in a custom configuration, plan, or identity community raises perceived value.',
-            'Social Identity, Self-Image & Aspirational Identity: People choose offers that match who they believe they are—or who they aspire to become—and reject offers that conflict with their tribe.',
+            'Social Identity, Self-Image & Aspirational Identity: People choose offers that match who they believe they are, or who they aspire to become, and reject offers that conflict with their tribe.',
             'Status Signalling, Social Comparison & In-Group/Out-Group Effects: Signals of competence, taste, or belonging matter as much in B2B software or professional education as in luxury goods.',
             'Core Social Influence Levers (as documented in social psychology, e.g., Robert Cialdini’s synthesis): Social Proof, Authority, Reciprocity, Commitment & Consistency, and Social Conformity.',
           ],
@@ -603,7 +603,7 @@ export const module05: Module = {
           heading: '6. Frameworks and models',
           paragraphs: [
             '1) Dual-Lens Buyer Alignment: Map every offer across Emotional/Identity Fit (What do they hope to feel? What regret do they fear? What identity does this reinforce?) AND Rational Justification (What numbers, deliverables, and proof defend the choice?).',
-            '2) The Relevant Social Proof Rule: Generic praise ("Great service! — John") carries weak weight; high-similarity proof ("How a 14-person clinic just like yours cut no-shows in 30 days") reduces social and performance risk.',
+            '2) The Relevant Social Proof Rule: Generic praise ("Great service! ,  John") carries weak weight; high-similarity proof ("How a 14-person clinic just like yours cut no-shows in 30 days") reduces social and performance risk.',
           ],
         },
         {
@@ -643,9 +643,9 @@ export const module05: Module = {
             {
               tier: 'incorrect',
               label: 'Incorrect Application (Fear-Mongering & Fake Authority)',
-              copy: '"Doctors are hiding this secret! Buy tonight before your competitors crush you—99% of businesses fail without our system!"',
+              copy: '"Doctors are hiding this secret! Buy tonight before your competitors crush you, 99% of businesses fail without our system!"',
               analysis:
-                'Fabricates panic, invents vague authority, and insults buyer intelligence—killing credibility among thoughtful customers.',
+                'Fabricates panic, invents vague authority, and insults buyer intelligence, killing credibility among thoughtful customers.',
             },
             {
               tier: 'average',
@@ -657,7 +657,7 @@ export const module05: Module = {
             {
               tier: 'effective',
               label: 'Effective Application (Identity + Regret Relief + Evidence)',
-              copy: '"Built for operations leads tired of chasing status updates across 4 spreadsheets. Start with one active project in 15 minutes—no company-wide migration required, backed by 3 audited client rollouts."',
+              copy: '"Built for operations leads tired of chasing status updates across 4 spreadsheets. Start with one active project in 15 minutes, no company-wide migration required, backed by 3 audited client rollouts."',
               analysis:
                 'Speaks directly to operational identity, removes anticipated regret of a messy rollout, and anchors in relevant proof.',
             },
@@ -666,7 +666,7 @@ export const module05: Module = {
         {
           heading: '9. Practical application',
           paragraphs: [
-            'For your next offer, interview or review notes to identify the buyer’s exact "Monday Morning Regret"—the fear keeping them hesitant—and the "Proud Peer Story"—how they want to explain this purchase to a colleague or partner.',
+            'For your next offer, interview or review notes to identify the buyer’s exact "Monday Morning Regret", the fear keeping them hesitant, and the "Proud Peer Story", how they want to explain this purchase to a colleague or partner.',
           ],
         },
         {
@@ -675,7 +675,7 @@ export const module05: Module = {
           bullets: [
             'Treating social proof as slapping 20 mismatched logos on a page instead of matching the buyer’s identity and risk profile.',
             'Manipulating anxiety instead of offering genuine clarity and protection.',
-            'Ignoring status and in-group norms—especially when asking professionals to adopt something that looks amateurish to peers.',
+            'Ignoring status and in-group norms, especially when asking professionals to adopt something that looks amateurish to peers.',
           ],
         },
         {
@@ -734,7 +734,7 @@ export const module05: Module = {
         {
           id: 'kc-5-3-2',
           question: 'How does Anticipated Regret affect a prospect even when they agree your product looks useful?',
-          selfCheckHint: 'Think about downside fears—wasting budget, failing implementation, or peer embarrassment.',
+          selfCheckHint: 'Think about downside fears, wasting budget, failing implementation, or peer embarrassment.',
         },
         {
           id: 'kc-5-3-3',

@@ -11,7 +11,7 @@ export const module10: Module = {
     title: 'The Retention & Newsletter Editor: Welcome-to-Launch Arc',
     personaRole: 'Editorial & Lifecycle Writer for an Independent Personal Finance App ("ClearLedger")',
     scenarioBrief:
-      'New subscribers sign up for a free weekly budgeting newsletter. Previously, the team blasted three aggressive "UPGRADE TO PRO NOW" emails in four days—causing immediate unsubscribes. Your job is to rebuild retention with genuine content-led value first, then a clean launch bridge.',
+      'New subscribers sign up for a free weekly budgeting newsletter. Previously, the team blasted three aggressive "UPGRADE TO PRO NOW" emails in four days, causing immediate unsubscribes. Your job is to rebuild retention with genuine content-led value first, then a clean launch bridge.',
     constraints: [
       'Write independently without AI.',
       'Do NOT invent fake user savings percentages.',
@@ -30,7 +30,7 @@ export const module10: Module = {
           'Does Email 1 set clear expectations and deliver immediate value without hard-selling?',
         ],
         debriefNote:
-          'Welcome emails get the highest opens of any lifecycle message—use that attention to orient the reader, deliver one immediate win, and invite a simple reply rather than pitching instantly. Story-based newsletters build ritual habit when every issue feels like a smart, candid friend in the inbox.',
+          'Welcome emails get the highest opens of any lifecycle message, use that attention to orient the reader, deliver one immediate win, and invite a simple reply rather than pitching instantly. Story-based newsletters build ritual habit when every issue feels like a smart, candid friend in the inbox.',
       },
       {
         id: 'sim-m10-s2',
@@ -55,7 +55,7 @@ export const module10: Module = {
       title: 'Newsletter Mastery: Editorial, Educational, Curated & Story-Based Formats + Subject & Preview Craft',
       estimatedMinutes: 40,
       objectives: [
-        'Write four distinct newsletter architectures—Editorial, Educational, Curated, and Story-Based—plus clean Promotional newsletters.',
+        'Write four distinct newsletter architectures, Editorial, Educational, Curated, and Story-Based, plus clean Promotional newsletters.',
         'Coordinate Subject Lines, Preview Text, Email Structure, Email Storytelling, and Single-Focus CTAs.',
         'Build an unmistakable voice that earns habitual opens without clickbait.',
       ],
@@ -63,7 +63,7 @@ export const module10: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Unlike social feeds governed by unpredictable algorithms, an email newsletter lands inside a private, crowded inbox by explicit permission. In this lesson, we master newsletter craft across five core formats—editorial, educational, curated, story-based, and promotional newsletters—alongside email storytelling, clean email structure, subject lines, preview text, and focused email CTAs.',
+            'Unlike social feeds governed by unpredictable algorithms, an email newsletter lands inside a private, crowded inbox by explicit permission. In this lesson, we master newsletter craft across five core formats, editorial, educational, curated, story-based, and promotional newsletters, alongside email storytelling, clean email structure, subject lines, preview text, and focused email CTAs.',
           ],
         },
         {
@@ -80,7 +80,7 @@ export const module10: Module = {
           bullets: [
             'Editorial Newsletter: One strong point-of-view essay unpacking an industry shift, trade-off, or cultural observation.',
             'Educational Newsletter: One tactical skill, breakdown, or step-by-step teardown readers can apply immediately.',
-            'Curated Newsletter: Hand-picked external links or readings—valuable ONLY when your sharp annotation explains WHY each link matters and what to skip.',
+            'Curated Newsletter: Hand-picked external links or readings, valuable ONLY when your sharp annotation explains WHY each link matters and what to skip.',
             'Story-Based Newsletter: Opens with an honest micro-story or client moment (3–6 lines), pivots to a broader principle, and ends with a takeaway or light link.',
             'Promotional Newsletter: Connects timely reader need or story directly to one clear offer without hiding that it is an invitation.',
           ],
@@ -88,7 +88,7 @@ export const module10: Module = {
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Inbox decisions happen in under two seconds using three cues: Sender Name ("Real person or trusted publication" beats "noreply@"), Subject Line (relevance + mild curiosity without tricks), and Preview Text (the 40–90 character second line that completes—never echoes—the subject line).',
+            'Inbox decisions happen in under two seconds using three cues: Sender Name ("Real person or trusted publication" beats "noreply@"), Subject Line (relevance + mild curiosity without tricks), and Preview Text (the 40–90 character second line that completes, never echoes, the subject line).',
             'Inside the email, intimacy wins: writing to one smart person ("you") rather than addressing a stadium ("Hey everyone / Dear subscribers!") transforms tone immediately.',
           ],
         },
@@ -112,7 +112,7 @@ export const module10: Module = {
             {
               tier: 'bad',
               label: 'Bad Example (Broadcast Corporate Blast + Wasted Preview)',
-              copy: 'Subject: Newsletter Issue #22 — Marketing Tips! | Preview: View this email in your browser. Unsubscribe.\nDear Subscribers, Happy Thursday! In this month’s edition, we want to share several thoughts on the importance of testimonials for growing your brand...',
+              copy: 'Subject: Newsletter Issue #22 ,  Marketing Tips! | Preview: View this email in your browser. Unsubscribe.\nDear Subscribers, Happy Thursday! In this month’s edition, we want to share several thoughts on the importance of testimonials for growing your brand...',
               analysis:
                 'Generic subject line, wasted preview text showing raw footer links, impersonal "Dear Subscribers", and sleepy preamble.',
             },
@@ -126,14 +126,14 @@ export const module10: Module = {
             {
               tier: 'good',
               label: 'Good Example (Strong Subject-Preview Relay + Concrete Contrast)',
-              copy: 'Subject: "Great service!" is a wasted quote | Preview: Ask these 2 specific questions instead.\nHi Alex,\nLast week I reviewed a consulting homepage featuring six five-star quotes—and every single one said some version of "Sarah was awesome to work with!" Nice for ego, invisible for buyers wondering whether Sarah can fix messy ERP migrations. Next time a project wraps, replace "Can you write us a testimonial?" with...',
+              copy: 'Subject: "Great service!" is a wasted quote | Preview: Ask these 2 specific questions instead.\nHi Alex,\nLast week I reviewed a consulting homepage featuring six five-star quotes, and every single one said some version of "Sarah was awesome to work with!" Nice for ego, invisible for buyers wondering whether Sarah can fix messy ERP migrations. Next time a project wraps, replace "Can you write us a testimonial?" with...',
               analysis:
                 'Subject and preview work together smoothly; concrete contrast exposes why polite quotes fail.',
             },
             {
               tier: 'excellent',
               label: 'Excellent Example (Story-Led Intimacy + Sharp Principle + Clean CTA)',
-              copy: 'Subject: The "awesome to work with" trap | Preview: Why polite praise hides your best proof (3-min read)\nHi Alex,\nYesterday I caught myself smiling at a glowing client email—"You guys made this painless!"—before realising I had zero clue what made them recommend us if a sceptical CFO asked.\n\nPolite praise feels warm yet converts nobody, because prospects do not fear you are rude; they fear spending $15,000 on the wrong strategy.\n\nInstead of asking for a testimonial, send two 30-second voice-note prompts right after launch:\n1. "What almost stopped you from reaching out back in March?"\n2. "What changed in week two after we shipped?"\n\nThose two answers write your next homepage proof block for you.\n\nReply with your sharpest client quote—or grab our 5-question Proof Interview sheet here.',
+              copy: 'Subject: The "awesome to work with" trap | Preview: Why polite praise hides your best proof (3-min read)\nHi Alex,\nYesterday I caught myself smiling at a glowing client email, "You guys made this painless!", before realising I had zero clue what made them recommend us if a sceptical CFO asked.\n\nPolite praise feels warm yet converts nobody, because prospects do not fear you are rude; they fear spending $15,000 on the wrong strategy.\n\nInstead of asking for a testimonial, send two 30-second voice-note prompts right after launch:\n1. "What almost stopped you from reaching out back in March?"\n2. "What changed in week two after we shipped?"\n\nThose two answers write your next homepage proof block for you.\n\nReply with your sharpest client quote, or grab our 5-question Proof Interview sheet here.',
               analysis:
                 'Intimate first-person candour, sharp Subject-Preview pairing, psychological insight ("they fear spending $15,000 on the wrong strategy"), actionable prompts, and dual low-friction closing options.',
             },
@@ -155,7 +155,7 @@ export const module10: Module = {
               context: 'Editorial Founder Essay',
               situation: 'An independent design studio nurturing warm retainers.',
               application:
-                'Publish a bi-weekly 400-word reflection on one real creative trade-off—zero hard pitches, just a subtle P.S. noting Q3 booking availability.',
+                'Publish a bi-weekly 400-word reflection on one real creative trade-off, zero hard pitches, just a subtle P.S. noting Q3 booking availability.',
             },
             {
               context: 'Educational Series Newsletter',
@@ -199,7 +199,7 @@ export const module10: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Great newsletters feel like an anticipated letter from a sharp colleague—not an automated blast. Pair honest Subject-Preview relays with one clear format, speak directly to one reader, and deliver value worth bookmarking every single issue.',
+            'Great newsletters feel like an anticipated letter from a sharp colleague, not an automated blast. Pair honest Subject-Preview relays with one clear format, speak directly to one reader, and deliver value worth bookmarking every single issue.',
           ],
         },
       ],
@@ -218,7 +218,7 @@ export const module10: Module = {
               id: 'nl1',
               text: 'Yesterday I caught myself smiling at a glowing client email before realising I had zero clue what made them pick us.',
               annotationLabel: 'Intimate 1-Line Opener',
-              explanation: 'Drops straight into honest human recognition—no "Happy Tuesday!"',
+              explanation: 'Drops straight into honest human recognition, no "Happy Tuesday!"',
               highlight: true,
             },
             {
@@ -235,7 +235,7 @@ export const module10: Module = {
             },
             {
               id: 'nl4',
-              text: '\n\nReply with your sharpest quote—or grab our 5-question Proof Sheet.',
+              text: '\n\nReply with your sharpest quote, or grab our 5-question Proof Sheet.',
               annotationLabel: 'Single-Path Close',
               explanation: 'Invites personal reply or clean single resource click.',
               highlight: true,
@@ -273,7 +273,7 @@ export const module10: Module = {
           question:
             'How should Preview Text relate to the Subject Line inside an inbox?',
           selfCheckHint:
-            'Preview Text should extend, sharpen, or add concrete payoff to the Subject Line—never repeat the Subject word-for-word or show raw "View in browser" template text.',
+            'Preview Text should extend, sharpen, or add concrete payoff to the Subject Line, never repeat the Subject word-for-word or show raw "View in browser" template text.',
         },
         {
           id: 'kc-10-1-2',
@@ -330,7 +330,7 @@ export const module10: Module = {
       title: 'Content-Led vs. Sales-Led Emails & Lifecycle Sequences: Welcome, Nurture, Launch, Retention & Re-Engagement',
       estimatedMinutes: 40,
       objectives: [
-        'Distinguish content-led relationship emails from sales-led conversion emails—and orchestrate both across a subscriber lifecycle.',
+        'Distinguish content-led relationship emails from sales-led conversion emails, and orchestrate both across a subscriber lifecycle.',
         'Structure Welcome, Nurture, Product Announcement, Launch, Sales Sequence, Retention, and Re-Engagement emails.',
         'Briefly connect newsletter/lifecycle retention back to Course 1’s cold outreach & deliverability foundations without redundant overlap.',
       ],
@@ -338,35 +338,35 @@ export const module10: Module = {
         {
           heading: '1. What are we learning?',
           paragraphs: [
-            'Single standalone newsletters build habit; coordinated lifecycle sequences guide subscribers from day-one curiosity to purchase, long-term retention, and win-back. In this lesson, we examine welcome emails, nurture emails, product announcements, launch campaigns, sales sequences, retention campaigns, and re-engagement campaigns—focusing sharply on the strategic balance between content-led emails and sales-led emails.',
+            'Single standalone newsletters build habit; coordinated lifecycle sequences guide subscribers from day-one curiosity to purchase, long-term retention, and win-back. In this lesson, we examine welcome emails, nurture emails, product announcements, launch campaigns, sales sequences, retention campaigns, and re-engagement campaigns, focusing sharply on the strategic balance between content-led emails and sales-led emails.',
             '(Cross-reference: Cold B2B email outreach, prospect personalisation, and technical SPF/DKIM/DMARC deliverability mechanics are covered in full inside Course 1, *DM and Email Writing Mastery*; here we focus on permission-based marketing, content-led retention, and launch copywriting.)',
           ],
         },
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Sending only content-led essays with zero offers leaves aligned subscribers unaware of how you can help them further—and hurts revenue. Conversely, sending only sales-led discount blasts burns out open rates and triggers spam complaints. Orchestrating the rhythm between educating and inviting sustains both revenue and trust.',
+            'Sending only content-led essays with zero offers leaves aligned subscribers unaware of how you can help them further, and hurts revenue. Conversely, sending only sales-led discount blasts burns out open rates and triggers spam complaints. Orchestrating the rhythm between educating and inviting sustains both revenue and trust.',
           ],
         },
         {
           heading: '3. How does it work?',
           paragraphs: [
-            'Content-led emails prioritise reader insight, story, or practical utility first—measuring success by replies, saves, and steady open habits, with soft contextual links. Sales-led emails focus squarely on one offer, addressing objections, proof, deliverables, and clear deadlines—measuring success by clicks and purchases.',
+            'Content-led emails prioritise reader insight, story, or practical utility first, measuring success by replies, saves, and steady open habits, with soft contextual links. Sales-led emails focus squarely on one offer, addressing objections, proof, deliverables, and clear deadlines, measuring success by clicks and purchases.',
             'Across the subscriber lifecycle, each sequence plays a distinct handoff role:',
           ],
           bullets: [
             'Welcome Sequence (Days 0–7): Deliver promised lead magnet immediately -> set tone & frequency -> share best starting resources -> invite a 1-line reply telling you what they need.',
             'Nurture Emails: Ongoing mix of educational stories, case breakdowns, and myth-busting that warms problem-aware subscribers into solution-aware confidence.',
-            'Product Announcements: Focus on what users can DO now—not internal engineering pride ("New v2.4 release!").',
+            'Product Announcements: Focus on what users can DO now, not internal engineering pride ("New v2.4 release!").',
             'Launch & Sales Sequences: Escalate clarity cleanly across 4–6 emails: (1) Big Idea / Problem Shift, (2) Mechanism & Deliverables, (3) Customer Proof / Case Study, (4) Objection & FAQ Sweep, (5) Honest Final-Hours Reminder.',
             'Retention Emails: Onboarding milestones, check-ins before renewal, celebrating real usage wins so buyers feel smart staying.',
-            'Re-Engagement Campaigns: Honest, respectful check-in to quiet subscribers ("Still want weekly writing breakdowns? Click once to stay—otherwise we’ll tidy your inbox automatically").',
+            'Re-Engagement Campaigns: Honest, respectful check-in to quiet subscribers ("Still want weekly writing breakdowns? Click once to stay, otherwise we’ll tidy your inbox automatically").',
           ],
         },
         {
           heading: '4. Psychology and thinking behind it',
           paragraphs: [
-            'Permission and predictability govern inbox psychology. Welcome emails catch subscribers at peak curiosity—consistent delivery builds familiarity (mere exposure), while transparent re-engagement respects attention rather than guilt-tripping ("Are you breaking up with us? 😢").',
+            'Permission and predictability govern inbox psychology. Welcome emails catch subscribers at peak curiosity, consistent delivery builds familiarity (mere exposure), while transparent re-engagement respects attention rather than guilt-tripping ("Are you breaking up with us? 😢").',
           ],
         },
         {
@@ -377,7 +377,7 @@ export const module10: Module = {
           bullets: [
             'Content-to-Sales Rhythm: Keep steady evergreen sequences heavily content-led (teaching, stories, proof) so dedicated sales-led launch windows feel earned rather than exhausting.',
             'Product Announcement Formula: [What changed] -> [Exact user headache removed] -> [30-second how-to] -> [Direct try-it link].',
-            'Clean Sunset Rule: Always give quiet subscribers an effortless one-click stay/leave choice—protecting sender reputation.',
+            'Clean Sunset Rule: Always give quiet subscribers an effortless one-click stay/leave choice, protecting sender reputation.',
           ],
         },
         {
@@ -403,14 +403,14 @@ export const module10: Module = {
             {
               tier: 'good',
               label: 'Good Example (Sales-Led Objection Email With Calm Honesty)',
-              copy: 'Subject: "What if I fall behind in week two?"\nHi Sam, Several subscribers emailed asking how many hours a week the cohort really takes. Plan on 3 focused hours weekly—two 25-minute lessons plus one real writing drill. If a client emergency hits, recordings stay available and you can submit late work inside the catch-up thread. Enrollment closes Friday at 6 PM so feedback groups stay small. See full syllabus & join here.',
+              copy: 'Subject: "What if I fall behind in week two?"\nHi Sam, Several subscribers emailed asking how many hours a week the cohort really takes. Plan on 3 focused hours weekly, two 25-minute lessons plus one real writing drill. If a client emergency hits, recordings stay available and you can submit late work inside the catch-up thread. Enrollment closes Friday at 6 PM so feedback groups stay small. See full syllabus & join here.',
               analysis:
                 'Directly names and solves the real time-anxiety objection with honest numbers and clear boundaries.',
             },
             {
               tier: 'excellent',
               label: 'Excellent Example (Content-Led Value Inside a Sales-Led Launch Email)',
-              copy: 'Subject: How to finish a 3-hour week when work explodes\nHi Sam,\nHalf the writers thinking about joining Friday’s cohort told me the same quiet worry: "I start courses strong on Monday and get buried by client emails on Wednesday."\n\nHere is a habit we teach on Day 1—even if you never enroll: block two 45-minute "offline draft mornings" before opening Slack, and treat perfectionism as a Friday-afternoon edit task.\n\nInside the cohort, we built the schedule specifically around working adults—short plain-English lessons, one focused weekly rewrite, and detailed written critiques rather than 3-hour mandatory Zoom marathons. Doors close Friday at 6 PM so we can lock small review pods. If this fits your next six weeks, grab your seat here—or hit reply if you want an honest gut-check on whether the timing makes sense.',
+              copy: 'Subject: How to finish a 3-hour week when work explodes\nHi Sam,\nHalf the writers thinking about joining Friday’s cohort told me the same quiet worry: "I start courses strong on Monday and get buried by client emails on Wednesday."\n\nHere is a habit we teach on Day 1, even if you never enroll: block two 45-minute "offline draft mornings" before opening Slack, and treat perfectionism as a Friday-afternoon edit task.\n\nInside the cohort, we built the schedule specifically around working adults, short plain-English lessons, one focused weekly rewrite, and detailed written critiques rather than 3-hour mandatory Zoom marathons. Doors close Friday at 6 PM so we can lock small review pods. If this fits your next six weeks, grab your seat here, or hit reply if you want an honest gut-check on whether the timing makes sense.',
               analysis:
                 'Delivers genuinely useful content even to non-buyers (earning open goodwill), dismantles the exact time/Zoom objection, uses real capacity urgency ("small review pods"), and invites an honest 1-on-1 gut-check.',
             },
@@ -426,19 +426,19 @@ export const module10: Module = {
               context: 'SaaS Product Announcement',
               situation: 'Shipping keyboard shortcuts and bulk CSV tagging.',
               application:
-                'Skip "Exciting Q3 Update!"—lead with "Tag 200 client records in 15 seconds" + 3-bullet workflow + 20s GIF/link.',
+                'Skip "Exciting Q3 Update!", lead with "Tag 200 client records in 15 seconds" + 3-bullet workflow + 20s GIF/link.',
             },
             {
               context: 'Annual Retention Email',
               situation: 'Sent 14 days before an annual software renewal.',
               application:
-                'Remind subscribers transparently of upcoming renewal date/amount, highlight 2 underused features saving time, and link cleanly to billing settings—earning trust and lowering chargebacks.',
+                'Remind subscribers transparently of upcoming renewal date/amount, highlight 2 underused features saving time, and link cleanly to billing settings, earning trust and lowering chargebacks.',
             },
             {
               context: 'Re-Engagement Campaign',
               situation: 'Subscribers quiet for 120 days.',
               application:
-                'Send a warm, plain-text note with 2 best recent guides and a clear 1-click "Keep me subscribed" button—zero manipulative sad-puppy clichés.',
+                'Send a warm, plain-text note with 2 best recent guides and a clear 1-click "Keep me subscribed" button, zero manipulative sad-puppy clichés.',
             },
           ],
         },
@@ -461,7 +461,7 @@ export const module10: Module = {
           ],
           checklist: [
             'Classify each email upfront: Content-Led (educate/story/build habit) or Sales-Led (offer/proof/objection/close).',
-            'Assign one distinct job to each slot in the sequence—never send two consecutive emails repeating the same pitch.',
+            'Assign one distinct job to each slot in the sequence, never send two consecutive emails repeating the same pitch.',
             'Write Product Announcements around user capability unlocked, not internal code shipped.',
             'Include at least one dedicated Objection/FAQ email in every launch sequence.',
             'Keep Re-Engagement and Renewal reminders strictly transparent and respectful.',
@@ -476,7 +476,7 @@ export const module10: Module = {
         {
           heading: '11. Lesson takeaway',
           paragraphs: [
-            'Content-led emails build the trust reservoir; sales-led emails invite aligned readers across the bridge clearly and honestly. Sequence welcome, nurture, announcement, launch, retention, and re-engagement messages with respect for subscriber attention—and every click stays earned.',
+            'Content-led emails build the trust reservoir; sales-led emails invite aligned readers across the bridge clearly and honestly. Sequence welcome, nurture, announcement, launch, retention, and re-engagement messages with respect for subscriber attention, and every click stays earned.',
           ],
         },
       ],
@@ -564,7 +564,7 @@ export const module10: Module = {
           question:
             'In a 5-email Launch Sequence, why should every email tackle a different persuasion angle rather than repeating "Doors close soon"?',
           selfCheckHint:
-            'Different buyers stall at different barriers—some need the Big Idea, some need proof, and some need time/migration objections answered before urgency matters.',
+            'Different buyers stall at different barriers, some need the Big Idea, some need proof, and some need time/migration objections answered before urgency matters.',
         },
         {
           id: 'kc-10-2-3',
