@@ -3,6 +3,7 @@ import { Link, useRouterState } from '@tanstack/react-router';
 import { BookOpen, LayoutDashboard, LogOut, Menu, Search, User, X } from 'lucide-react';
 import { useAuth } from '@/features/auth/AuthContext';
 import { CommandPalette } from '@/components/ui/CommandPalette';
+import { ShortcutsHelpModal } from '@/components/ui/ShortcutsHelpModal';
 import { Drawer } from '@/components/ui/Drawer';
 import { Footer } from '@/components/layout/Footer';
 
@@ -168,6 +169,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </main>
       <Footer />
       <CommandPalette />
+      <ShortcutsHelpModal />
     </div>
   );
 }
