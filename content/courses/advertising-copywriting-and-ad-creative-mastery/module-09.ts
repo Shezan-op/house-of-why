@@ -13,7 +13,7 @@ export const module09: Module = {
     scenarioBrief:
       'You are writing cold ads for two wildly different clients in one day: (Client A) a local dental & Invisalign clinic in Austin targeting adults nervous about cost and pain; (Client B) a B2B DevOps/cloud-security consulting agency selling $6,000/month retainers to Series A–B CTOs.',
     constraints: [
-      'Client A (Healthcare/Local) must stay strictly compliant—no guaranteed medical outcomes, no "you have ugly teeth" personal-attribute callouts.',
+      'Client A (Healthcare/Local) must stay strictly compliant, no guaranteed medical outcomes, no "you have ugly teeth" personal-attribute callouts.',
       'Client B (B2B Tech Services) must avoid vague hype and address buying-committee risk, speed, and ROI logic.',
       'Deliver complete Hook + Body + Headline + CTA for both.',
     ],
@@ -44,7 +44,7 @@ export const module09: Module = {
           'Is the CTA an easy first step (architecture audit / teardown) rather than "Buy $6k retainer now"?',
         ],
         debriefNote:
-          'High-ticket B2B copy sells de-risked operational competence and earns a diagnostic conversation—not an impulse checkout.',
+          'High-ticket B2B copy sells de-risked operational competence and earns a diagnostic conversation, not an impulse checkout.',
       },
     ],
   },
@@ -88,7 +88,7 @@ export const module09: Module = {
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'Perceived risk shifts dramatically by category: physical goods carry low-to-moderate financial risk (solved by demos and guarantees), whereas healthcare touches bodily vulnerability and education touches time/career hope—requiring higher trust signals and calmer proof.',
+            'Perceived risk shifts dramatically by category: physical goods carry low-to-moderate financial risk (solved by demos and guarantees), whereas healthcare touches bodily vulnerability and education touches time/career hope, requiring higher trust signals and calmer proof.',
           ],
         },
         {
@@ -98,7 +98,7 @@ export const module09: Module = {
           ],
           bullets: [
             'E-Commerce: Sensory relief + visual demo + frictionless trial/shipping.',
-            'Healthcare: Focus on desired comfort or clinic process ("3D gentle scan, transparent quote")—never "Do YOU suffer from [condition]?"',
+            'Healthcare: Focus on desired comfort or clinic process ("3D gentle scan, transparent quote"), never "Do YOU suffer from [condition]?"',
             'Education: Concrete before/after capability ("Build 3 deployable APIs") + honest time requirement.',
             'Local: City/neighborhood name in line 1 + specific local landmark/convenience + clear booking offer.',
             'Personal Brand: Sharp contrarian observation or candid lesson -> invite into newsletter, workshop, or offer.',
@@ -120,7 +120,7 @@ export const module09: Module = {
             {
               tier: 'good',
               label: 'Good Example (Compliant, Local & Calm)',
-              copy: 'Clearer skin starts with knowing what’s actually triggering stubborn breakouts. Board-certified dermatologists at ClearDerm Austin offer 20-minute skin diagnostics with tailored routines and upfront visit pricing—no surprise lab bills. Evening slots open this week in South Congress.',
+              copy: 'Clearer skin starts with knowing what’s actually triggering stubborn breakouts. Board-certified dermatologists at ClearDerm Austin offer 20-minute skin diagnostics with tailored routines and upfront visit pricing, no surprise lab bills. Evening slots open this week in South Congress.',
               analysis:
                 'Speaks objectively about the diagnostic process, avoids "you/your" health shaming, builds local Austin specificity, and removes pricing fear.',
             },
@@ -135,7 +135,7 @@ export const module09: Module = {
             {
               context: 'E-Commerce Footwear vs. Local Auto Detailing',
               situation:
-                'E-Commerce focuses on tactile material + risk reversal ("Water-repellent knit upper + 30-day wear-outside trial"). Local detailing focuses on geography + convenience ("Mobile interior detailing at your driveway anywhere in North Seattle—done in 90 minutes while you work from home").',
+                'E-Commerce focuses on tactile material + risk reversal ("Water-repellent knit upper + 30-day wear-outside trial"). Local detailing focuses on geography + convenience ("Mobile interior detailing at your driveway anywhere in North Seattle, done in 90 minutes while you work from home").',
               application:
                 'Local ads sell saved driving time and neighborhood trust; e-commerce sells product feel and return safety.',
             },
@@ -365,7 +365,7 @@ export const module09: Module = {
             {
               tier: 'good',
               label: 'Good Example (Sharp Productised B2B Offer)',
-              copy: 'SaaS founders: getting trial sign-ups who drop off before activating? I redesign your 5-step onboarding flow in 10 business days—fixed $2,400 sprint, Figma-ready for your engineers, zero hourly billing surprises. Review 3 before/after onboarding breakdowns before booking.',
+              copy: 'SaaS founders: getting trial sign-ups who drop off before activating? I redesign your 5-step onboarding flow in 10 business days, fixed $2,400 sprint, Figma-ready for your engineers, zero hourly billing surprises. Review 3 before/after onboarding breakdowns before booking.',
               analysis:
                 'Calls out an exact SaaS revenue leak, states fixed scope/timeline/price upfront, removes hourly-billing fear, and offers proof before a call.',
             },
@@ -380,7 +380,7 @@ export const module09: Module = {
             {
               context: 'B2C Solo Planner vs. B2B Team Workflow SaaS',
               situation:
-                'B2C sells personal peace of mind ("Finish work by 5:30 PM without carrying mental to-do lists into dinner"). B2B sells cross-team accountability and risk reduction ("See which client deliverables are blocked before Friday’s status call—SOC-2 compliant with SSO included").',
+                'B2C sells personal peace of mind ("Finish work by 5:30 PM without carrying mental to-do lists into dinner"). B2B sells cross-team accountability and risk reduction ("See which client deliverables are blocked before Friday’s status call, SOC-2 compliant with SSO included").',
               application:
                 'B2C speaks to individual relief; B2B speaks to team visibility, security compliance, and manager reputation.',
             },
@@ -454,7 +454,7 @@ export const module09: Module = {
           },
           after: {
             label: 'Concrete Scope & Diagnostic CTA',
-            content: 'B2B SaaS teams spending $15k+/month on LinkedIn Ads with flat demo volume: we rebuild your landing-page message match and qualification sequence in 21 days—month-to-month, no annual lock-in. Request a 5-minute Loom teardown of your current funnel.',
+            content: 'B2B SaaS teams spending $15k+/month on LinkedIn Ads with flat demo volume: we rebuild your landing-page message match and qualification sequence in 21 days, month-to-month, no annual lock-in. Request a 5-minute Loom teardown of your current funnel.',
             notes: ['Filters by exact spend and stage', 'States timeline, terms, and zero-pressure diagnostic CTA'],
           },
         },

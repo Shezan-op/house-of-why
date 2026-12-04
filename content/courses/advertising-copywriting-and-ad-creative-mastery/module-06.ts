@@ -5,7 +5,7 @@ export const module06: Module = {
   moduleNumber: 6,
   title: 'Applied Ad Copywriting Frameworks',
   description:
-    'Apply proven advertising copy structures—AIDA, PAS, BAB, FAB, 4Ps, 4Us, QUEST, PASTOR, Problem-Solution-Proof, and Story-Solution-Offer—knowing exactly when to deploy each without robotic templates.',
+    'Apply proven advertising copy structures, AIDA, PAS, BAB, FAB, 4Ps, 4Us, QUEST, PASTOR, Problem-Solution-Proof, and Story-Solution-Offer, knowing exactly when to deploy each without robotic templates.',
   simulation: {
     id: 'sim-ad-m06',
     title: 'Framework Selection & Execution Under Brief Constraints',
@@ -13,7 +13,7 @@ export const module06: Module = {
     scenarioBrief:
       'Your creative director gives you three separate ad briefs in one afternoon: (Brief 1) Cold feed ad for a migraine-relief cold cap targeting exhausted desk workers; (Brief 2) Bold headline + short promo for a 48-hour SaaS launch discount; (Brief 3) Warm long-form ad for a $1,200 career-coaching cohort.',
     constraints: [
-      'Pick a different primary framework for each brief—and justify why.',
+      'Pick a different primary framework for each brief, and justify why.',
       'Do not include robotic bracket labels inside the final consumer-facing copy.',
       'Keep every ad natural, human, and free of AI clichés.',
     ],
@@ -45,7 +45,7 @@ export const module06: Module = {
           'Does Brief 3 address transformation and proof before asking for a high-ticket step?',
         ],
         debriefNote:
-          'When a framework is executed well, another marketer can dissect it—but a buyer simply feels understood.',
+          'When a framework is executed well, another marketer can dissect it, but a buyer simply feels understood.',
       },
     ],
   },
@@ -88,7 +88,7 @@ export const module06: Module = {
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'PAS leverages loss aversion by sharpening the cost of doing nothing. BAB leverages mental simulation—letting the buyer contrast their current frustration with a vivid improved state.',
+            'PAS leverages loss aversion by sharpening the cost of doing nothing. BAB leverages mental simulation, letting the buyer contrast their current frustration with a vivid improved state.',
             'AIDA mirrors natural attention progression, while FAB satisfies rational feature-checking before closing with emotional payoff.',
           ],
         },
@@ -120,7 +120,7 @@ export const module06: Module = {
             {
               tier: 'good',
               label: 'Good Example (Natural, Grounded PAS)',
-              copy: 'Six straight hours of video calls leave your legs stiff and your brain foggy by 3 PM. Yet finding an hour for the gym after work rarely happens. Slide StepLite under your desk during status meetings—quiet enough for open mics, slim enough to tuck under the sofa afterward.',
+              copy: 'Six straight hours of video calls leave your legs stiff and your brain foggy by 3 PM. Yet finding an hour for the gym after work rarely happens. Slide StepLite under your desk during status meetings, quiet enough for open mics, slim enough to tuck under the sofa afterward.',
               analysis:
                 'Follows Problem (3 PM stiffness) -> Agitate (no time after work) -> Solution (quiet walking pad + easy storage) with calm, believable detail.',
             },
@@ -217,7 +217,7 @@ export const module06: Module = {
               summary: 'Leads with bitter hotel/airport coffee frustration.',
               outputTitle: 'PAS Execution',
               outputBody:
-                'Paying $7 for burnt airport coffee just to survive a morning trip gets old fast—especially when hotel pods taste like warm cardboard. Brew real 18-bar crema from ground beans anywhere in 90 seconds with PressGo.',
+                'Paying $7 for burnt airport coffee just to survive a morning trip gets old fast, especially when hotel pods taste like warm cardboard. Brew real 18-bar crema from ground beans anywhere in 90 seconds with PressGo.',
               breakdown: [
                 { label: 'Problem', detail: '$7 burnt airport coffee' },
                 { label: 'Agitate', detail: 'Cardboard hotel pods on every trip' },
@@ -245,7 +245,7 @@ export const module06: Module = {
               summary: 'Translates 18-bar pressure & USB-C heating into benefits.',
               outputTitle: 'FAB Execution',
               outputBody:
-                'A self-heating 18-bar pump (Feature) means you don’t need a kettle or stove (Advantage)—just fresh café-strength espresso in your backpack on flights, road trips, or early shoots (Benefit).',
+                'A self-heating 18-bar pump (Feature) means you don’t need a kettle or stove (Advantage), just fresh café-strength espresso in your backpack on flights, road trips, or early shoots (Benefit).',
               breakdown: [
                 { label: 'Feature', detail: 'Self-heating 18-bar pump' },
                 { label: 'Advantage', detail: 'No kettle or stove needed' },
@@ -260,7 +260,7 @@ export const module06: Module = {
         id: 'assign-ad-6-1',
         title: 'PAS vs. BAB vs. FAB Execution Drill',
         instructions:
-          'Choose one product (e.g., an anti-glare monitor light bar, automated expense tracker, or dog-hair vacuum attachment). Write 3 separate short ads (45–75 words each): one using PAS, one using BAB (Before-After-Bridge), and one using FAB. Do not include labels inside the ad copy itself—make each read like a finished live ad.',
+          'Choose one product (e.g., an anti-glare monitor light bar, automated expense tracker, or dog-hair vacuum attachment). Write 3 separate short ads (45–75 words each): one using PAS, one using BAB (Before-After-Bridge), and one using FAB. Do not include labels inside the ad copy itself, make each read like a finished live ad.',
         deliverables: [
           'PAS ad (45–75 words, complete with headline & CTA)',
           'BAB ad (45–75 words, complete with headline & CTA)',
@@ -442,7 +442,7 @@ export const module06: Module = {
           segments: [
             {
               id: 'p1',
-              text: 'Imagine pouring cold tap water that tastes crisp and clean—without hauling heavy plastic packs up the stairs every week.',
+              text: 'Imagine pouring cold tap water that tastes crisp and clean, without hauling heavy plastic packs up the stairs every week.',
               annotationLabel: 'Picture',
               explanation: 'Paints an immediate sensory scene + effortless relief.',
             },
@@ -528,13 +528,13 @@ export const module06: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Modern social users hate long windups. Problem-Solution-Proof gives skeptical buyers what they want in three tight beats—without wasting space on fluff. Story-Solution-Offer gives founder and creator brands human warmth without turning into rambling diary entries.',
+            'Modern social users hate long windups. Problem-Solution-Proof gives skeptical buyers what they want in three tight beats, without wasting space on fluff. Story-Solution-Offer gives founder and creator brands human warmth without turning into rambling diary entries.',
           ],
         },
         {
           heading: '3. How does it work?',
           paragraphs: [
-            'In Problem-Solution-Proof, spend 1 line on the pain, 1–2 lines on the mechanism, and 2 lines on specific proof (never let proof come after the CTA—proof belongs right before the ask).',
+            'In Problem-Solution-Proof, spend 1 line on the pain, 1–2 lines on the mechanism, and 2 lines on specific proof (never let proof come after the CTA, proof belongs right before the ask).',
             'In Story-Solution-Offer, keep the story concrete and directly relevant to the product’s birth or breakthrough, then transition directly into what the reader gets today.',
           ],
         },
@@ -571,7 +571,7 @@ export const module06: Module = {
             {
               tier: 'good',
               label: 'Good Example (Tight Problem-Solution-Proof)',
-              copy: 'Every time you unplug your laptop, your USB-C cord disappears behind the desk—forcing you under the table with a flashlight. SnapDock’s weighted magnetic block anchors up to four cables right at your fingertips without sticky tape that ruins wood. Tested through 10,000+ pulls and backed by a 5-year replacement guarantee.',
+              copy: 'Every time you unplug your laptop, your USB-C cord disappears behind the desk, forcing you under the table with a flashlight. SnapDock’s weighted magnetic block anchors up to four cables right at your fingertips without sticky tape that ruins wood. Tested through 10,000+ pulls and backed by a 5-year replacement guarantee.',
               analysis:
                 'Starts on an instantly relatable annoyance, highlights a smart non-damaging mechanism, and closes on concrete durability + guarantee proof.',
             },
@@ -586,7 +586,7 @@ export const module06: Module = {
             {
               context: 'Founder-Led Nurse Footwear Ad',
               situation:
-                'Story: "After three 12-hour hospital shifts left my heels throbbing in ‘athletic’ sneakers, I partnered with podiatrists to build a wipe-clean shoe with heel-lock arch support." Solution + Offer: "Try StepShift on your next three shifts—return them scuffed within 30 days for a full refund if your feet don’t feel fresher."',
+                'Story: "After three 12-hour hospital shifts left my heels throbbing in ‘athletic’ sneakers, I partnered with podiatrists to build a wipe-clean shoe with heel-lock arch support." Solution + Offer: "Try StepShift on your next three shifts, return them scuffed within 30 days for a full refund if your feet don’t feel fresher."',
               application:
                 'Every line of the story earns trust specifically with nurses and hospitality workers.',
             },
@@ -636,7 +636,7 @@ export const module06: Module = {
               stepNumber: 3,
               title: 'Beat 3: Concrete Offer + CTA (2 lines)',
               action: 'Invite the buyer to test the solution with low friction.',
-              example: '"Try 3 client proposals free on ScopeKit—no watermark."',
+              example: '"Try 3 client proposals free on ScopeKit, no watermark."',
             },
           ],
         },
@@ -681,7 +681,7 @@ export const module06: Module = {
         id: 'assign-ad-6-3',
         title: 'Problem-Solution-Proof & Story-Solution-Offer Pair',
         instructions:
-          'Choose a commuter rain jacket, B2B proposal tool, or posture pillow. Write: (1) a tight Problem-Solution-Proof ad (55–80 words) using concrete, verifiable proof framing (demo/material/guarantee—no invented metrics), and (2) a Story-Solution-Offer ad (80–120 words) grounded in a realistic founder or customer moment. Finish with a 2-sentence explanation of when you would run each.',
+          'Choose a commuter rain jacket, B2B proposal tool, or posture pillow. Write: (1) a tight Problem-Solution-Proof ad (55–80 words) using concrete, verifiable proof framing (demo/material/guarantee, no invented metrics), and (2) a Story-Solution-Offer ad (80–120 words) grounded in a realistic founder or customer moment. Finish with a 2-sentence explanation of when you would run each.',
         deliverables: [
           'Problem-Solution-Proof ad (55–80 words + headline & CTA)',
           'Story-Solution-Offer ad (80–120 words + headline & CTA)',

@@ -5,7 +5,7 @@ export const module08: Module = {
   moduleNumber: 8,
   title: 'Video and Creative Ad Scripts',
   description:
-    'Script scroll-stopping UGC, founder-led, product demo, problem-solution, testimonial, storytelling, and educational video ads—built around the opening 3-second strategy and tight visual-copy alignment.',
+    'Script scroll-stopping UGC, founder-led, product demo, problem-solution, testimonial, storytelling, and educational video ads, built around the opening 3-second strategy and tight visual-copy alignment.',
   simulation: {
     id: 'sim-ad-m08',
     title: 'Scripting & Storyboarding a 30-Second Video Ad',
@@ -30,7 +30,7 @@ export const module08: Module = {
           'Can a viewer watching on mute understand the hook immediately from visual + on-screen text?',
         ],
         debriefNote:
-          'Modular 3-second hooks turn one video shoot into three distinct ad tests—and mute-friendly text overlays capture silent scrollers.',
+          'Modular 3-second hooks turn one video shoot into three distinct ad tests, and mute-friendly text overlays capture silent scrollers.',
       },
       {
         id: 'sim-ad-m08-s2',
@@ -44,7 +44,7 @@ export const module08: Module = {
           'Does the visual actually *show* the crema pouring while the audio explains how it works?',
         ],
         debriefNote:
-          'Great video copywriters write for the eye and the ear together—never letting spoken words narrate something boring on screen.',
+          'Great video copywriters write for the eye and the ear together, never letting spoken words narrate something boring on screen.',
       },
     ],
   },
@@ -71,14 +71,14 @@ export const module08: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Most video ads lose half their viewers before second three. Even a brilliant offer at second 18 never gets seen if second 1 opens with a slow fade-in logo or a creator adjusting their camera saying, "Hey guys!"',
-            'Furthermore, many users scroll with sound muted at first—so visual action and on-screen text must carry the hook even without audio.',
+            'Furthermore, many users scroll with sound muted at first, so visual action and on-screen text must carry the hook even without audio.',
           ],
         },
         {
           heading: '3. How does it work?',
           paragraphs: [
             'Script video in a two-column split: Visual + On-Screen Text on one side, Spoken Audio on the other. In seconds 0–3, make sure the visual illustrates the tension (e.g., tossing a burnt paper cup in the bin) while the on-screen text names the hook in 4–7 bold words and the voice opens mid-thought.',
-            'For UGC, write loose spoken beats with everyday phrasing ("Wait—why did nobody tell me...") rather than formal written sentences. For Founder-Led, lead with an engineering flaw, customer complaint, or strong conviction that drove you to build it.',
+            'For UGC, write loose spoken beats with everyday phrasing ("Wait, why did nobody tell me...") rather than formal written sentences. For Founder-Led, lead with an engineering flaw, customer complaint, or strong conviction that drove you to build it.',
           ],
         },
         {
@@ -94,9 +94,9 @@ export const module08: Module = {
             'Use the 3-Layer First-3-Seconds Checklist:',
           ],
           bullets: [
-            'Visual Motion (0.0s): Immediate action, unusual angle, or clear pain object—never a static smiling headshot or logo.',
+            'Visual Motion (0.0s): Immediate action, unusual angle, or clear pain object, never a static smiling headshot or logo.',
             'On-Screen Text (<= 7 words): Scannable hook for sound-off viewers.',
-            'Spoken Line (<= 12 words): Conversational interruption—zero "Hey guys, welcome back."',
+            'Spoken Line (<= 12 words): Conversational interruption, zero "Hey guys, welcome back."',
           ],
         },
         {
@@ -115,7 +115,7 @@ export const module08: Module = {
             {
               tier: 'good',
               label: 'Good Example (3-Layer Synchronized Hook)',
-              copy: '[Visual: Toddler yanks bowl across table—bowl glides flat without tipping a single berry] [Text: Watch the bowl NOT flip 👀] [Audio: "My two-year-old tried flipping this bowl three times—and couldn’t."]',
+              copy: '[Visual: Toddler yanks bowl across table, bowl glides flat without tipping a single berry] [Text: Watch the bowl NOT flip 👀] [Audio: "My two-year-old tried flipping this bowl three times, and couldn’t."]',
               analysis:
                 'Visual proves the mechanism at second 0.5, short text works on mute, and spoken line sounds like a real parent talking to a friend.',
             },
@@ -130,7 +130,7 @@ export const module08: Module = {
             {
               context: 'Founder-Led Ergonomic Backpack Ad',
               situation:
-                '[Visual: Founder cuts open a cheap backpack strap with scissors on a workbench] [Text: Why $40 backpacks hurt your shoulders] [Audio: "Most backpacks put cheap open-cell foam inside thin straps—after three weeks, it flattens like cardboard. Look at what we swapped inside ours..."]',
+                '[Visual: Founder cuts open a cheap backpack strap with scissors on a workbench] [Text: Why $40 backpacks hurt your shoulders] [Audio: "Most backpacks put cheap open-cell foam inside thin straps, after three weeks, it flattens like cardboard. Look at what we swapped inside ours..."]',
               application:
                 'Demonstrates earned authority and insider product truth in under 5 seconds.',
             },
@@ -209,7 +209,7 @@ export const module08: Module = {
             },
             {
               id: 'sc-aud',
-              text: '[AUDIO: "I used to burn half a sticky roll just cleaning one coat—until I switched to this reusable brass comb."]',
+              text: '[AUDIO: "I used to burn half a sticky roll just cleaning one coat, until I switched to this reusable brass comb."]',
               annotationLabel: 'Ear Layer (Natural Spoken Pace)',
               explanation: '21 words (~7 seconds spoken comfortably) complementing the exact swipe on screen.',
             },
@@ -272,7 +272,7 @@ export const module08: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Shooting the same talking-head script style repeatedly fatigues audiences fast. Knowing all five video structures lets you produce genuinely fresh creative variety around the exact same product—and match the right video format to cold vs. warm traffic.',
+            'Shooting the same talking-head script style repeatedly fatigues audiences fast. Knowing all five video structures lets you produce genuinely fresh creative variety around the exact same product, and match the right video format to cold vs. warm traffic.',
           ],
         },
         {
@@ -322,7 +322,7 @@ export const module08: Module = {
             {
               tier: 'good',
               label: 'Good Example (Clean 30-Sec Educational Script, ~68 words)',
-              copy: '[0–3s Visual: Squeezing stiff foam plug vs. soft hollow ring | Text: Why foam plugs hurt at 3 AM | Audio: "Ever wake up with sore ears from foam earplugs?"]\n[3–14s Visual: Side-sleeper pressing pillow on ear | Audio: "Solid foam expands outward against your ear canal all night. Acoustic silicone channels filter sharp street noise while staying flat against your pillow."]\n[14–24s Visual: Showing 3 ear-tip sizes | Audio: "Comes with 3 soft sizes—try them 45 nights risk-free."]\n[24–30s Visual: Product + CTA card | Audio: "Tap below to sleep quiet tonight."]',
+              copy: '[0–3s Visual: Squeezing stiff foam plug vs. soft hollow ring | Text: Why foam plugs hurt at 3 AM | Audio: "Ever wake up with sore ears from foam earplugs?"]\n[3–14s Visual: Side-sleeper pressing pillow on ear | Audio: "Solid foam expands outward against your ear canal all night. Acoustic silicone channels filter sharp street noise while staying flat against your pillow."]\n[14–24s Visual: Showing 3 ear-tip sizes | Audio: "Comes with 3 soft sizes, try them 45 nights risk-free."]\n[24–30s Visual: Product + CTA card | Audio: "Tap below to sleep quiet tonight."]',
               analysis:
                 '68 crisp spoken words, every beat paired with tactile visual proof, teaches a clear physical reason why foam hurts, and ends calmly.',
             },
@@ -337,7 +337,7 @@ export const module08: Module = {
             {
               context: 'Product Demo vs. Customer Testimonial Ad',
               situation:
-                'Cold traffic gets a 25-second sped-up screen demo ("Watch a client pick a time, sign the contract, and pay a deposit in one 18-second flow"). Warm retargeting gets a 30-second customer testimonial ("I almost didn’t switch from manual invoices—here’s how many hours I got back week one").',
+                'Cold traffic gets a 25-second sped-up screen demo ("Watch a client pick a time, sign the contract, and pay a deposit in one 18-second flow"). Warm retargeting gets a 30-second customer testimonial ("I almost didn’t switch from manual invoices, here’s how many hours I got back week one").',
               application:
                 'Demo hooks cold prospects with immediate visual clarity; Testimonial closes warm prospects sitting on the fence.',
             },

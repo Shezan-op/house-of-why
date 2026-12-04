@@ -5,7 +5,7 @@ export const module10: Module = {
   moduleNumber: 10,
   title: 'Ad Testing and Optimisation',
   description:
-    'Design disciplined A/B tests across hooks, angles, offers, creatives, and copy variations—and diagnose campaign performance accurately using CTR, CPC, CPM, CVR, CPA, ROAS, and ad fatigue signals without misreading vanity numbers.',
+    'Design disciplined A/B tests across hooks, angles, offers, creatives, and copy variations, and diagnose campaign performance accurately using CTR, CPC, CPM, CVR, CPA, ROAS, and ad fatigue signals without misreading vanity numbers.',
   simulation: {
     id: 'sim-ad-m10',
     title: 'Live Campaign Metric Diagnosis & Prescriptive Fix',
@@ -13,7 +13,7 @@ export const module10: Module = {
     scenarioBrief:
       'You are reviewing three live ad sets for a $65 posture pillow on Meta: (Ad Set 1) High CTR, low CPC, very low landing-page CVR, rising CPA; (Ad Set 2) Strong CVR and strong ROAS last month, now frequency jumped from 1.6 to 4.1, CTR dropped by half, and CPM climbed; (Ad Set 3) Low CTR, high CPM, decent CVR among the few who click.',
     constraints: [
-      'Do not blame "the algorithm" blindly—pinpoint the exact copy, creative, or landing-page break in each ad set.',
+      'Do not blame "the algorithm" blindly, pinpoint the exact copy, creative, or landing-page break in each ad set.',
       'Explain what the metrics CAN and CANNOT prove in each case.',
       'Prescribe one concrete next test (hook, angle, offer, or message match) per ad set.',
     ],
@@ -31,7 +31,7 @@ export const module10: Module = {
           'Ad Set 3: Did you recognize that the body/page converts well once people arrive, meaning the 3-second hook/visual needs work?',
         ],
         debriefNote:
-          'Diagnosing before rewriting stops you from throwing away a converting body or landing page just because a hook underperformed—or vice versa.',
+          'Diagnosing before rewriting stops you from throwing away a converting body or landing page just because a hook underperformed, or vice versa.',
       },
       {
         id: 'sim-ad-m10-s2',
@@ -64,7 +64,7 @@ export const module10: Module = {
         {
           heading: '1. What is it?',
           paragraphs: [
-            'Ad testing is the disciplined process of comparing controlled variations—across offers, angles, creatives, hooks, and copy—to learn *why* one message converts cheaper or better than another.',
+            'Ad testing is the disciplined process of comparing controlled variations, across offers, angles, creatives, hooks, and copy, to learn *why* one message converts cheaper or better than another.',
           ],
           bullets: [
             'A/B testing: Comparing Variant A (control) against Variant B where ideally one clear variable changes.',
@@ -77,7 +77,7 @@ export const module10: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'Testing random things—like changing "Start Today" to "Begin Today" while also changing the video, angle, and landing page—teaches you nothing and burns media budget.',
+            'Testing random things, like changing "Start Today" to "Begin Today" while also changing the video, angle, and landing page, teaches you nothing and burns media budget.',
             'High-leverage testing tackles big swings first (offer and angle), then sharpens hooks and creatives around proven winners.',
           ],
         },
@@ -91,7 +91,7 @@ export const module10: Module = {
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'Humans spot sharp contrast easily, yet barely register trivial phrasing differences. Changing a button word rarely alters buyer risk perception—whereas changing the core angle or risk reversal alters how the entire offer feels.',
+            'Humans spot sharp contrast easily, yet barely register trivial phrasing differences. Changing a button word rarely alters buyer risk perception, whereas changing the core angle or risk reversal alters how the entire offer feels.',
           ],
         },
         {
@@ -100,9 +100,9 @@ export const module10: Module = {
             'Use the 4-Tier Testing Priority Ladder:',
           ],
           bullets: [
-            'Tier 1 (Highest Impact): Offer Testing — structure, guarantee, bundle, trial length.',
-            'Tier 2: Angle Testing — problem vs. comparison vs. contrarian vs. testimonial.',
-            'Tier 3: Hook & Creative Testing — 3-second video openings, static vs. UGC, line-1 fold.',
+            'Tier 1 (Highest Impact): Offer Testing ,  structure, guarantee, bundle, trial length.',
+            'Tier 2: Angle Testing ,  problem vs. comparison vs. contrarian vs. testimonial.',
+            'Tier 3: Hook & Creative Testing ,  3-second video openings, static vs. UGC, line-1 fold.',
             'Tier 4 (Polish): Headline & CTA micro-copy variations.',
           ],
         },
@@ -267,7 +267,7 @@ export const module10: Module = {
       title: 'Reading Ad Metrics & Diagnosing Fatigue: CTR, CPC, CPM, CPA, ROAS & CVR',
       estimatedMinutes: 40,
       objectives: [
-        'Define CTR, CPC, CPM, CVR, CPA, and ROAS accurately—and state what each metric CAN and CANNOT tell you.',
+        'Define CTR, CPC, CPM, CVR, CPA, and ROAS accurately, and state what each metric CAN and CANNOT tell you.',
         'Diagnose ad fatigue vs. clickbait hooks vs. landing-page leaks systematically.',
         'Turn performance diagnostics into targeted copy and creative rewrites.',
       ],
@@ -275,7 +275,7 @@ export const module10: Module = {
         {
           heading: '1. What is it?',
           paragraphs: [
-            'Ad performance diagnosis is reading campaign metrics as diagnostic clues along the buyer journey—rather than chasing single vanity numbers—to pinpoint exactly where persuasion broke down.',
+            'Ad performance diagnosis is reading campaign metrics as diagnostic clues along the buyer journey, rather than chasing single vanity numbers, to pinpoint exactly where persuasion broke down.',
             'Key metrics measure distinct steps: **CPM** (Cost per 1,000 impressions), **CTR** (Click-Through Rate), **CPC** (Cost per Click), **CVR** (Conversion Rate on the page), **CPA** (Cost per Acquisition), and **ROAS** (Return on Ad Spend). **Ad fatigue** occurs when the same audience sees an ad repeatedly (rising frequency), causing engagement to drop and costs to climb.',
           ],
         },
@@ -288,11 +288,11 @@ export const module10: Module = {
         {
           heading: '3. How does it work? (What Each Metric CAN & CANNOT Tell Us)',
           paragraphs: [
-            'Every metric illuminates one slice of the system—and hides everything else:',
+            'Every metric illuminates one slice of the system, and hides everything else:',
           ],
           bullets: [
             'CPM (Cost per 1,000 Impressions): CAN tell you auction competitiveness, seasonal pressure, or negative audience engagement signals. CANNOT tell you whether your offer or copy is persuasive.',
-            'CTR (Clicks / Impressions): CAN tell you whether the creative + hook + headline earned curiosity and clicks. CANNOT tell you if those clicks came from real buyers—clickbait drives high CTR with terrible sales.',
+            'CTR (Clicks / Impressions): CAN tell you whether the creative + hook + headline earned curiosity and clicks. CANNOT tell you if those clicks came from real buyers, clickbait drives high CTR with terrible sales.',
             'CPC (Spend / Clicks): CAN tell you how efficiently you buy traffic (driven by CPM and CTR). CANNOT tell you click quality or profitability.',
             'CVR (Conversions / Clicks or Landing Views): CAN tell you how well the landing page + offer + message match convert the traffic sent to them. CANNOT separate a weak landing page from misaligned clickbait ad traffic on its own.',
             'CPA (Spend / Acquisitions): CAN tell you the true acquisition cost per customer or lead. CANNOT tell you customer lifetime value, profit margin after fulfillment, or *which* stage (ad vs. page) caused the cost.',
@@ -302,7 +302,7 @@ export const module10: Module = {
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'Ad fatigue happens through **habituation**: once prospects recognize an ad’s visual and opening line, their brain filters it out automatically—and repeated exposure without fresh value creates mild irritation, driving down CTR and pushing CPM up.',
+            'Ad fatigue happens through **habituation**: once prospects recognize an ad’s visual and opening line, their brain filters it out automatically, and repeated exposure without fresh value creates mild irritation, driving down CTR and pushing CPM up.',
           ],
         },
         {
@@ -312,14 +312,14 @@ export const module10: Module = {
           ],
           bullets: [
             'Low CTR + Healthy CVR: Traffic buys when it lands, so fix the **Ad Hook / Visual Scroll-Stop**.',
-            'High CTR + Low CVR: Ad earns clicks that don’t buy—check for **Clickbait / Wrong Audience Qualification / Broken Message Match / Weak Landing Offer**.',
-            'Rising Frequency + Falling CTR + Rising CPM/CPA on an old winner: **Ad Fatigue**—keep the winning angle/offer and rotate fresh visuals and 3-second hooks.',
+            'High CTR + Low CVR: Ad earns clicks that don’t buy, check for **Clickbait / Wrong Audience Qualification / Broken Message Match / Weak Landing Offer**.',
+            'Rising Frequency + Falling CTR + Rising CPM/CPA on an old winner: **Ad Fatigue**, keep the winning angle/offer and rotate fresh visuals and 3-second hooks.',
           ],
         },
         {
           heading: '6. Bad vs good example',
           paragraphs: [
-            'Scenario: A cold Meta ad gets lots of clicks with a catchy hook ("You won’t believe this desk trick!"), high CTR, low CPC—but almost zero sales.',
+            'Scenario: A cold Meta ad gets lots of clicks with a catchy hook ("You won’t believe this desk trick!"), high CTR, low CPC, but almost zero sales.',
           ],
           examples: [
             {
@@ -361,7 +361,7 @@ export const module10: Module = {
           bullets: [
             'Optimising purely for cheapest CPC or highest CTR while ignoring CPA and real buyer quality.',
             'Confusing high ROAS with net profit when product margins, shipping, or refunds are high.',
-            'Rewriting the landing page when CTR is the real bottleneck—or rewriting the ad hook when the landing page has broken checkout UX.',
+            'Rewriting the landing page when CTR is the real bottleneck, or rewriting the ad hook when the landing page has broken checkout UX.',
             'Making knee-jerk edits every 24 hours on tiny sample sizes.',
           ],
         },
@@ -386,14 +386,14 @@ export const module10: Module = {
               symbol: 'CPM',
               name: 'Cost per 1,000 Impressions',
               role: 'numerator',
-              meaning: 'Measures media auction cost—not persuasive power.',
+              meaning: 'Measures media auction cost, not persuasive power.',
               leverHint: 'Watch for rising CPM paired with high frequency (fatigue).',
             },
             {
               symbol: 'CTR',
               name: 'Click-Through Rate',
               role: 'denominator',
-              meaning: 'Measures hook/creative pull—not click intent or buyer quality.',
+              meaning: 'Measures hook/creative pull, not click intent or buyer quality.',
               leverHint: 'Pair CTR with CVR so you never mistake clickbait for sales.',
             },
             {
@@ -407,7 +407,7 @@ export const module10: Module = {
               symbol: 'ROAS',
               name: 'Return on Ad Spend',
               role: 'term',
-              meaning: 'Top-line revenue per ad dollar—ignores COGS and attribution noise.',
+              meaning: 'Top-line revenue per ad dollar, ignores COGS and attribution noise.',
               leverHint: 'Always judge ROAS alongside gross margin and true contribution.',
             },
           ],

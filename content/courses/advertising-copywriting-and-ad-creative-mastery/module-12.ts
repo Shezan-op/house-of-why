@@ -5,7 +5,7 @@ export const module12: Module = {
   moduleNumber: 12,
   title: 'Final Practical Project',
   description:
-    'Put every advertising discipline together in an end-to-end independent campaign capstone—researching an audience, crafting 10 distinct angles, 20 hooks, 5 headlines, 5 short-form ads, 3 long-form ads, 3 video scripts, 3 CTA variations, and a structured testing plan without relying on AI.',
+    'Put every advertising discipline together in an end-to-end independent campaign capstone, researching an audience, crafting 10 distinct angles, 20 hooks, 5 headlines, 5 short-form ads, 3 long-form ads, 3 video scripts, 3 CTA variations, and a structured testing plan without relying on AI.',
   simulation: {
     id: 'sim-ad-m12',
     title: 'Creative Director Pre-Submission Stress Test',
@@ -42,7 +42,7 @@ export const module12: Module = {
           'Audit your planned 10 angles and testing plan: confirm at least 6 distinct angle families are represented (e.g., problem, comparison, contrarian, testimonial, demo, offer-led) and state the single isolated variable in Round 1 of your testing plan.',
         selfCheckPoints: [
           'Are your 10 angles genuinely distinct arguments rather than 10 synonyms for the same benefit?',
-          'Does your testing plan isolate one clear variable per round and tie success to CPA/CVR—not CTR alone?',
+          'Does your testing plan isolate one clear variable per round and tie success to CPA/CVR, not CTR alone?',
         ],
         debriefNote:
           'When research, angle variety, native platform copy, and clean test isolation work together, you can generate winning campaigns repeatedly from a blank page.',
@@ -77,7 +77,7 @@ export const module12: Module = {
         {
           heading: '3. How does it work?',
           paragraphs: [
-            'Work strictly in sequence from your campaign brief—never jump straight to writing headlines:',
+            'Work strictly in sequence from your campaign brief, never jump straight to writing headlines:',
           ],
           bullets: [
             'Step 1 (Audience & VoC Research): Map pains, triggers, desires, objections, and awareness stage.',
@@ -90,7 +90,7 @@ export const module12: Module = {
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'A full campaign works because different buyers in the same ICP respond to different psychological doorways—some stop for loss aversion, some for visual demonstration, some for contrarian truth, and some for low-risk offer guarantees.',
+            'A full campaign works because different buyers in the same ICP respond to different psychological doorways, some stop for loss aversion, some for visual demonstration, some for contrarian truth, and some for low-risk offer guarantees.',
           ],
         },
         {
@@ -99,7 +99,7 @@ export const module12: Module = {
             'Your Capstone Campaign Brief (Design Every Deliverable For This Exact Business):',
           ],
           bullets: [
-            'Business & Product: **DeskFlow Pro** — an all-in-one client portal, proposal, e-signature, and automated milestone-invoicing SaaS built specifically for solo freelance designers, developers, and consultants ($29/month or $290/year; 14-day free trial with no credit card required).',
+            'Business & Product: **DeskFlow Pro** ,  an all-in-one client portal, proposal, e-signature, and automated milestone-invoicing SaaS built specifically for solo freelance designers, developers, and consultants ($29/month or $290/year; 14-day free trial with no credit card required).',
             'Target Audience: Independent freelancers & solo studio owners earning $4k–$15k/month who currently duct-tape together Google Docs proposals, email attachments, manual PDF invoices, and awkward payment follow-ups.',
             'Campaign Objective: Acquire qualified 14-day free trial sign-ups via cold & warm Meta Ads, LinkedIn Ads, and short-form vertical video (TikTok/Reels), optimising for trial-to-paid conversion rather than cheap clickbait clicks.',
           ],
@@ -118,14 +118,14 @@ export const module12: Module = {
             {
               tier: 'bad',
               label: 'Bad Example (Shallow, Repetitive & Unsupported)',
-              copy: 'Angle 1: Save time with DeskFlow. Angle 2: Be more productive with DeskFlow. Hook: "Freelancers love DeskFlow—join 50,000 users boosting revenue 300%!"',
+              copy: 'Angle 1: Save time with DeskFlow. Angle 2: Be more productive with DeskFlow. Hook: "Freelancers love DeskFlow, join 50,000 users boosting revenue 300%!"',
               analysis:
                 'Angles 1 and 2 are identical, the hook invents fake stats ("50,000 users," "300%"), and nothing speaks to real freelance invoice/proposal friction.',
             },
             {
               tier: 'good',
               label: 'Good Example (Sharp VoC & Distinct Strategic Lanes)',
-              copy: 'Comparison Angle Hook: "Sending a Google Doc proposal, a separate PDF invoice, and three email threads makes a $5,000 project look amateur."\nOffer-Led Hook: "Run your next 2 client projects inside one clean portal—14 days free, no card needed."',
+              copy: 'Comparison Angle Hook: "Sending a Google Doc proposal, a separate PDF invoice, and three email threads makes a $5,000 project look amateur."\nOffer-Led Hook: "Run your next 2 client projects inside one clean portal, 14 days free, no card needed."',
               analysis:
                 'Each angle opens a genuinely different buyer motivation rooted in real freelance reality and exact offer terms.',
             },
@@ -246,7 +246,7 @@ export const module12: Module = {
         title: 'Final Practical Project: Complete DeskFlow Pro Campaign Packet',
         isCapstone: true,
         scenarioContext:
-          'Business/Product: DeskFlow Pro (all-in-one client portal, proposal, e-signature, and automated milestone invoicing for solo freelance designers, developers, and consultants — $29/mo or $290/yr, 14-day free trial with no credit card). Objective: Drive qualified 14-day free trial sign-ups that convert to paid.',
+          'Business/Product: DeskFlow Pro (all-in-one client portal, proposal, e-signature, and automated milestone invoicing for solo freelance designers, developers, and consultants ,  $29/mo or $290/yr, 14-day free trial with no credit card). Objective: Drive qualified 14-day free trial sign-ups that convert to paid.',
         instructions:
           'Write the complete campaign packet independently (no AI copy generation, no invented metrics or fake statistics). Organise your submission clearly under all 9 numbered deliverables below.',
         deliverables: [

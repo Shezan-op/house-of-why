@@ -11,10 +11,10 @@ export const module07: Module = {
     title: 'Multi-Platform Native Campaign Adaptation',
     personaRole: 'Performance Copy Lead Launching CleanInbox (B2B Email Security SaaS)',
     scenarioBrief:
-      'CleanInbox stops phishing and spoofing emails for 10–150 person companies ($8/user/month, 14-day free trial). You must adapt one core offer—"Stop CEO-impersonation phishing in 5 minutes without changing mail hosts"—natively across Meta, Google Search RSA, and LinkedIn without exceeding exact platform limits.',
+      'CleanInbox stops phishing and spoofing emails for 10–150 person companies ($8/user/month, 14-day free trial). You must adapt one core offer, "Stop CEO-impersonation phishing in 5 minutes without changing mail hosts", natively across Meta, Google Search RSA, and LinkedIn without exceeding exact platform limits.',
     constraints: [
       'Meta: Primary text front-loaded inside ~125 visible chars (max 2,200), Headline <= 40 chars (~27 visible), Link description <= 30 chars.',
-      'Google Search RSA: Headlines <= 30 chars each, Descriptions <= 90 chars each, Paths <= 15 chars each—and headlines must combine cleanly in any order.',
+      'Google Search RSA: Headlines <= 30 chars each, Descriptions <= 90 chars each, Paths <= 15 chars each, and headlines must combine cleanly in any order.',
       'LinkedIn: Intro text hook inside ~150 visible chars (max 3,000), Headline < 70 chars recommended (max 200).',
     ],
     stages: [
@@ -22,7 +22,7 @@ export const module07: Module = {
         id: 'sim-ad-m07-s1',
         stageTitle: 'Adapt for Scroll-Interrupted Feeds (Meta & LinkedIn)',
         situation:
-          'Users on Meta and LinkedIn are not actively shopping for email security—they are browsing.',
+          'Users on Meta and LinkedIn are not actively shopping for email security, they are browsing.',
         prompt:
           'Write: (1) a Meta feed ad (Primary text with punchy first 125 chars, Headline <= 40 chars, Link desc <= 30 chars), and (2) a LinkedIn Single Image ad (Intro text with strong first 150 chars + Headline < 70 chars).',
         selfCheckPoints: [
@@ -37,7 +37,7 @@ export const module07: Module = {
         id: 'sim-ad-m07-s2',
         stageTitle: 'Adapt for High-Intent Search (Google Search RSA)',
         situation:
-          'Searchers typing "stop phishing emails company" already want a fix right now—no storytelling warm-up needed.',
+          'Searchers typing "stop phishing emails company" already want a fix right now, no storytelling warm-up needed.',
         prompt:
           'Write a modular Google Search RSA set: 6 Headlines (<= 30 chars each across keyword match, benefit, and proof/CTA), 2 Descriptions (<= 90 chars each), and 2 URL Paths (<= 15 chars each).',
         selfCheckPoints: [
@@ -46,7 +46,7 @@ export const module07: Module = {
           'Are both descriptions <= 90 chars and paths <= 15 chars?',
         ],
         debriefNote:
-          'RSA headlines are modular Lego bricks rotated by Google’s auction system—every headline must stand clearly on its own and pair cleanly with others.',
+          'RSA headlines are modular Lego bricks rotated by Google’s auction system, every headline must stand clearly on its own and pair cleanly with others.',
       },
     ],
   },
@@ -65,7 +65,7 @@ export const module07: Module = {
         {
           heading: '1. What is it?',
           paragraphs: [
-            'Meta Ads (Facebook and Instagram) and TikTok Ads are discovery-driven paid social platforms where users are scrolling for connection, entertainment, or curiosity—not searching for products.',
+            'Meta Ads (Facebook and Instagram) and TikTok Ads are discovery-driven paid social platforms where users are scrolling for connection, entertainment, or curiosity, not searching for products.',
             'Current specs shape how copy is read: Meta allows up to 2,200 characters in Primary Text (with ~125 characters visible before "...See more"), 40 characters for Headline (~27 visible on tighter mobile placements), and 30 characters for Link Description. TikTok limits ad caption text to 100 characters max (~40–50 visible without truncation) and Display Name to 20 characters.',
           ],
         },
@@ -80,7 +80,7 @@ export const module07: Module = {
           heading: '3. How does it work?',
           paragraphs: [
             'On Meta, treat the first 125 characters of Primary Text as a mini-billboard paired with your creative image or video, use lines 2+ for proof/objection handling when needed, and make the 40-char Headline (ideally tight around ~27 chars for clean mobile display) carry the core offer + 30-char Link Description carry social proof or risk reversal ("Free 30-Day Trial").',
-            'On TikTok, the caption is secondary support—keep it under ~45–50 visible characters (100 max) as a curiosity nudge or comment bait, while spoken audio and large on-screen text carry 90% of the persuasion.',
+            'On TikTok, the caption is secondary support, keep it under ~45–50 visible characters (100 max) as a curiosity nudge or comment bait, while spoken audio and large on-screen text carry 90% of the persuasion.',
           ],
         },
         {
@@ -96,7 +96,7 @@ export const module07: Module = {
             'Follow these exact platform checklists before publishing:',
           ],
           bullets: [
-            'Meta Primary Text: 2,200 max chars — Hook + buyer callout in first <= 125 chars.',
+            'Meta Primary Text: 2,200 max chars ,  Hook + buyer callout in first <= 125 chars.',
             'Meta Headline & Description: Headline <= 40 chars (front-load key words inside ~27 chars); Link Description <= 30 chars.',
             'TikTok Caption & Name: Caption <= 100 chars (key hook <= 45 chars visible); Display Name <= 20 chars; pair with spoken + on-screen video hook.',
           ],
@@ -117,7 +117,7 @@ export const module07: Module = {
             {
               tier: 'good',
               label: 'Good Example (Fold-Disciplined Meta + Native TikTok)',
-              copy: 'Meta Primary: Blisters at mile 8 usually come from trapped sweat—not your shoes. CloudStride merino locks moisture away...\nMeta Headline: Zero-Blister Merino Socks (25 chars)\nMeta Link Desc: 60-Day Run Guarantee (20 chars)\nTikTok Caption: Why cotton socks ruin mile 8 (29 chars) | Display Name: CloudStride Run (15 chars)',
+              copy: 'Meta Primary: Blisters at mile 8 usually come from trapped sweat, not your shoes. CloudStride merino locks moisture away...\nMeta Headline: Zero-Blister Merino Socks (25 chars)\nMeta Link Desc: 60-Day Run Guarantee (20 chars)\nTikTok Caption: Why cotton socks ruin mile 8 (29 chars) | Display Name: CloudStride Run (15 chars)',
               analysis:
                 'Meta puts the exact mechanism insight inside the 125-char fold and keeps Headline/Link Desc crisp under mobile limits. TikTok caption stays completely visible.',
             },
@@ -267,7 +267,7 @@ export const module07: Module = {
           heading: '1. What is it?',
           paragraphs: [
             'Google Search Responsive Search Ads (RSAs) appear when prospects actively type a query into Google Search. You supply up to 15 headlines (30 characters each), up to 4 descriptions (90 characters each), and 2 Display URL paths (15 characters each), and Google combines them dynamically.',
-            'Google Responsive Display Ads (RDAs) run across websites, apps, and Gmail—where users are *not* searching—using a 30-char short headline, 90-char long headline, 90-char description, and 25-char business name.',
+            'Google Responsive Display Ads (RDAs) run across websites, apps, and Gmail, where users are *not* searching, using a 30-char short headline, 90-char long headline, 90-char description, and 25-char business name.',
           ],
         },
         {
@@ -287,7 +287,7 @@ export const module07: Module = {
           heading: '4. Psychology behind it',
           paragraphs: [
             'Searchers operate in active problem-solving mode ("Do you have the exact fix I just typed, and can I trust you quickly?"). Relevance matching and concrete numbers win.',
-            'Display viewers are in passive browsing mode—they require pattern interruption and simple clarity in the 90-char long headline.',
+            'Display viewers are in passive browsing mode, they require pattern interruption and simple clarity in the 90-char long headline.',
           ],
         },
         {
@@ -319,7 +319,7 @@ export const module07: Module = {
               label: 'Good Example (Modular RSA Buckets)',
               copy: 'H1 (Intent): B2B Invoice Automation (22) | H2 (Benefit): Cut Manual Chasing by 80% -> wait: avoid unverified %! Better: Automate Client Follow-Ups (27) | H3 (Proof/Objection): Syncs With Xero & QBO (21) | H4 (CTA): Start 14-Day Free Trial (23)\nPath 1: invoice-sync (12) | Path 2: free-trial (10)\nDesc: Turn approved timesheets into invoices automatically. Connect Xero in 2 minutes. (81)',
               analysis:
-                'Notice how catching and removing an invented "80%" keeps claims honest—and every modular headline pairs cleanly with any other.',
+                'Notice how catching and removing an invented "80%" keeps claims honest, and every modular headline pairs cleanly with any other.',
             },
           ],
         },
@@ -344,7 +344,7 @@ export const module07: Module = {
             'Avoid these Google Ads copy traps:',
           ],
           bullets: [
-            'Over-pinning every headline until you defeat RSA’s testing flexibility—or failing to check how unpinned headlines read together.',
+            'Over-pinning every headline until you defeat RSA’s testing flexibility, or failing to check how unpinned headlines read together.',
             'Using ALL CAPS or excessive exclamation marks that fail Google Ads editorial policy.',
             'Making Display RDA Short Headlines (30 chars) incomplete sentence fragments that rely on the Long Headline.',
             'Ignoring URL paths (15 chars × 2) instead of reinforcing search keyword trust.',
@@ -364,7 +364,7 @@ export const module07: Module = {
           title: 'Modular Google Search RSA Architecture',
           caption: 'Organise up to 15 headlines (30 chars each) so dynamic combinations never clash.',
           textSummary:
-            'Split RSA headlines across four functional buckets—Intent Match, Core Outcome, Proof/Differentiator, and Offer/CTA—paired with up to 4 × 90-char descriptions and 2 × 15-char URL paths.',
+            'Split RSA headlines across four functional buckets, Intent Match, Core Outcome, Proof/Differentiator, and Offer/CTA, paired with up to 4 × 90-char descriptions and 2 × 15-char URL paths.',
           frameworkName: '4-Bucket RSA Asset Matrix',
           layout: 'pillars',
           parts: [
@@ -416,7 +416,7 @@ export const module07: Module = {
             },
             {
               id: 'rda-long',
-              text: 'Walk gently during long calls—tucks flat under your sofa in 10 seconds',
+              text: 'Walk gently during long calls, tucks flat under your sofa in 10 seconds',
               annotationLabel: 'Long Headline: 71 / 90 max',
               explanation: 'Carries full angle + objection handling for larger placements.',
             },
@@ -492,7 +492,7 @@ export const module07: Module = {
         {
           heading: '2. Why does it matter?',
           paragraphs: [
-            'On YouTube, viewers wait over the "Skip Ad" button for five seconds—if your spoken hook fails or your 15-char Video Action headline reads like cut-off nonsense, clicks vanish.',
+            'On YouTube, viewers wait over the "Skip Ad" button for five seconds, if your spoken hook fails or your 15-char Video Action headline reads like cut-off nonsense, clicks vanish.',
             'On LinkedIn, CPCs are steep compared to consumer feeds. Writing casual B2C fluff or burying the role-specific pain below ~150 characters wastes expensive B2B impressions on the wrong readers.',
           ],
         },
@@ -506,7 +506,7 @@ export const module07: Module = {
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'YouTube viewers are in active learning or entertainment mode and hate feeling interrupted—unless the first five seconds prove the ad saves them time or solves an active headache.',
+            'YouTube viewers are in active learning or entertainment mode and hate feeling interrupted, unless the first five seconds prove the ad saves them time or solves an active headache.',
             'LinkedIn users are wearing their professional reputation hat: they respond to peer credibility, operational ROI, risk reduction, and concise executive clarity.',
           ],
         },
@@ -618,7 +618,7 @@ export const module07: Module = {
               id: 'yt-0-2',
               marker: '0:00–0:02',
               title: 'Pattern-Interrupt Callout',
-              description: 'Speak directly to the target buyer’s immediate friction—zero logo intro.',
+              description: 'Speak directly to the target buyer’s immediate friction, zero logo intro.',
               actionNote: 'Pair with a striking visual demonstration or crisp on-screen text.',
             },
             {

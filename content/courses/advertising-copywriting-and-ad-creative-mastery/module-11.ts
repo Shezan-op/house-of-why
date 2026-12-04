@@ -45,7 +45,7 @@ export const module11: Module = {
           'Does it quantify realistic weekly hours and offer clear risk reversal or peer feedback value?',
         ],
         debriefNote:
-          'Great retargeting copy never screams "DID YOU FORGET TO BUY?!"—it calmly answers the silent doubt that paused the checkout.',
+          'Great retargeting copy never screams "DID YOU FORGET TO BUY?!", it calmly answers the silent doubt that paused the checkout.',
       },
     ],
   },
@@ -85,7 +85,7 @@ export const module11: Module = {
         {
           heading: '4. Psychology behind it',
           paragraphs: [
-            'Buyers evaluate **expectation vs. perceived reality** continuously. When ad messaging and offer structure reinforce each other seamlessly, cognitive dissonance stays near zero—driving higher conversion and healthier retention.',
+            'Buyers evaluate **expectation vs. perceived reality** continuously. When ad messaging and offer structure reinforce each other seamlessly, cognitive dissonance stays near zero, driving higher conversion and healthier retention.',
           ],
         },
         {
@@ -116,7 +116,7 @@ export const module11: Module = {
             {
               tier: 'good',
               label: 'Good Example (Aligned Premium Message)',
-              copy: 'Planning a full living-space renovation over $40k? Avoid costly layout mistakes before contractors start swinging hammers. Book a $3,000 Full-Space Blueprint & Material Plan—creditable toward full build management.',
+              copy: 'Planning a full living-space renovation over $40k? Avoid costly layout mistakes before contractors start swinging hammers. Book a $3,000 Full-Space Blueprint & Material Plan, creditable toward full build management.',
               analysis:
                 'Pre-qualifies renovation scale upfront, frames the consultation around protecting a $40k+ investment, and positions price honestly.',
             },
@@ -204,7 +204,7 @@ export const module11: Module = {
         id: 'assign-ad-11-1',
         title: 'Message-Offer Realignment & Creative Research System',
         instructions:
-          'Imagine a $1,800/year cybersecurity compliance SaaS currently running ads saying "Cheap, Easy Security for Any Business—Click to Buy!" Sales calls complain leads expect a $20 antivirus tool. Write: (1) a 4-sentence diagnosis of the message-market and offer alignment failure, (2) a realigned ad (Hook + Body + Headline + CTA) tailored for operations/IT leads at 20–100 person firms, and (3) a 4-step weekly creative research workflow tailored to this SaaS.',
+          'Imagine a $1,800/year cybersecurity compliance SaaS currently running ads saying "Cheap, Easy Security for Any Business, Click to Buy!" Sales calls complain leads expect a $20 antivirus tool. Write: (1) a 4-sentence diagnosis of the message-market and offer alignment failure, (2) a realigned ad (Hook + Body + Headline + CTA) tailored for operations/IT leads at 20–100 person firms, and (3) a 4-step weekly creative research workflow tailored to this SaaS.',
         deliverables: [
           'Alignment failure diagnosis (4 sentences)',
           'Realigned B2B ad copy (Hook, Body, Headline, CTA)',
@@ -249,7 +249,7 @@ export const module11: Module = {
         {
           heading: '1. What is it?',
           paragraphs: [
-            'Advertising campaign architecture organises ads intentionally by funnel stage so prospects hear the right argument at the right moment—instead of seeing random disconnected creatives.',
+            'Advertising campaign architecture organises ads intentionally by funnel stage so prospects hear the right argument at the right moment, instead of seeing random disconnected creatives.',
             'Retargeting copy addresses people who already clicked, watched a video, or visited a pricing/checkout page. Objection-based ads isolate one specific barrier (price, switching hassle, time, trust) and dismantle it head-on.',
           ],
         },
@@ -257,7 +257,7 @@ export const module11: Module = {
           heading: '2. Why does it matter?',
           paragraphs: [
             'Most advertisers waste retargeting budgets running either (a) the exact same cold ad they already showed the prospect, or (b) lazy "Still thinking about it? Come back!" copy that adds zero new information.',
-            'Warm visitors did not fail to buy because they forgot your logo—they paused because a specific question went unanswered.',
+            'Warm visitors did not fail to buy because they forgot your logo, they paused because a specific question went unanswered.',
           ],
         },
         {
@@ -266,9 +266,9 @@ export const module11: Module = {
             'Structure a 3-layer campaign conversation:',
           ],
           bullets: [
-            'Layer 1 — Top of Funnel (Cold / Discovery): Earn attention through Pain, Educational, Contrarian, or Demo angles.',
-            'Layer 2 — Middle of Funnel (Warm / Consideration): Differentiate against competitors, deepen mechanism trust, and show detailed peer testimonials.',
-            'Layer 3 — Bottom of Funnel (Hot Retargeting / Cart & Pricing Visitors): Run dedicated Objection Ads ("What if it doesn’t fit?"), Risk Reversal ("Try 45 days"), and Offer Reminders.',
+            'Layer 1 ,  Top of Funnel (Cold / Discovery): Earn attention through Pain, Educational, Contrarian, or Demo angles.',
+            'Layer 2 ,  Middle of Funnel (Warm / Consideration): Differentiate against competitors, deepen mechanism trust, and show detailed peer testimonials.',
+            'Layer 3 ,  Bottom of Funnel (Hot Retargeting / Cart & Pricing Visitors): Run dedicated Objection Ads ("What if it doesn’t fit?"), Risk Reversal ("Try 45 days"), and Offer Reminders.',
           ],
         },
         {
@@ -298,14 +298,14 @@ export const module11: Module = {
             {
               tier: 'bad',
               label: 'Bad Example (Lazy Nagging Retargeting)',
-              copy: 'Hey! You left something behind! Don’t miss out—come finish your order today!',
+              copy: 'Hey! You left something behind! Don’t miss out, come finish your order today!',
               analysis:
                 'Zero new value, zero objection resolution, sounds needy and automated.',
             },
             {
               tier: 'good',
               label: 'Good Example (Dedicated Objection-Crushing Retargeting)',
-              copy: 'Wondering if our desk riser wobbles when you type fast—or takes an hour to assemble? It arrives pre-built out of the box (30-second setup) with a dual steel scissor frame tested to stay rock-steady under two 27-inch monitors. Test it at your desk for 45 days—free return pickup if it moves a millimetre.',
+              copy: 'Wondering if our desk riser wobbles when you type fast, or takes an hour to assemble? It arrives pre-built out of the box (30-second setup) with a dual steel scissor frame tested to stay rock-steady under two 27-inch monitors. Test it at your desk for 45 days, free return pickup if it moves a millimetre.',
               analysis:
                 'Attacks the two exact physical objections keeping visitors from buying a desk riser online, and pairs them with zero-risk return pickup.',
             },
@@ -389,7 +389,7 @@ export const module11: Module = {
             {
               id: 'rj1',
               stageName: 'Clicks Cold Ad',
-              customerThought: 'This looks useful—let me check pricing and specs.',
+              customerThought: 'This looks useful, let me check pricing and specs.',
               emotion: 'Curious',
               frictionPoint: 'Skims page quickly between meetings',
               opportunity: 'MOF ad reinforces core differentiation',
@@ -417,7 +417,7 @@ export const module11: Module = {
         id: 'assign-ad-11-2',
         title: 'Full-Funnel Campaign Architecture & Objection Retargeting Pack',
         instructions:
-          'Pick a $180 ergonomic travel backpack OR a $79/month team knowledge-base SaaS. Build: (1) a 3-stage campaign architecture outline (TOF Cold, MOF Warm, BOF Hot — specifying angle, creative format, and objective for each), and (2) write TWO complete BOF Objection-Based Retargeting Ads targeting two distinct hesitations (e.g., durability/fit or migration effort/price), each with Hook, Body, Headline <= 40 chars, and CTA.',
+          'Pick a $180 ergonomic travel backpack OR a $79/month team knowledge-base SaaS. Build: (1) a 3-stage campaign architecture outline (TOF Cold, MOF Warm, BOF Hot ,  specifying angle, creative format, and objective for each), and (2) write TWO complete BOF Objection-Based Retargeting Ads targeting two distinct hesitations (e.g., durability/fit or migration effort/price), each with Hook, Body, Headline <= 40 chars, and CTA.',
         deliverables: [
           '3-stage Campaign Architecture outline (TOF, MOF, BOF)',
           'BOF Objection Retargeting Ad 1 (complete anatomy)',
