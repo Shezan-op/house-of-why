@@ -51,6 +51,21 @@
   }
 }
 
+@keyframes howPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.how-page-enter {
+  animation: howPageEnter 180ms var(--how-ease) both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
