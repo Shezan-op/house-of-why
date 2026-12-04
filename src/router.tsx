@@ -10,6 +10,7 @@ import { AppShell } from '@/components/layout/AppShell';
 import { useAuth } from '@/features/auth/AuthContext';
 import { HomePage } from '@/routes/HomePage';
 import {
+  AuthCallbackPage,
   ForgotPasswordPage,
   LoginPage,
   ResetPasswordPage,
@@ -57,6 +58,7 @@ const loginRoute = createRoute({ getParentRoute: () => rootRoute, path: '/login'
 const signupRoute = createRoute({ getParentRoute: () => rootRoute, path: '/signup', component: SignupPage });
 const forgotRoute = createRoute({ getParentRoute: () => rootRoute, path: '/forgot-password', component: ForgotPasswordPage });
 const resetRoute = createRoute({ getParentRoute: () => rootRoute, path: '/reset-password', component: ResetPasswordPage });
+const authCallbackRoute = createRoute({ getParentRoute: () => rootRoute, path: '/auth/callback', component: AuthCallbackPage });
 
 const dashboardRoute = createRoute({
   getParentRoute: () => rootRoute,
@@ -116,6 +118,7 @@ const routeTree = rootRoute.addChildren([
   signupRoute,
   forgotRoute,
   resetRoute,
+  authCallbackRoute,
   dashboardRoute,
   catalogRoute,
   courseOverviewRoute,

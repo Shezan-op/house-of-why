@@ -269,6 +269,37 @@ export function ForgotPasswordPage() {
   );
 }
 
+export function AuthCallbackPage() {
+  const navigate = useNavigate();
+  const [error, setError] = useState('');
+
+  React.useEffect(() => {
+    supabase.auth.getSession().then(({ data, error: err }) => {
+      if (err) {
+        setError(err.message);
+        return;
+      }
+      if (data.session) {
+        navigate({ to: '/dashboard' });
+      } else {
+        navigate({ to: '/login' });
+      }
+    });
+  }, [navigate]);
+
+  return (
+    <div className="mx-auto max-w-md py-12 text-center">
+      {error ? (
+        <div role="alert" className="rounded-[12px] border border-red-400/40 bg-red-950/40 p-4 text-[14px] text-red-200">
+          {error}
+        </div>
+      ) : (
+        <p className="text-[15px] text-[var(--how-text-muted)]">Completing authentication...</p>
+      )}
+    </div>
+  );
+}
+
 export function ResetPasswordPage() {
   const navigate = useNavigate();
   const [password, setPassword] = useState('');
