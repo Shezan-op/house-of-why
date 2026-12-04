@@ -33,9 +33,11 @@ export function ProfilePage() {
     if (user?.email) setNewEmail(user.email);
   }, [user?.email]);
 
+  const isNameDirty = fullName.trim() !== (profile?.full_name ?? '');
+
   const handleUpdateName = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!user) return;
+    if (!user || !isNameDirty) return;
     setErrorMsg('');
     setStatusMsg('');
     const { error } = await supabase
@@ -46,6 +48,7 @@ export function ProfilePage() {
     else {
       await refreshProfile();
       setStatusMsg('Name updated.');
+      toast({ title: 'Name updated', variant: 'success' });
     }
   };
 
@@ -165,9 +168,24 @@ export function ProfilePage() {
             className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px]"
           />
         </div>
-        <button type="submit" className="rounded-[16px] bg-[var(--how-accent)] px-5 py-2 text-[14px] font-bold text-[#203B35]">
-          Save Name
-        </button>
+        <div className="flex items-center gap-3">
+          <button
+            type="submit"
+            disabled={!isNameDirty}
+            className="min-h-[44px] rounded-[16px] bg-[var(--how-accent)] px-5 py-2 text-[14px] font-bold text-[#203B35] disabled:opacity-50 disabled:cursor-not-allowed"
+          >
+            Save Name
+          </button>
+          {isNameDirty && (
+            <button
+              type="button"
+              onClick={() => setFullName(profile?.full_name ?? '')}
+              className="min-h-[44px] rounded-[16px] border border-[var(--how-border)] px-4 py-2 text-[14px] font-semibold text-[var(--how-text-muted)]"
+            >
+              Cancel
+            </button>
+          )}
+        </div>
       </form>
 
       <form onSubmit={handleUpdateEmail} className="rounded-[16px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-4">
