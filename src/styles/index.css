@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --how-bg: #203B35;
+  --how-bg-elevated: #274740;
+  --how-bg-subtle: rgba(245, 238, 220, 0.05);
+  --how-border: rgba(245, 238, 220, 0.14);
+  --how-border-strong: rgba(245, 238, 220, 0.28);
+  --how-accent: #D5E878;
+  --how-accent-hover: #c8dc66;
+  --how-text: #F5EEDC;
+  --how-text-muted: rgba(245, 238, 220, 0.72);
+  --how-text-subtle: rgba(245, 238, 220, 0.52);
+
+  --how-font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --how-font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --how-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --how-ease: cubic-bezier(0.2, 0, 0, 1);
+  --how-duration-fast: 0.2s;
+  --how-duration-base: 0.3s;
+}
+
+@layer base {
+  html {
+    font-family: var(--how-font-body);
+    background-color: var(--how-bg);
+    color: var(--how-text);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--how-font-display);
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono-num {
+    font-family: var(--how-font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--how-accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,191 @@
+import React, { useState } from 'react';
+import { useNavigate } from '@tanstack/react-router';
+import { supabase } from '@/lib/supabase/client';
+import { useAuth } from '@/features/auth/AuthContext';
+import { useLearningData } from '@/features/learning/useCourseData';
+
+export function ProfilePage() {
+  const { user, profile, refreshProfile, signOut } = useAuth();
+  const { courses, refresh } = useLearningData();
+  const navigate = useNavigate();
+
+  const [fullName, setFullName] = useState(profile?.full_name || '');
+  const [newEmail, setNewEmail] = useState(user?.email || '');
+  const [selectedCourse, setSelectedCourse] = useState(courses[0]?.slug || '');
+  const [deleteConfirm, setDeleteConfirm] = useState('');
+  const [statusMsg, setStatusMsg] = useState('');
+  const [errorMsg, setErrorMsg] = useState('');
+
+  const handleUpdateName = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!user) return;
+    setErrorMsg('');
+    setStatusMsg('');
+    const { error } = await supabase
+      .from('profiles')
+      .update({ full_name: fullName.trim(), updated_at: new Date().toISOString() })
+      .eq('id', user.id);
+    if (error) setErrorMsg(error.message);
+    else {
+      await refreshProfile();
+      setStatusMsg('Name updated.');
+    }
+  };
+
+  const handleUpdateEmail = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setErrorMsg('');
+    setStatusMsg('');
+    const { error } = await supabase.auth.updateUser({ email: newEmail.trim() });
+    if (error) setErrorMsg(error.message);
+    else setStatusMsg('Confirmation link sent to your new email address.');
+  };
+
+  const handleResetCourse = async () => {
+    if (!selectedCourse) return;
+    setErrorMsg('');
+    setStatusMsg('');
+    const { error } = await supabase.rpc('reset_course_progress', {
+      p_course_id: selectedCourse,
+    });
+    if (error) setErrorMsg(error.message);
+    else {
+      await refresh();
+      setStatusMsg('Course progress reset to zero.');
+    }
+  };
+
+  const handleResetAll = async () => {
+    setErrorMsg('');
+    setStatusMsg('');
+    const { error } = await supabase.rpc('reset_all_progress');
+    if (error) setErrorMsg(error.message);
+    else {
+      await refresh();
+      setStatusMsg('All course progress has been reset.');
+    }
+  };
+
+  const handleDeleteAccount = async () => {
+    if (deleteConfirm !== 'DELETE') {
+      setErrorMsg('Type DELETE to confirm account deletion.');
+      return;
+    }
+    setErrorMsg('');
+    const { error } = await supabase.functions.invoke('delete-account');
+    if (error) {
+      setErrorMsg(error.message);
+      return;
+    }
+    await signOut();
+    navigate({ to: '/login' });
+  };
+
+  return (
+    <div className="mx-auto max-w-2xl space-y-8">
+      <div>
+        <span className="font-mono-num text-[12px] uppercase tracking-wider text-[var(--how-accent)]">
+          Account
+        </span>
+        <h1 className="mt-1 text-[32px] font-extrabold text-[var(--how-text)]">Profile & Settings</h1>
+      </div>
+
+      {statusMsg && (
+        <div className="rounded-[12px] border border-[var(--how-accent)]/40 bg-[#203B35] p-3 text-[13px] text-[var(--how-accent)]">
+          {statusMsg}
+        </div>
+      )}
+      {errorMsg && (
+        <div role="alert" className="rounded-[12px] border border-red-400/40 bg-red-950/40 p-3 text-[13px] text-red-200">
+          {errorMsg}
+        </div>
+      )}
+
+      <form onSubmit={handleUpdateName} className="rounded-[16px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-4">
+        <h2 className="text-[18px] font-bold">Personal Details</h2>
+        <div>
+          <label htmlFor="profile-name" className="block text-[13px] font-medium">Full Name</label>
+          <input
+            id="profile-name"
+            type="text"
+            value={fullName}
+            onChange={(e) => setFullName(e.target.value)}
+            className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px]"
+          />
+        </div>
+        <button type="submit" className="rounded-[16px] bg-[var(--how-accent)] px-5 py-2 text-[14px] font-bold text-[#203B35]">
+          Save Name
+        </button>
+      </form>
+
+      <form onSubmit={handleUpdateEmail} className="rounded-[16px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-4">
+        <h2 className="text-[18px] font-bold">Email Address</h2>
+        <div>
+          <label htmlFor="profile-email" className="block text-[13px] font-medium">Email</label>
+          <input
+            id="profile-email"
+            type="email"
+            value={newEmail}
+            onChange={(e) => setNewEmail(e.target.value)}
+            className="mt-1.5 w-full rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3.5 py-2.5 text-[15px]"
+          />
+        </div>
+        <button type="submit" className="rounded-[16px] border border-[var(--how-border)] px-5 py-2 text-[14px] font-bold text-[var(--how-text)]">
+          Update Email
+        </button>
+      </form>
+
+      <div className="rounded-[16px] border border-[var(--how-border)] bg-[var(--how-bg-elevated)] p-6 space-y-4">
+        <h2 className="text-[18px] font-bold">Reset Learning Progress</h2>
+        <div className="flex flex-wrap items-center gap-3">
+          <select
+            value={selectedCourse}
+            onChange={(e) => setSelectedCourse(e.target.value)}
+            className="rounded-[12px] border border-[var(--how-border)] bg-[#203B35] px-3 py-2 text-[14px]"
+          >
+            {courses.map((c) => (
+              <option key={c.slug} value={c.slug}>{c.title}</option>
+            ))}
+          </select>
+          <button
+            type="button"
+            onClick={handleResetCourse}
+            className="rounded-[16px] border border-[var(--how-border)] px-4 py-2 text-[13px] font-bold"
+          >
+            Reset Selected Course
+          </button>
+        </div>
+        <div className="pt-2 border-t border-[var(--how-border)]">
+          <button
+            type="button"
+            onClick={handleResetAll}
+            className="rounded-[16px] border border-red-400/50 px-4 py-2 text-[13px] font-bold text-red-200 hover:bg-red-950/40"
+          >
+            Reset All Courses
+          </button>
+        </div>
+      </div>
+
+      <div className="rounded-[16px] border border-red-400/40 bg-red-950/20 p-6 space-y-4">
+        <h2 className="text-[18px] font-bold text-red-200">Delete Account</h2>
+        <p className="text-[14px] text-[var(--how-text-muted)]">
+          This permanently deletes your profile, enrollments, and all assignment submissions. Type <strong>DELETE</strong> to confirm.
+        </p>
+        <input
+          type="text"
+          value={deleteConfirm}
+          onChange={(e) => setDeleteConfirm(e.target.value)}
+          placeholder="Type DELETE"
+          className="w-full rounded-[12px] border border-red-400/40 bg-[#203B35] px-3.5 py-2 text-[14px]"
+        />
+        <button
+          type="button"
+          onClick={handleDeleteAccount}
+          className="rounded-[16px] bg-red-500/80 px-5 py-2.5 text-[14px] font-bold text-white hover:bg-red-500"
+        >
+          Permanently Delete Account
+        </button>
+      </div>
+    </div>
+  );
+}

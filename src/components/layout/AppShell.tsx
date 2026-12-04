@@ -1,0 +1,116 @@
+import React, { useState } from 'react';
+import { Link } from '@tanstack/react-router';
+import { BookOpen, LayoutDashboard, LogOut, Menu, User, X } from 'lucide-react';
+import { useAuth } from '@/features/auth/AuthContext';
+
+export function AppShell({ children }: { children: React.ReactNode }) {
+  const { user, profile, signOut } = useAuth();
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  return (
+    <div className="min-h-screen bg-[var(--how-bg)] text-[var(--how-text)] flex flex-col">
+      <header className="sticky top-0 z-30 border-b border-[var(--how-border)] bg-[var(--how-bg)]/95 backdrop-blur">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+          <Link to={user ? '/dashboard' : '/login'} className="flex items-center gap-3">
+            <img
+              src="/logo.png"
+              alt="House of Why"
+              className="h-9 w-auto object-contain"
+            />
+            <span className="font-bold text-[18px] tracking-tight text-[var(--how-text)]">
+              House of Why
+            </span>
+          </Link>
+
+          {user && (
+            <>
+              <nav className="hidden md:flex items-center gap-6 text-[14px] font-medium">
+                <Link
+                  to="/dashboard"
+                  className="flex items-center gap-2 text-[var(--how-text-muted)] hover:text-[var(--how-accent)] transition-colors"
+                  activeProps={{ className: 'text-[var(--how-accent)] font-semibold' }}
+                >
+                  <LayoutDashboard className="h-4 w-4" />
+                  Dashboard
+                </Link>
+                <Link
+                  to="/catalog"
+                  className="flex items-center gap-2 text-[var(--how-text-muted)] hover:text-[var(--how-accent)] transition-colors"
+                  activeProps={{ className: 'text-[var(--how-accent)] font-semibold' }}
+                >
+                  <BookOpen className="h-4 w-4" />
+                  Courses
+                </Link>
+                <Link
+                  to="/profile"
+                  className="flex items-center gap-2 text-[var(--how-text-muted)] hover:text-[var(--how-accent)] transition-colors"
+                  activeProps={{ className: 'text-[var(--how-accent)] font-semibold' }}
+                >
+                  <User className="h-4 w-4" />
+                  {profile?.full_name || 'Profile'}
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => signOut()}
+                  className="flex items-center gap-1.5 rounded-[12px] border border-[var(--how-border)] px-3 py-1.5 text-[13px] text-[var(--how-text-muted)] hover:border-[var(--how-border-strong)] hover:text-[var(--how-text)] transition-colors"
+                >
+                  <LogOut className="h-3.5 w-3.5" />
+                  Log out
+                </button>
+              </nav>
+
+              <button
+                type="button"
+                onClick={() => setMobileOpen(!mobileOpen)}
+                className="md:hidden rounded-[8px] border border-[var(--how-border)] p-2 text-[var(--how-text)]"
+                aria-label="Toggle navigation"
+              >
+                {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+              </button>
+            </>
+          )}
+        </div>
+
+        {user && mobileOpen && (
+          <nav className="md:hidden border-t border-[var(--how-border)] bg-[var(--how-bg-elevated)] px-4 py-4 space-y-3">
+            <Link
+              to="/dashboard"
+              onClick={() => setMobileOpen(false)}
+              className="block py-2 text-[15px] font-medium text-[var(--how-text)]"
+            >
+              Dashboard
+            </Link>
+            <Link
+              to="/catalog"
+              onClick={() => setMobileOpen(false)}
+              className="block py-2 text-[15px] font-medium text-[var(--how-text)]"
+            >
+              Courses
+            </Link>
+            <Link
+              to="/profile"
+              onClick={() => setMobileOpen(false)}
+              className="block py-2 text-[15px] font-medium text-[var(--how-text)]"
+            >
+              Profile & Settings
+            </Link>
+            <button
+              type="button"
+              onClick={() => {
+                setMobileOpen(false);
+                signOut();
+              }}
+              className="w-full text-left py-2 text-[15px] font-medium text-[var(--how-text-muted)]"
+            >
+              Log out
+            </button>
+          </nav>
+        )}
+      </header>
+
+      <main className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
+        {children}
+      </main>
+    </div>
+  );
+}
