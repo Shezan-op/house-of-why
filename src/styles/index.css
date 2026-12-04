@@ -12,9 +12,9 @@
   --how-text-muted: #5c5c5c;
   --how-text-subtle: #8a8a8a;
 
-  --how-font-display: 'Tasa Orbiter', 'Inter', system-ui, -apple-system, sans-serif;
-  --how-font-body: 'Inter', system-ui, -apple-system, sans-serif;
-  --how-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --how-font-display: 'Poppins', 'Inter', system-ui, sans-serif;
+  --how-font-body: 'Inter', system-ui, sans-serif;
+  --how-font-mono: 'Inter', system-ui, sans-serif;
 
   --how-ease: cubic-bezier(0.4, 0, 0.2, 1);
   --how-duration-fast: 0.14s;
